@@ -14,9 +14,13 @@
 
 ## Dónde quedamos
 
-*(2026-11-21, ~15:30 de Chile. Bruno sigue en otro chat.)*
+*(2026-12-03. Entrevista de la 4.3 hecha; decisiones en `PLAN.md`.)*
 
-**Para seguir:** se trabaja en `main`, todo guardado y subido; la página publicada está al día.
+**Siguiente (orden de Bruno, 2026-12-03):** primero la **9.13** (contar todos los directos de
+Twitch y Kick, y guardar también la cifra "antigua" para medir la pérdida), después la **4.3**
+(informe "¿Cuánto duró el interés?").
+
+**Antes:** se trabaja en `main`, todo guardado y subido; la página publicada está al día.
 Hecho el 21 nov: **7.1 Rebobinar unida a `main`** (con números que cuentan y gráficos "La línea
 avanza"), **6.1 comprobada** (guardada a las 15:41 UTC) y **6.8 publicada** (sección "¿Qué tan
 grande es GTA 6?", `#trends61`), y arreglada la prueba `probar_marcas.py`. Siguiente tarea: la
@@ -87,6 +91,7 @@ lanzamiento (revisión completa y menos alarmas por Google). Antes: 9.12 y más 
 ## Últimos cambios
 
 - 2026-11-17: estado anterior archivado en historial/ESTADO_2026-11-17.md
+- 2026-12-03: entrevista de la 4.3 (análisis "¿cuánto duró el interés?") anotada en `PLAN.md`; la 9.13 va antes, con la idea de Bruno de guardar también la cifra antigua.
 - 2026-11-24: mejorada la configuración de Claude Code (instructivo del proyecto de inglés, pasos 1 a 8, pedido de Bruno): `CLAUDE.md` nuevo (forma de trabajo por tandas con entregas cortas, tope de archivo 30.000 bytes), reglas por carpeta en `.claude/rules/`, skills `archivar` e `improve-animations`, bloqueos de `--force` (también `git -C … push` y `+rama`) y de editar `datos/` a mano, probados. Qué se eligió y por qué: `REVISION_CLAUDE_MD.md` y `AUDITORIA_PROMPTS.md`.
 - 2026-11-23: anotadas en `PLAN.md` la 9.13 (Kick se cortaba en 5.000 directos: faltaba hasta un 29 % en las horas fuertes; Twitch, un 6 %) y la 9.14 (corregir con matemáticas datos imprecisos; Bruno eligió ajustar una curva). Después, la 9.15 (horas vistas en total). Bruno aprobó el arreglo de la 9.13 y pidió dejarlo para después: no se tocó el recolector.
 - 2026-11-22: arreglado (pedido de Bruno): la tabla "Twitch y Kick, medición por medición" y "Resumen del día" se abrían siempre en el 19 nov (regla de la primera versión), también tras "Volver a hoy" del rebobinado. Ahora abren en el día más nuevo; al rebobinar, la tabla sigue en el día del momento elegido. `probar_rebobinar.py` comprueba el día al abrir y tras "Volver a hoy" (falla con lo de antes); `probar_rebobinar.py` y `probar_pagina.py`: todo bien.

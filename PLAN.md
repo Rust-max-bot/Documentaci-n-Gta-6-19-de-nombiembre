@@ -76,6 +76,12 @@ las reglas, en `CLAUDE.md`.
       corta en la página; (6) probar en una rama con "Probar fuentes" (no guarda nada) comparando
       con twitch.tv en el mismo minuto, y después `probar_pagina.py` y `probar_rebobinar.py`.
       Probado a medias el 23 nov y deshecho (pedido de Bruno): el punto 4 funcionaba.
+      **2026-12-03 (Bruno): va antes que la 4.3.** Idea de Bruno sumada: (7) guardar en cada
+      medición, junto a la cifra completa, la que habría dado la forma antigua (Twitch: hasta 60
+      páginas; Kick: hasta 5 páginas), para medir cuánto se perdía y afinar la 9.14. Ojo: con
+      pocos directos las dos dan lo mismo; lo útil para estimar el lanzamiento es cómo se reparte
+      el público entre directos grandes y chicos. Agrega un campo a lo que se guarda: confirmar
+      el nombre con Bruno antes.
 - [ ] **9.14 Corregir con matemáticas datos que pueden ser imprecisos** (idea de Bruno,
       2026-11-23, para después de la 9.13; investigar antes de hacer nada). **Método elegido por
       Bruno: ajustar una curva** (2026-11-23). Ordenados de más a menos público, los canales de
@@ -103,6 +109,17 @@ las reglas, en `CLAUDE.md`.
       (2) cada resultado dice con qué configuración y marcas de qué fecha se sacó; (3) lo
       importante de YouTube se calcula con todos los videos y con "el de Rust" (si difieren
       mucho, eso es un dato); (4) lo principal, con Twitch y Kick por categoría.
+      **Entrevista del 2026-12-03 (Bruno), después de la 9.13.** Pregunta: ¿cuánto duró el
+      interés tras el lanzamiento? Por fuente: día más fuerte, **mitad** (día en que cae a la
+      mitad) y **estabilidad** (desde el día X, 7 días seguidos dentro de ±15 % de su promedio;
+      si aún no alcanza: "parece desde X, falta confirmar"). Cada día, máximo y promedio lado a
+      lado, cortado a medianoche de Santiago. Todas las fuentes; primero Twitch y Google Trends,
+      luego Kick, YouTube y noticias. Días con huecos: se usan con ⚠; con más de 4 horas sin
+      medir, fuera. La corrección por curva (9.14) va después, al lado y marcada como estimación.
+      Salida: **primero un informe Markdown en el repo** (tabla + barras de texto + avisos y
+      configuración usada), que se rehace con cada medición; a la página, después y con opciones
+      de diseño. Riesgo a revisar: Trends es relativo (0–100); ver si días distintos se pueden
+      comparar. Segunda etapa: comparar con otros juegos (`twitch_ranking`, `kick_ranking`).
 - [ ] **7.13 Sección de memes** (pedido de Bruno, 2026-11-15; investigar antes de hacer nada).
       Va con la "búsqueda calmada". A investigar: de dónde salen (imágenes de Reddit ya
       guardadas, Know Your Meme, o memes que Bruno suba como en el álbum); derechos de autor (la
