@@ -2,7 +2,7 @@
 
 > Informe automático (tarea 4.3). Se rehace con cada medición: **no editar a mano.** Sale solo de `analisis/tabla_horas.csv`, que sale de `datos/` sin tocarlo.
 
-**Configuración:** datos hasta 2026-12-03T16:07:35Z (UTC) · generado el 2026-12-03 16:21 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
+**Configuración:** datos hasta 2026-12-03T16:07:35Z (UTC) · generado el 2026-12-03 16:25 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
 
 **Cómo leerlo:** *día más fuerte* es el día de valor más alto; *cayó a la mitad*, el primer día después con la mitad o menos; *se estabilizó*, desde qué día dejó de bajar.
 
@@ -233,6 +233,82 @@ El de Rust (barra) y todos los videos:
 - *Todos* = todos los videos seguidos; *el de Rust* = solo los que muestra la página. Si las dos difieren mucho, eso también es un dato.
 - Configuración de "el de Rust": filtro modo "estricto", palabras excluidas: roblox; marcas de Rust (5 videos marcados), la más nueva del 2026-11-18.
 
+# Segunda etapa: GTA 6 contra lo que se ve todos los días
+
+Cuántas veces GTA 6 tiene el público de **Just Chatting** (la categoría más grande y estable) y de **GTA V**. Si la proporción deja de bajar, GTA 6 se asentó como un juego grande más, aunque sus cifras sean menores que en el lanzamiento.
+
+## Twitch: GTA 6 frente a Just Chatting y GTA V (promedio del día)
+
+Columna de la tabla: `twitch_gta6_pct_just_chatting / twitch_gta6_pct_gta5`.
+
+| Medida | Veces GTA V | Veces Just Chatting |
+|---|---|---|
+| Día más fuerte | 19 nov (63,0×) | 18 nov (8,8×) |
+| Cayó a la mitad | 23 nov (4 días) | 22 nov (4 días) |
+| Se estabilizó | todavía no | parece desde 28 nov (~0,8×), falta confirmar |
+
+Veces Just Chatting (barra) y veces GTA V:
+
+```
+13 nov  fuera: 18 horas sin dato
+14 nov  █                               0,0×  GTA V 0,0×
+15 nov  █                               0,0×  GTA V 0,0×
+16 nov  █                               0,0×  GTA V 0,0×
+17 nov  █                               0,0×  GTA V 0,1×
+18 nov  ████████████████████████        8,8×  GTA V 45,7×
+19 nov  █████████████████████           7,8×  GTA V 63,0×  ← lanzamiento
+20 nov  █████████████████               6,2×  GTA V 48,3×
+21 nov  ████████████                    4,5×  GTA V 32,9×
+22 nov  ██████████                      3,6×  GTA V 32,9×
+23 nov  ███████                         2,5×  GTA V 25,0×
+24 nov  ██████                          2,3×  GTA V 17,0×
+25 nov  ██████                          2,1×  GTA V 13,8×  ⚠ faltan 1 h
+26 nov  █████                           2,0×  GTA V 12,4×
+27 nov  ███                             1,0×  GTA V 9,4×
+28 nov  ██                              0,9×  GTA V 7,9×
+29 nov  ███                             0,9×  GTA V 8,4×
+30 nov  ██                              0,8×  GTA V 8,1×
+ 1 dic  ██                              0,7×  GTA V 6,1×
+ 2 dic  ██                              0,8×  GTA V 5,9×
+```
+
+- Twitch: con los 100 directos más vistos de cada categoría (la API no da el total de las demás); es la misma aproximación para las tres, así que la proporción es justa.
+- Puesto medio de GTA 6 entre todas las categorías, por día: 18 nov 4,7 · 19 nov 1,0 · 20 nov 1,0 · 21 nov 1,0 · 22 nov 1,0 · 23 nov 1,0 · 24 nov 1,0 · 25 nov 1,0 · 26 nov 1,0 · 27 nov 1,2 · 28 nov 1,8 · 29 nov 1,6 · 30 nov 1,9 · 1 dic 2,0 · 2 dic 2,4.
+
+## Kick: GTA 6 frente a Just Chatting y GTA V (promedio del día)
+
+Columna de la tabla: `kick_gta6_pct_just_chatting / kick_gta6_pct_gta5`.
+
+| Medida | Veces GTA V | Veces Just Chatting |
+|---|---|---|
+| Día más fuerte | 19 nov (16,0×) | 19 nov (6,8×) |
+| Cayó a la mitad | 24 nov (5 días) | 22 nov (3 días) |
+| Se estabilizó | todavía no | todavía no |
+
+Veces Just Chatting (barra) y veces GTA V:
+
+```
+18 nov  fuera: 11 horas sin dato
+19 nov  ████████████████████████        6,8×  GTA V 16,0×  ← lanzamiento
+20 nov  ████████████████                4,5×  GTA V 11,9×
+21 nov  ██████████████                  3,8×  GTA V 10,7×
+22 nov  █████████                       2,5×  GTA V 9,7×
+23 nov  ███████                         2,0×  GTA V 8,1×
+24 nov  ██████                          1,6×  GTA V 4,7×
+25 nov  ██████                          1,6×  GTA V 3,6×  ⚠ faltan 1 h
+26 nov  ███                             1,0×  GTA V 3,0×
+27 nov  ███                             1,0×  GTA V 2,3×
+28 nov  ███                             0,7×  GTA V 1,7×
+29 nov  ██                              0,6×  GTA V 1,5×
+30 nov  ██                              0,7×  GTA V 1,7×
+ 1 dic  ██                              0,5×  GTA V 1,3×
+ 2 dic  ██                              0,4×  GTA V 1,1×  ⚠ faltan 1 h
+```
+
+- Kick: con la cifra completa de cada categoría (el ranking lee todos los directos de Kick); las mediciones en que el ranking quedó incompleto no cuentan.
+- Puesto medio de GTA 6 entre todas las categorías, por día: 19 nov 1,0 · 20 nov 1,0 · 21 nov 1,0 · 22 nov 1,1 · 23 nov 1,0 · 24 nov 1,1 · 25 nov 1,1 · 26 nov 1,7 · 27 nov 2,1 · 28 nov 2,4 · 29 nov 2,7 · 30 nov 2,8 · 1 dic 2,8 · 2 dic 3,3.
+
 ## Pendiente
 
-- Comparación con otros juegos (segunda etapa).
+- Llevar los resultados a la página (con opciones de diseño antes).
+- Google Trends da errores 429 seguidos desde el 3 dic: si siguen, sus días saldrán con ⚠.

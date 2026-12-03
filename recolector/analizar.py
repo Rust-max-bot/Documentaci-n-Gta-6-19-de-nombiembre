@@ -48,7 +48,15 @@ COLUMNAS = [
     "trailers_estado", "trailers_visitas_total", "trailers_medidos",
     "reddit_estado", "reddit_nuevas",
     "youtube_estado", "youtube_videos_comunes", "youtube_ganadas_todos", "youtube_ganadas_rust",
+    # Segunda etapa (Bruno, 2026-12-03): GTA 6 contra lo que se ve todos los días.
+    "twitch_top100_gta6", "twitch_top100_gta5", "twitch_top100_just_chatting",
+    "twitch_gta6_pct_just_chatting", "twitch_gta6_pct_gta5",
+    "kick_cat_gta6", "kick_cat_gta5", "kick_cat_just_chatting",
+    "kick_gta6_pct_just_chatting", "kick_gta6_pct_gta5",
 ]
+# Categorías para comparar (ids verificados en datos/: aparecen en todas las mediciones del ranking).
+TWITCH_IDS = {"gta6": "1867279146", "gta5": "32982", "just_chatting": "509658"}
+KICK_IDS = {"gta6": 13155, "gta5": 8, "just_chatting": 15}
 YOUTUBE_BUSQUEDAS = ("youtube", "youtube_largos", "youtube_es")
 # Fuente en datos/ -> prefijo de sus columnas
 FUENTES = {"twitch": "twitch", "kick": "kick", "twitch_ranking": "twitch_ranking", "kick_ranking": "kick_ranking",
@@ -172,6 +180,21 @@ def youtube_ganadas(medidas, filtro):
     return salida
 
 
+def pct(a, b):
+    return round(100 * a / b) if isinstance(a, int) and isinstance(b, int) and b > 0 else ""
+
+
+def comparar(f, comparadas, ids, campo, pre):
+    """Espectadores de GTA 6, GTA 5 y Just Chatting de un ranking, y GTA 6 como % de cada uno."""
+    por_id = {c.get("id"): c.get(campo) for c in comparadas or []}
+    v = {k: por_id.get(i) for k, i in ids.items()}
+    for k, x in v.items():
+        f[f"{pre}_{k}"] = x if isinstance(x, int) else ""
+    tw = pre.startswith("twitch")
+    f[("twitch" if tw else "kick") + "_gta6_pct_just_chatting"] = pct(v["gta6"], v["just_chatting"])
+    f[("twitch" if tw else "kick") + "_gta6_pct_gta5"] = pct(v["gta6"], v["gta5"])
+
+
 def fila(m, est, trends, cadena, yt):
     t = datetime.strptime(m["t"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     loc = t.astimezone(SANTIAGO)
@@ -199,9 +222,13 @@ def fila(m, est, trends, cadena, yt):
     if ok("twitch_ranking"):
         rk = m["twitch_ranking"]
         f.update(twitch_puesto_gta6=rk.get("puesto_gta6") or "", twitch_puesto_gta5=rk.get("puesto_gta5") or "")
+        # Twitch: los 100 directos más vistos de cada categoría (aproximación igual para todas).
+        comparar(f, rk.get("comparadas"), TWITCH_IDS, "espectadores_top100", "twitch_top100")
     if ok("kick_ranking"):
         kr = m["kick_ranking"]
         f.update(kick_puesto_gta6=kr.get("puesto_gta6") or "", kick_puesto_gta5=kr.get("puesto_gta5") or "")
+        if kr.get("completo"):   # Kick: cifra completa de cada categoría, solo si leyó todos los directos
+            comparar(f, kr.get("comparadas"), KICK_IDS, "espectadores", "kick_cat")
     # Trends: el interés de la última hora completa, tomado de la medición más nueva que la trae
     # (igual que la página). Así una hora que falló se tapa con la medición siguiente.
     hora = hora_de_medicion(m["t"])

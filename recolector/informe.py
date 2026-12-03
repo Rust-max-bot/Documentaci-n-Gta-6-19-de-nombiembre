@@ -183,7 +183,7 @@ def seccion(titulo, dias, fmt, avisos, fuente, claves=DOS_MEDIDAS, etiqueta="má
         lineas.append(f"| {nombre} | " + " | ".join(t[i] for t in textos) + " |")
     bar, nombre_bar = claves[-1]
     extra = claves[0][0] if len(claves) > 1 else None
-    lineas += ["", f"{nombre_bar} (barra)" + (f" y {claves[0][1].lower()}" if extra else "") + ":", "", "```"]
+    lineas += ["", f"{nombre_bar} (barra)" + (f" y {claves[0][1][0].lower() + claves[0][1][1:]}" if extra else "") + ":", "", "```"]
     tope = max((x[bar] for x in dias.values() if not x["fuera"]), default=0) or 1
     for d, x in dias.items():
         if x["fuera"]:
@@ -268,8 +268,33 @@ def escribir(filas, ahora=None):
         "Configuración de \"el de Rust\": " + configuracion_videos() + ".",
     ], "youtube_ganadas_todos / youtube_ganadas_rust",
         claves=(("todos", "Todos los videos"), ("rust", "El de Rust")), etiqueta="todos")
+    # Segunda etapa (Bruno, 2026-12-03): GTA 6 contra lo que se ve todos los días. Si la proporción
+    # deja de bajar, GTA 6 se asentó como un juego grande más aunque sus cifras sean menores.
+    veces = lambda v: f"{v / 100:.1f}×".replace(".", ",")
+    lineas += ["# Segunda etapa: GTA 6 contra lo que se ve todos los días", "",
+               "Cuántas veces GTA 6 tiene el público de **Just Chatting** (la categoría más grande y "
+               "estable) y de **GTA V**. Si la proporción deja de bajar, GTA 6 se asentó como un juego "
+               "grande más, aunque sus cifras sean menores que en el lanzamiento.", ""]
+    for nombre, pre, nota in (
+        ("Twitch", "twitch", "Twitch: con los 100 directos más vistos de cada categoría (la API no da el "
+         "total de las demás); es la misma aproximación para las tres, así que la proporción es justa."),
+        ("Kick", "kick", "Kick: con la cifra completa de cada categoría (el ranking lee todos los directos "
+         "de Kick); las mediciones en que el ranking quedó incompleto no cuentan."),
+    ):
+        jc = por_dia(puntos(filas, f"{pre}_gta6_pct_just_chatting"), hoy)
+        g5 = por_dia(puntos(filas, f"{pre}_gta6_pct_gta5"), hoy)
+        puesto = por_dia(puntos(filas, f"{pre}_puesto_gta6"), hoy)
+        dias = {d: dict(x, vs_jc=x["prom"], vs_gta5=g5[d]["prom"] if d in g5 else 0) for d, x in jc.items()}
+        puestos = " · ".join(f"{fecha(d)} {x['prom']:.1f}".replace(".", ",")
+                             for d, x in puesto.items() if not x["fuera"])
+        lineas += seccion(f"{nombre}: GTA 6 frente a Just Chatting y GTA V (promedio del día)", dias, veces, [
+            nota,
+            "Puesto medio de GTA 6 entre todas las categorías, por día: " + (puestos or "sin datos") + ".",
+        ], f"{pre}_gta6_pct_just_chatting / {pre}_gta6_pct_gta5",
+            claves=(("vs_gta5", "Veces GTA V"), ("vs_jc", "Veces Just Chatting")), etiqueta="GTA V")
     lineas += ["## Pendiente", "",
-               "- Comparación con otros juegos (segunda etapa).", ""]
+               "- Llevar los resultados a la página (con opciones de diseño antes).",
+               "- Google Trends da errores 429 seguidos desde el 3 dic: si siguen, sus días saldrán con ⚠.", ""]
     SALIDA.write_text("\n".join(lineas), encoding="utf-8")
     return SALIDA
 

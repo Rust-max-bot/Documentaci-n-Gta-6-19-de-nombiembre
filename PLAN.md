@@ -141,7 +141,10 @@ las reglas, en `CLAUDE.md`.
       día; tráilers, visitas ganadas por día (fuera el 17 nov: pasó de 4 a 7 tráilers).
       **YouTube** (Bruno eligió "visitas ganadas"): suma de lo que sube cada video seguido entre
       dos mediciones, con todos y con "el de Rust", y la configuración del filtro y las marcas.
-      **Paso 4 terminado.** Sigue: segunda etapa (otros juegos) o llevar resultados a la página. **Trends:** 429 cada vez más seguido (5 huecos el 2 dic, 12 el 3 dic);
+      **Paso 4 terminado.** **Segunda etapa hecha** (Bruno eligió "contra lo que se ve todos los
+      días"): GTA 6 como veces Just Chatting y veces GTA V, por día, en Twitch (100 directos más
+      vistos de cada una) y Kick (cifra completa), con su puesto medio. Sigue: llevar resultados a
+      la página (opciones de diseño antes). Idea para después: GTA 5 en 2013 con Trends mensual. **Trends:** 429 cada vez más seguido (5 huecos el 2 dic, 12 el 3 dic);
       no se arregla de inmediato: vigilar unos días antes de tocar el recolector.
 - [ ] **7.13 Sección de memes** (pedido de Bruno, 2026-11-15; investigar antes de hacer nada).
       Va con la "búsqueda calmada". A investigar: de dónde salen (imágenes de Reddit ya
