@@ -44,7 +44,7 @@ COLUMNAS = [
     "kick_ranking_estado", "kick_puesto_gta6", "kick_puesto_gta5",
     "trends_estado", "trends_hora_utc", "trends_interes", "trends_encadenado",
     "noticias_estado", "noticias_nuevas",
-    "trailers_estado", "trailers_visitas_total",
+    "trailers_estado", "trailers_visitas_total", "trailers_medidos",
     "reddit_estado", "reddit_nuevas",
 ]
 # Fuente en datos/ -> prefijo de sus columnas
@@ -168,8 +168,10 @@ def fila(m, est, trends, cadena):
     if ok("noticias"):
         f["noticias_nuevas"] = len(m["noticias"].get("nuevas") or [])
     if ok("youtube_trailers"):
-        f["trailers_visitas_total"] = sum(v["visitas"] for v in m["youtube_trailers"]["videos"]
-                                          if isinstance(v.get("visitas"), int))
+        con = [v["visitas"] for v in m["youtube_trailers"]["videos"] if isinstance(v.get("visitas"), int)]
+        # Cuántos tráilers suman el total: si cambia (4 -> 7 el 17 nov), el total salta sin que nadie
+        # haya visto nada; el informe no cuenta ese día como visitas ganadas.
+        f.update(trailers_visitas_total=sum(con), trailers_medidos=len(con))
     if ok("reddit"):
         f["reddit_nuevas"] = m["reddit"].get("nuevas", "")
     return f

@@ -65,9 +65,31 @@ def por_dia(pts, hoy):
         if d >= hoy:
             continue
         falta = 24 - len(horas[d])
-        dias[d] = {"max": max(valores[d]), "prom": sum(valores[d]) / len(valores[d]),
+        dias[d] = {"max": max(valores[d]), "min": min(valores[d]), "prom": sum(valores[d]) / len(valores[d]),
+                   "total": sum(valores[d]), "ultimo": valores[d][-1],
                    "horas_falta": falta, "fuera": falta > DIA_HORAS_FALTA_MAX}
     return dias
+
+
+def ganancia_diaria(dias, cuantos):
+    """Para un contador que solo crece (visitas de los tráilers): cuánto subió cada día, como el
+    último valor del día menos el último del día anterior. El día queda fuera si falta el día
+    anterior, si alguno de los dos quedó fuera o si cambió cuántos videos suman el total
+    (cuantos: la serie diaria del número de videos)."""
+    salida = {}
+    for d, x in dias.items():
+        antes = dias.get(d - timedelta(days=1))
+        if antes is None:
+            continue
+        n_hoy, n_antes = cuantos.get(d), cuantos.get(d - timedelta(days=1))
+        motivo = None
+        if x["fuera"] or antes["fuera"]:
+            motivo = "faltan horas ese día o el anterior"
+        elif not n_hoy or not n_antes or n_hoy["min"] != n_hoy["max"] or n_hoy["min"] != n_antes["max"]:
+            motivo = "cambió cuántos videos se miden"
+        salida[d] = {"ganancia": x["ultimo"] - antes["ultimo"], "horas_falta": x["horas_falta"],
+                     "fuera": motivo is not None, "motivo": motivo}
+    return salida
 
 
 def medidas(dias, clave):
@@ -113,7 +135,8 @@ def texto_medidas(r, fmt):
     if not r:
         return ["sin días completos", "—", "—"]
     pico = f"{fecha(r['pico'])} ({fmt(r['valor'])})"
-    mitad = f"{fecha(r['mitad'])} ({(r['mitad'] - r['pico']).days} días)" if r["mitad"] else "todavía no"
+    n = (r["mitad"] - r["pico"]).days if r["mitad"] else 0
+    mitad = f"{fecha(r['mitad'])} ({n} {'día' if n == 1 else 'días'})" if r["mitad"] else "todavía no"
     if r["estable"] is None:
         estable = "todavía no"
     elif r["estable_seguro"]:
@@ -123,23 +146,30 @@ def texto_medidas(r, fmt):
     return [pico, mitad, estable]
 
 
-def seccion(titulo, dias, fmt, avisos, fuente):
-    rm, rp = medidas(dias, "max"), medidas(dias, "prom")
+DOS_MEDIDAS = (("max", "Máximo del día"), ("prom", "Promedio del día"))
+
+
+def seccion(titulo, dias, fmt, avisos, fuente, claves=DOS_MEDIDAS):
+    """claves: las series diarias que se comparan lado a lado. La barra usa la última (con dos
+    medidas, el promedio) y, si hay dos, la primera va escrita al lado."""
+    textos = [texto_medidas(medidas(dias, c), fmt) for c, _ in claves]
     lineas = [f"## {titulo}", "", f"Columna de la tabla: `{fuente}`.", "",
-              "| Medida | Máximo del día | Promedio del día |", "|---|---|---|"]
-    for nombre, a, b in zip(("Día más fuerte", "Cayó a la mitad", "Se estabilizó"),
-                            texto_medidas(rm, fmt), texto_medidas(rp, fmt)):
-        lineas.append(f"| {nombre} | {a} | {b} |")
-    lineas += ["", "Promedio de cada día (barra) y máximo del día:", "", "```"]
-    tope = max((x["prom"] for x in dias.values() if not x["fuera"]), default=0) or 1
+              "| Medida | " + " | ".join(n for _, n in claves) + " |", "|---" * (len(claves) + 1) + "|"]
+    for i, nombre in enumerate(("Día más fuerte", "Cayó a la mitad", "Se estabilizó")):
+        lineas.append(f"| {nombre} | " + " | ".join(t[i] for t in textos) + " |")
+    bar, nombre_bar = claves[-1]
+    extra = claves[0][0] if len(claves) > 1 else None
+    lineas += ["", f"{nombre_bar} (barra)" + (f" y {claves[0][1].lower()}" if extra else "") + ":", "", "```"]
+    tope = max((x[bar] for x in dias.values() if not x["fuera"]), default=0) or 1
     for d, x in dias.items():
         if x["fuera"]:
-            lineas.append(f"{fecha(d):>6}  fuera: {x['horas_falta']} horas sin dato")
+            lineas.append(f"{fecha(d):>6}  fuera: " + (x.get("motivo") or f"{x['horas_falta']} horas sin dato"))
             continue
-        barra = "█" * max(1, round(BARRA * x["prom"] / tope))
+        barra = "█" * max(1, round(BARRA * max(x[bar], 0) / tope)) if x[bar] > 0 else ""
         marca = f"  ⚠ faltan {x['horas_falta']} h" if x["horas_falta"] else ""
         lanz = "  ← lanzamiento" if d == LANZAMIENTO else ""
-        lineas.append(f"{fecha(d):>6}  {barra:<{BARRA}} {fmt(x['prom']):>9}  máx {fmt(x['max'])}{marca}{lanz}")
+        al_lado = f"  máx {fmt(x[extra])}" if extra else ""
+        lineas.append(f"{fecha(d):>6}  {barra:<{BARRA}} {fmt(x[bar]):>11}{al_lado}{marca}{lanz}")
     lineas += ["```", ""]
     lineas += [f"- {a}" for a in avisos]
     return lineas + [""]
@@ -183,8 +213,25 @@ def escribir(filas, ahora=None):
     ]
     for titulo, col, hora_col, fmt, avisos in fuentes:
         lineas += seccion(titulo, por_dia(puntos(filas, col, hora_col), hoy), fmt, avisos, col)
+    # Noticias: "nuevas" son los titulares nuevos desde la medición anterior, así que lo que vale
+    # es la suma del día (el máximo o el promedio por medición dependen de cada cuánto se medía).
+    lineas += seccion("Noticias: titulares nuevos de \"GTA 6\" en Google Noticias",
+                      por_dia(puntos(filas, "noticias_nuevas"), hoy), miles, [
+                          "Una sola medida: el total de titulares nuevos del día.",
+                          "Google Noticias entrega hasta 100 titulares por consulta: en las horas muy movidas "
+                          "el total del día se queda corto (es un mínimo).",
+                      ], "noticias_nuevas", claves=(("total", "Total del día"),))
+    # Tráilers: las visitas solo suben; lo que mide el interés es cuánto subieron cada día.
+    lineas += seccion("Tráilers oficiales de Rockstar: visitas ganadas por día",
+                      ganancia_diaria(por_dia(puntos(filas, "trailers_visitas_total"), hoy),
+                                      por_dia(puntos(filas, "trailers_medidos"), hoy)), miles, [
+                          "Una sola medida: las visitas que sumaron ese día los tráilers oficiales medidos "
+                          "(último valor del día menos el del día anterior).",
+                          "El 17 nov se pasó de 4 a 7 tráilers medidos: ese día queda fuera, porque el "
+                          "total saltó por los 3 nuevos y no por visitas ganadas.",
+                      ], "trailers_visitas_total", claves=(("ganancia", "Visitas ganadas en el día"),))
     lineas += ["## Pendiente", "",
-               "- Noticias, tráilers y YouTube de búsqueda (todos los videos y \"el de Rust\").",
+               "- YouTube de búsqueda (todos los videos y \"el de Rust\").",
                "- Comparación con otros juegos (segunda etapa).", ""]
     SALIDA.write_text("\n".join(lineas), encoding="utf-8")
     return SALIDA

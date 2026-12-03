@@ -137,7 +137,10 @@ las reglas, en `CLAUDE.md`.
       `recolector/informe.py`; `analizar.py` rehace tabla e informe): Twitch, Trends y Kick.
       **Corre sola** desde el 3 dic: paso "Rehacer el análisis" en `recolectar.yml`, tras guardar
       la medición, en un commit aparte y con `continue-on-error` (si falla, la medición ya está a
-      salvo). Faltan noticias, tráilers y YouTube de búsqueda.
+      salvo). **Noticias y tráilers** en el informe (3 dic): noticias, total de titulares nuevos del
+      día; tráilers, visitas ganadas por día (fuera el 17 nov: pasó de 4 a 7 tráilers). Falta
+      YouTube de búsqueda. **Trends:** 429 cada vez más seguido (5 huecos el 2 dic, 12 el 3 dic);
+      no se arregla de inmediato: vigilar unos días antes de tocar el recolector.
 - [ ] **7.13 Sección de memes** (pedido de Bruno, 2026-11-15; investigar antes de hacer nada).
       Va con la "búsqueda calmada". A investigar: de dónde salen (imágenes de Reddit ya
       guardadas, Know Your Meme, o memes que Bruno suba como en el álbum); derechos de autor (la

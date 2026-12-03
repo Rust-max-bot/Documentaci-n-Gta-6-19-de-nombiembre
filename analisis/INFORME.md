@@ -2,7 +2,7 @@
 
 > Informe automático (tarea 4.3). Se rehace con cada medición: **no editar a mano.** Sale solo de `analisis/tabla_horas.csv`, que sale de `datos/` sin tocarlo.
 
-**Configuración:** datos hasta 2026-12-03T16:07:35Z (UTC) · generado el 2026-12-03 16:08 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
+**Configuración:** datos hasta 2026-12-03T16:07:35Z (UTC) · generado el 2026-12-03 16:15 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
 
 **Cómo leerlo:** *día más fuerte* es el día de valor más alto; *cayó a la mitad*, el primer día después con la mitad o menos; *se estabilizó*, desde qué día dejó de bajar.
 
@@ -16,30 +16,30 @@ Columna de la tabla: `twitch_espectadores`.
 | Cayó a la mitad | 21 nov (3 días) | 21 nov (3 días) |
 | Se estabilizó | parece desde 28 nov (~366.558), falta confirmar | parece desde 27 nov (~225.411), falta confirmar |
 
-Promedio de cada día (barra) y máximo del día:
+Promedio del día (barra) y máximo del día:
 
 ```
 12 nov  fuera: 19 horas sin dato
-13 nov  █                              554  máx 2.183
-14 nov  █                              687  máx 2.112
-15 nov  █                            1.050  máx 2.388
-16 nov  █                            1.501  máx 3.025
-17 nov  █                            5.187  máx 16.324
-18 nov  ████████████████████████ 1.778.119  máx 3.189.635
-19 nov  ████████████████████     1.504.247  máx 2.336.772  ← lanzamiento
-20 nov  ██████████████           1.073.294  máx 1.681.228
-21 nov  ███████████                793.763  máx 1.124.675
-22 nov  ██████████                 776.718  máx 1.311.809
-23 nov  ████████                   595.740  máx 973.326
-24 nov  ███████                    484.740  máx 824.879
-25 nov  ██████                     436.672  máx 727.061  ⚠ faltan 1 h
-26 nov  █████                      354.990  máx 660.284
-27 nov  ███                        247.713  máx 439.605
-28 nov  ███                        238.032  máx 382.727
-29 nov  ███                        238.107  máx 394.074
-30 nov  ███                        224.518  máx 376.345
- 1 dic  ███                        211.776  máx 337.565
- 2 dic  ███                        192.319  máx 342.080
+13 nov  █                                554  máx 2.183
+14 nov  █                                687  máx 2.112
+15 nov  █                              1.050  máx 2.388
+16 nov  █                              1.501  máx 3.025
+17 nov  █                              5.187  máx 16.324
+18 nov  ████████████████████████   1.778.119  máx 3.189.635
+19 nov  ████████████████████       1.504.247  máx 2.336.772  ← lanzamiento
+20 nov  ██████████████             1.073.294  máx 1.681.228
+21 nov  ███████████                  793.763  máx 1.124.675
+22 nov  ██████████                   776.718  máx 1.311.809
+23 nov  ████████                     595.740  máx 973.326
+24 nov  ███████                      484.740  máx 824.879
+25 nov  ██████                       436.672  máx 727.061  ⚠ faltan 1 h
+26 nov  █████                        354.990  máx 660.284
+27 nov  ███                          247.713  máx 439.605
+28 nov  ███                          238.032  máx 382.727
+29 nov  ███                          238.107  máx 394.074
+30 nov  ███                          224.518  máx 376.345
+ 1 dic  ███                          211.776  máx 337.565
+ 2 dic  ███                          192.319  máx 342.080
 ```
 
 - Hasta el 3 dic (9.13) se leía solo parte de los directos: esas cifras son un mínimo (un 6 % menos en una comparación con twitch.tv; el 3 dic, un 2,5 %). Desde el 3 dic se cuentan todos.
@@ -54,30 +54,30 @@ Columna de la tabla: `trends_encadenado`.
 | Cayó a la mitad | 25 nov (7 días) | 24 nov (5 días) |
 | Se estabilizó | parece desde 30 nov (~38), falta confirmar | parece desde 30 nov (~26), falta confirmar |
 
-Promedio de cada día (barra) y máximo del día:
+Promedio del día (barra) y máximo del día:
 
 ```
 12 nov  fuera: 18 horas sin dato
-13 nov  ███                             11  máx 14
-14 nov  ███                             11  máx 14
-15 nov  ████                            12  máx 16
-16 nov  █████                           15  máx 21
-17 nov  ███████                         22  máx 34
-18 nov  ███████████████████             63  máx 100
-19 nov  ████████████████████████        78  máx 100  ← lanzamiento
-20 nov  ████████████████████            63  máx 86
-21 nov  ██████████████████              59  máx 78
-22 nov  █████████████████               55  máx 74
-23 nov  ██████████████                  45  máx 62
-24 nov  ████████████                    39  máx 55
-25 nov  ███████████                     36  máx 50  ⚠ faltan 1 h
-26 nov  ██████████                      34  máx 48
-27 nov  ██████████                      34  máx 50
-28 nov  ███████████                     36  máx 51
-29 nov  ███████████                     36  máx 47
-30 nov  █████████                       28  máx 41
- 1 dic  ████████                        26  máx 37
- 2 dic  ███████                         23  máx 35
+13 nov  ███                               11  máx 14
+14 nov  ███                               11  máx 14
+15 nov  ████                              12  máx 16
+16 nov  █████                             15  máx 21
+17 nov  ███████                           22  máx 34
+18 nov  ███████████████████               63  máx 100
+19 nov  ████████████████████████          78  máx 100  ← lanzamiento
+20 nov  ████████████████████              63  máx 86
+21 nov  ██████████████████                59  máx 78
+22 nov  █████████████████                 55  máx 74
+23 nov  ██████████████                    45  máx 62
+24 nov  ████████████                      39  máx 55
+25 nov  ███████████                       36  máx 50  ⚠ faltan 1 h
+26 nov  ██████████                        34  máx 48
+27 nov  ██████████                        34  máx 50
+28 nov  ███████████                       36  máx 51
+29 nov  ███████████                       36  máx 47
+30 nov  █████████                         28  máx 41
+ 1 dic  ████████                          26  máx 37
+ 2 dic  ███████                           23  máx 35
 ```
 
 - **Estimación:** cada medición de Trends viene en su propia escala; se pasaron todas a una sola encadenándolas (100 = la hora más alta). Comprobada contra la serie diaria de Google hasta el 20 nov (difiere 0 a 2 puntos; 18 nov: 71 contra 79). Después no hay referencia.
@@ -93,31 +93,107 @@ Columna de la tabla: `kick_espectadores_completo`.
 | Cayó a la mitad | 23 nov (4 días) | 22 nov (3 días) |
 | Se estabilizó | parece desde 28 nov (~228.150), falta confirmar | parece desde 29 nov (~129.561), falta confirmar |
 
-Promedio de cada día (barra) y máximo del día:
+Promedio del día (barra) y máximo del día:
 
 ```
-16 nov  █                            2.508  máx 7.363  ⚠ faltan 1 h
-17 nov  █                            3.989  máx 26.822
-18 nov  ██████████████████         805.840  máx 1.433.865
-19 nov  ████████████████████████ 1.051.775  máx 1.573.550  ← lanzamiento
-20 nov  ████████████████           721.943  máx 1.222.063
-21 nov  █████████████              578.001  máx 1.098.905
-22 nov  ███████████                497.299  máx 791.359  ⚠ faltan 1 h
-23 nov  ██████████                 424.315  máx 711.550  ⚠ faltan 1 h
-24 nov  ████████                   351.187  máx 613.474  ⚠ faltan 1 h
-25 nov  ███████                    290.222  máx 471.808  ⚠ faltan 1 h
-26 nov  █████                      226.316  máx 348.989
-27 nov  ████                       190.073  máx 303.099
-28 nov  ████                       164.666  máx 247.491
-29 nov  ███                        144.785  máx 261.906
-30 nov  ███                        134.122  máx 221.352
- 1 dic  ███                        124.727  máx 203.185
- 2 dic  ███                        114.609  máx 206.816
+16 nov  █                              2.508  máx 7.363  ⚠ faltan 1 h
+17 nov  █                              3.989  máx 26.822
+18 nov  ██████████████████           805.840  máx 1.433.865
+19 nov  ████████████████████████   1.051.775  máx 1.573.550  ← lanzamiento
+20 nov  ████████████████             721.943  máx 1.222.063
+21 nov  █████████████                578.001  máx 1.098.905
+22 nov  ███████████                  497.299  máx 791.359  ⚠ faltan 1 h
+23 nov  ██████████                   424.315  máx 711.550  ⚠ faltan 1 h
+24 nov  ████████                     351.187  máx 613.474  ⚠ faltan 1 h
+25 nov  ███████                      290.222  máx 471.808  ⚠ faltan 1 h
+26 nov  █████                        226.316  máx 348.989
+27 nov  ████                         190.073  máx 303.099
+28 nov  ████                         164.666  máx 247.491
+29 nov  ███                          144.785  máx 261.906
+30 nov  ███                          134.122  máx 221.352
+ 1 dic  ███                          124.727  máx 203.185
+ 2 dic  ███                          114.609  máx 206.816
 ```
 
 - Desde el 16 nov. Si una medición quedó cortada (5.000 directos), se usa el conteo completo del ranking de Kick de esa misma medición; si no había, la hora queda sin dato.
 
+## Noticias: titulares nuevos de "GTA 6" en Google Noticias
+
+Columna de la tabla: `noticias_nuevas`.
+
+| Medida | Total del día |
+|---|---|
+| Día más fuerte | 18 nov (271) |
+| Cayó a la mitad | 21 nov (3 días) |
+| Se estabilizó | todavía no |
+
+Total del día (barra):
+
+```
+12 nov  fuera: 19 horas sin dato
+13 nov  ███████                           75
+14 nov  ███████                           76
+15 nov  ███████                           77
+16 nov  █████████                        102  ⚠ faltan 2 h
+17 nov  ███████████████                  169  ⚠ faltan 1 h
+18 nov  ████████████████████████         271
+19 nov  ███████████████                  167  ← lanzamiento
+20 nov  ███████████████                  169
+21 nov  ██████████                       111
+22 nov  ████████                          91  ⚠ faltan 1 h
+23 nov  ████████████████                 177
+24 nov  ████████████                     137  ⚠ faltan 1 h
+25 nov  █████████████                    144  ⚠ faltan 2 h
+26 nov  ████████████                     139
+27 nov  ██████████████                   155  ⚠ faltan 2 h
+28 nov  ████████                          88  ⚠ faltan 1 h
+29 nov  ████████                          95
+30 nov  ██████████████                   157  ⚠ faltan 1 h
+ 1 dic  ██████████                       116
+ 2 dic  █████████                        107  ⚠ faltan 1 h
+```
+
+- Una sola medida: el total de titulares nuevos del día.
+- Google Noticias entrega hasta 100 titulares por consulta: en las horas muy movidas el total del día se queda corto (es un mínimo).
+
+## Tráilers oficiales de Rockstar: visitas ganadas por día
+
+Columna de la tabla: `trailers_visitas_total`.
+
+| Medida | Visitas ganadas en el día |
+|---|---|
+| Día más fuerte | 18 nov (7.051.488) |
+| Cayó a la mitad | 20 nov (2 días) |
+| Se estabilizó | 26 nov (~801.473) |
+
+Visitas ganadas en el día (barra):
+
+```
+14 nov  fuera: faltan horas ese día o el anterior
+15 nov  ███████                    2.174.047
+16 nov  ████████                   2.402.484
+17 nov  fuera: cambió cuántos videos se miden
+18 nov  ████████████████████████   7.051.488
+19 nov  ██████████████             4.201.344  ← lanzamiento
+20 nov  ███████████                3.175.214
+21 nov  ████████                   2.399.515
+22 nov  ███████                    1.934.394
+23 nov  █████                      1.482.978
+24 nov  ████                       1.223.529
+25 nov  ███                          986.216  ⚠ faltan 1 h
+26 nov  ███                          910.237
+27 nov  ███                          896.892
+28 nov  ███                          852.772
+29 nov  ███                          802.803
+30 nov  ██                           728.282
+ 1 dic  ██                           694.747
+ 2 dic  ██                           724.579
+```
+
+- Una sola medida: las visitas que sumaron ese día los tráilers oficiales medidos (último valor del día menos el del día anterior).
+- El 17 nov se pasó de 4 a 7 tráilers medidos: ese día queda fuera, porque el total saltó por los 3 nuevos y no por visitas ganadas.
+
 ## Pendiente
 
-- Noticias, tráilers y YouTube de búsqueda (todos los videos y "el de Rust").
+- YouTube de búsqueda (todos los videos y "el de Rust").
 - Comparación con otros juegos (segunda etapa).

@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1796311993.1685047,
-    "seen": 1796312819.1787753,
-    "ast_hash": "a2a999d8fa24d7b5ee74152422c88f5f",
+    "mtime": 1796314127.4896798,
+    "seen": 1796314557.2545786,
+    "ast_hash": "00374f4ed0fcf29da0c0b4b6f7dcf5ca",
     "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "PLAN.md": {
-    "mtime": 1796313326.1290884,
-    "seen": 1796313329.4166956,
-    "ast_hash": "3e6d513d2df3e4f9769c5a943e5637e4",
+    "mtime": 1796314554.273463,
+    "seen": 1796314557.2545831,
+    "ast_hash": "98538f4dc65fdf79f0216d48f42401f5",
     "semantic_hash": ""
   },
   "README.md": {
@@ -90,9 +90,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/recolectar.yml": {
-    "mtime": 1794964199.779805,
-    "seen": 1794964237.200154,
-    "ast_hash": "71a81323467dca3692fbd594a150be4a",
+    "mtime": 1796313526.2594154,
+    "seen": 1796314557.2544987,
+    "ast_hash": "263e4079830127768fd80c902b662907",
     "semantic_hash": ""
   },
   "recolector/fuentes.py": {
@@ -546,21 +546,21 @@
     "semantic_hash": ""
   },
   "recolector/analizar.py": {
-    "mtime": 1796313307.7695117,
-    "seen": 1796313329.4166465,
-    "ast_hash": "f285ee71838baaa991f97b7998989cbb",
+    "mtime": 1796314538.58505,
+    "seen": 1796314557.2545357,
+    "ast_hash": "448203611741beb62344d84bdfb83100",
     "semantic_hash": ""
   },
   "recolector/informe.py": {
-    "mtime": 1796313293.9414396,
-    "seen": 1796313329.4166534,
-    "ast_hash": "b5de469277ae4496461fd7254930e733",
+    "mtime": 1796314543.3673656,
+    "seen": 1796314557.2545414,
+    "ast_hash": "5023f67dc0611d6030cc43a3ed3b9569",
     "semantic_hash": ""
   },
   "analisis/INFORME.md": {
-    "mtime": 1796313315.81227,
-    "seen": 1796313329.4166992,
-    "ast_hash": "68d0c0a2544af73bb21ccf100e0961e9",
+    "mtime": 1796314544.5588832,
+    "seen": 1796314557.2545867,
+    "ast_hash": "1fa46334b57d630bc14d724b00a7f78c",
     "semantic_hash": ""
   }
 }
