@@ -55,7 +55,7 @@ las reglas, en `CLAUDE.md`.
 
 ### Después del lanzamiento
 
-- [ ] **9.13 Espectadores de Twitch y Kick que se quedan cortos** (visto el 23 nov; Bruno aprobó
+- [x] **9.13 Espectadores de Twitch y Kick que se quedan cortos** (visto el 23 nov; Bruno aprobó
       el arreglo y pidió dejarlo para después). Bruno veía en las webs más gente de la que dice la
       página. Causa, comprobada con datos reales:
       - **Kick (fallo grande):** `KICK_PAGINAS_MAX = 5` (5.000 directos) en `recolector/fuentes.py`.
@@ -86,7 +86,12 @@ las reglas, en `CLAUDE.md`.
       15:29 UTC): Twitch 137.352 en 11.217 transmisiones, forma antigua 133.963 (2,5 % menos; aún
       hoy se cortaba); Kick completo. Página: 127 de 131 mediciones cortadas de Kick usan el
       ranking (máximo 1.573.550). `/code-review` (3 revisores): sin problemas. (5) Nota en la página:
-      hecha el 3 dic. **Falta:** comparar con twitch.tv en el mismo minuto.
+      hecha el 3 dic. **Comparado con twitch.tv** (3 dic): medición 17:07:35 UTC 160.691 (forma
+      antigua 154.930, 14.337 transmisiones, completo); twitch.tv a las 17:09 UTC 167.493. Queda
+      un ~4 % menos que la web (antes ~7,5 %). La causa del resto no se sabe (2 minutos de
+      diferencia con público subiendo, o algo que la web cuenta y la API no): las cifras de
+      Twitch siguen siendo un mínimo. Recordatorio en Google Calendar el 4 dic 14:05 (Chile) para
+      una 2.ª comparación, si Bruno quiere.
 - [ ] **9.14 Corregir con matemáticas datos que pueden ser imprecisos** (idea de Bruno,
       2026-11-23, para después de la 9.13; investigar antes de hacer nada). **Método elegido por
       Bruno: ajustar una curva** (2026-11-23). Ordenados de más a menos público, los canales de
