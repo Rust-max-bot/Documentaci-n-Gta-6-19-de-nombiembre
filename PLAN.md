@@ -129,8 +129,11 @@ las reglas, en `CLAUDE.md`.
       (fuentes que empiezan después, Reddit que se dejó, huecos), `recolector/analizar.py` las
       ordena en `analisis/tabla_horas.csv` (una fila por medición, `;`, se abre en Excel) con una
       columna `_estado` por fuente: ok, hueco, aun no se media, ya no se mide, no tocaba. El
-      informe y los gráficos leen solo esa tabla. **Hecha la tabla** (622 filas); faltan Trends en
-      una sola escala, el informe, YouTube de búsqueda y que corra sola cada hora.
+      informe y los gráficos leen solo esa tabla. **Hecha la tabla** (622 filas) y **Trends en una
+      sola escala** (columna `trends_encadenado`, estimación; Bruno eligió encadenar): enlaza cada
+      medición con las anteriores por sus horas en común. Comprobada contra la serie diaria de 3
+      meses de la 6.1: del 10 al 20 nov difiere 0 a 2 puntos (18 nov: 71 contra 79); después del
+      21 nov no hay con qué compararla. Faltan el informe, YouTube de búsqueda y que corra sola.
 - [ ] **7.13 Sección de memes** (pedido de Bruno, 2026-11-15; investigar antes de hacer nada).
       Va con la "búsqueda calmada". A investigar: de dónde salen (imágenes de Reddit ya
       guardadas, Know Your Meme, o memes que Bruno suba como en el álbum); derechos de autor (la

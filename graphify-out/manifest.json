@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "PLAN.md": {
-    "mtime": 1796312815.6718278,
-    "seen": 1796312819.1787806,
-    "ast_hash": "9d5147c13e0ee8a22c87548120717286",
+    "mtime": 1796313192.0880296,
+    "seen": 1796313195.2487593,
+    "ast_hash": "7a4339177c87badd37480eb3e2050f09",
     "semantic_hash": ""
   },
   "README.md": {
@@ -546,9 +546,9 @@
     "semantic_hash": ""
   },
   "recolector/analizar.py": {
-    "mtime": 1796312794.0833638,
-    "seen": 1796312819.1787274,
-    "ast_hash": "820408c1489e783cc3b89c88bc928d4c",
+    "mtime": 1796313177.5735044,
+    "seen": 1796313195.2487116,
+    "ast_hash": "c677683fb19c3e8af714874609b775cd",
     "semantic_hash": ""
   }
 }

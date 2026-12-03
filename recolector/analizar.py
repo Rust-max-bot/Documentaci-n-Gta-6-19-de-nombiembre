@@ -21,6 +21,7 @@ Horas: t_utc es la hora de la medición en UTC; hora_santiago y dia_santiago, la
 (el lanzamiento fue a las 00:00 de Santiago y los días del análisis se cortan a esa hora).
 """
 import csv
+from collections import defaultdict
 import io
 import sys
 from datetime import datetime, timezone
@@ -39,7 +40,7 @@ COLUMNAS = [
     "kick_espectadores_completo",
     "twitch_ranking_estado", "twitch_puesto_gta6", "twitch_puesto_gta5",
     "kick_ranking_estado", "kick_puesto_gta6", "kick_puesto_gta5",
-    "trends_estado", "trends_hora_utc", "trends_interes",
+    "trends_estado", "trends_hora_utc", "trends_interes", "trends_encadenado",
     "noticias_estado", "noticias_nuevas",
     "trailers_estado", "trailers_visitas_total",
     "reddit_estado", "reddit_nuevas",
@@ -79,7 +80,50 @@ def estados(medidas):
     return salida
 
 
-def fila(m, est, trends):
+TRENDS_MINIMO_COMUN = 6   # horas en común que hacen falta para enlazar una medición con las anteriores
+
+
+def trends_encadenado(medidas):
+    """Google Trends en UNA sola escala (Bruno eligió encadenar, 2026-12-03). Cada medición viene
+    de 0 a 100, donde 100 es lo más alto de SU ventana (24 h hasta el 16 nov; 7 días después), así
+    que un 100 de hoy no es un 100 del lanzamiento. Las mediciones seguidas comparten casi todas sus
+    horas: con esas horas en común se calcula cuánto vale la escala de cada medición en la de las
+    anteriores (suma de las anteriores / suma de la nueva) y se pasa todo a la primera. Cada hora
+    queda con el promedio de todas las mediciones que la traen y, al final, la más alta = 100.
+    Es una ESTIMACIÓN. Comprobada el 3 dic contra la serie diaria de 3 meses de la 6.1 (una sola
+    consulta, una sola escala): del 10 al 20 nov difiere 0 a 2 puntos, salvo el 18 nov (71 contra
+    79). Después del 21 nov no hay con qué compararla.
+    Devuelve ({hora: interés 0-100}, mediciones que no se pudieron enlazar)."""
+    suma, n = defaultdict(float), defaultdict(int)
+    sueltas = 0
+    for m in medidas:
+        tr = m.get("trends")
+        if not isinstance(tr, dict) or "error" in tr:
+            continue
+        pts = {p["t"]: p["interes"] for p in tr.get("puntos", [])
+               if not p.get("parcial") and isinstance(p.get("interes"), int)}
+        if not pts:
+            continue
+        if n:
+            comun = [h for h in pts if n[h]]
+            antes, ahora = sum(suma[h] / n[h] for h in comun), sum(pts[h] for h in comun)
+            if len(comun) < TRENDS_MINIMO_COMUN or ahora == 0:
+                sueltas += 1
+                continue
+            factor = antes / ahora
+        else:
+            factor = 1.0
+        for h, v in pts.items():
+            suma[h] += v * factor
+            n[h] += 1
+    serie = {h: suma[h] / n[h] for h in suma if n[h]}
+    if not serie:
+        return {}, sueltas
+    alto = max(serie.values()) or 1
+    return {h: 100 * v / alto for h, v in serie.items()}, sueltas
+
+
+def fila(m, est, trends, cadena):
     t = datetime.strptime(m["t"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     loc = t.astimezone(SANTIAGO)
     f = {c: "" for c in COLUMNAS}
@@ -117,6 +161,8 @@ def fila(m, est, trends):
         f["trends_interes"] = trends[hora]
         if f["trends_estado"] == "hueco":
             f["trends_estado"] = "hueco (tapado por otra medicion)"
+    if hora in cadena:
+        f["trends_encadenado"] = round(cadena[hora])   # entero: Excel en español no confunde el punto decimal
     if ok("noticias"):
         f["noticias_nuevas"] = len(m["noticias"].get("nuevas") or [])
     if ok("youtube_trailers"):
@@ -129,7 +175,8 @@ def fila(m, est, trends):
 
 def tabla(medidas):
     trends = horas_trends(medidas)
-    return [fila(m, e, trends) for m, e in zip(medidas, estados(medidas))]
+    cadena, _ = trends_encadenado(medidas)
+    return [fila(m, e, trends, cadena) for m, e in zip(medidas, estados(medidas))]
 
 
 def a_csv(filas):
