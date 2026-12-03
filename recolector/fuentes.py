@@ -26,13 +26,19 @@ from red import UA, Falla, a_iso, pedir, pedir_json
 
 TWITCH_CATEGORIA = "1867279146"   # "Grand Theft Auto VI", verificado el 2026-11-12
 KICK_CATEGORIA = 13155            # "Grand Theft Auto VI (GTA)" en Kick, verificado el 2026-11-16 (tarea 6.6)
-KICK_PAGINAS_MAX = 5              # 1.000 directos por página
+# Tarea 9.13 (Bruno, 2026-11-23 y 2026-12-03): antes se leían 5 páginas de Kick y 60 de Twitch, y en
+# las horas fuertes había más (faltaba hasta un 29 % en Kick y un 6 % en Twitch). Ahora se leen todas
+# y, para medir cuánto se perdía, se guarda también lo que habría dado la forma antigua
+# (espectadores_forma_antigua).
+KICK_PAGINAS_MAX = 30             # 1.000 directos por página (antes 5)
+KICK_PAGINAS_ANTIGUO = 5          # tope de antes de la 9.13
 KICK_CANALES = 10                 # canales con más público que se guardan en cada medición
 KICK_GTA5 = 8                     # "Grand Theft Auto V (GTA)" en Kick, verificado el 2026-11-18
 KICK_RANKING_PAGINAS_MAX = 30     # ranking de Kick: lee TODOS los directos (11.081 el 18 nov = 12 páginas)
 KICK_COMPARAR = 5                 # categorías de Kick que se guardan para comparar, además de GTA VI y GTA V
 TWITCH_CANALES = 20               # canales con más público que se guardan en cada medición
-TWITCH_PAGINAS_MAX = 60           # 100 transmisiones por página: hasta 6.000 transmisiones
+TWITCH_PAGINAS_MAX = 200          # 100 transmisiones por página (antes 60; Twitch repite algunas)
+TWITCH_PAGINAS_ANTIGUO = 60       # tope de antes de la 9.13
 YOUTUBE_BUSQUEDA = "GTA 6"
 YOUTUBE_RESULTADOS = 25           # videos nuevos que entrega cada búsqueda
 YOUTUBE_SEGUIMIENTO = 50          # máximo de videos cuyas visitas se miden (1 unidad cada 50)
@@ -101,7 +107,7 @@ def twitch(estado):
     if not cid or not sec:
         raise Falla("faltan las claves de Twitch")
     cab = _cabeceras_twitch(cid, sec)
-    vistas, cursor, paginas = {}, None, 0
+    vistas, cursor, paginas, antiguo = {}, None, 0, None
     while paginas < TWITCH_PAGINAS_MAX:
         q = {"game_id": TWITCH_CATEGORIA, "first": 100}
         if cursor:
@@ -111,6 +117,8 @@ def twitch(estado):
             vistas.setdefault(s["id"], s)   # Twitch a veces repite una transmisión entre páginas
         cursor = d.get("pagination", {}).get("cursor")
         paginas += 1
+        if paginas == TWITCH_PAGINAS_ANTIGUO:   # lo que sumaba la forma de antes de la 9.13
+            antiguo = sum(s["viewer_count"] for s in vistas.values())
         if not cursor or not d.get("data"):
             cursor = None
             break
@@ -120,6 +128,8 @@ def twitch(estado):
     r = {
         "categoria": TWITCH_CATEGORIA,
         "espectadores": sum(s["viewer_count"] for s in lista),
+        # Si terminó antes del tope de antes, las dos formas dan lo mismo.
+        "espectadores_forma_antigua": antiguo if antiguo is not None else sum(s["viewer_count"] for s in lista),
         "transmisiones": len(lista),
         "completo": cursor is None,   # False si había más páginas de las que se leyeron
         "canales": [{
@@ -644,13 +654,15 @@ def kick(estado):
     """Tarea 6.6: espectadores de GTA VI en Kick (API oficial, clave temporal de la app de Bruno).
     Suma el público de todos los directos de la categoría y guarda los de más público."""
     cab = _cabeceras_kick()
-    directos, cursor, completo = [], "", False
-    for _ in range(KICK_PAGINAS_MAX):
+    directos, cursor, completo, antiguo = [], "", False, None
+    for pagina in range(1, KICK_PAGINAS_MAX + 1):
         url = f"https://api.kick.com/public/v2/livestreams?category_id={KICK_CATEGORIA}&limit=1000"
         if cursor:
             url += "&cursor=" + urllib.parse.quote(cursor)
         d = pedir_json(url, "directos de Kick", cab)
         directos += d.get("data") or []
+        if pagina == KICK_PAGINAS_ANTIGUO:   # lo que sumaba la forma de antes de la 9.13
+            antiguo = sum(x.get("viewer_count", 0) for x in directos)
         cursor = (d.get("pagination") or {}).get("next_cursor") or ""
         if not cursor:
             completo = True
@@ -662,7 +674,9 @@ def kick(estado):
     canales = [{"canal": (x.get("channel") or {}).get("slug", ""), "espectadores": x.get("viewer_count", 0),
                 "idioma": x.get("language_code", ""),
                 **_foto_kick(x)} for x in directos[:KICK_CANALES]]
-    return {"categoria": KICK_CATEGORIA, "espectadores": sum(x.get("viewer_count", 0) for x in directos),
+    total = sum(x.get("viewer_count", 0) for x in directos)
+    return {"categoria": KICK_CATEGORIA, "espectadores": total,
+            "espectadores_forma_antigua": antiguo if antiguo is not None else total,
             "transmisiones": len(directos), "completo": completo, "canales": canales}
 
 

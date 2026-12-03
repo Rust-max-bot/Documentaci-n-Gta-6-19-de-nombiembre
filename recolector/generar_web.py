@@ -317,6 +317,21 @@ def videos_conocidos(medidas):
     return ids
 
 
+def kick_desde_ranking(kk, kr):
+    """Tarea 9.13: hasta la 9.13 la medición de Kick leía 5.000 directos y en las horas fuertes se
+    quedaba corta (hasta un 29 %). Si quedó cortada y el ranking de esa misma medición leyó todos
+    los directos de Kick, la página usa la cifra del ranking (datos/ no se toca). Los canales con
+    más público siguen saliendo de la lista cortada. None si no hace falta o no se puede."""
+    if not isinstance(kk, dict) or "error" in kk or kk.get("completo", True):
+        return None
+    if not isinstance(kr, dict) or "error" in kr or not kr.get("completo"):
+        return None
+    gta = next((c for c in kr.get("comparadas") or [] if c.get("id") == kk.get("categoria")), None)
+    if not gta or gta.get("espectadores", 0) < kk["espectadores"]:
+        return None
+    return {"espectadores": gta["espectadores"], "transmisiones": gta["directos"], "de_ranking": True}
+
+
 def convertir(medidas, marcados=None, rescatados=None, extra=False):
     """marcados y rescatados: solo para el panel de videos (10.2 y 10.3), que necesita ver la
     página "como si" fueran otros. None = los de recolector/marcas_videos.json."""
@@ -347,6 +362,9 @@ def convertir(medidas, marcados=None, rescatados=None, extra=False):
                 "espectadores": kk["espectadores"], "transmisiones": kk["transmisiones"],
                 "canales": [{"canal": c["canal"], "espectadores": c["espectadores"], "idioma": c["idioma"]}
                             for c in kk["canales"][:5]]}
+            completa = kick_desde_ranking(kk, m.get("kick_ranking"))
+            if completa:
+                fila["kick"].update(completa)
         hora = hora_de_medicion(m["t"])
         interes = horas.get(hora)
         fila["trends"] = {"interes": interes, "hora": hora} if interes is not None else {"error": tr.get("error", "sin hora completa")}

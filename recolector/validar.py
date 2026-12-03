@@ -42,6 +42,8 @@ def _twitch(r):
     exigir(es_entero(r.get("espectadores")), "Twitch: espectadores no es un número válido")
     exigir(es_entero(r.get("transmisiones")), "Twitch: transmisiones no es un número válido")
     exigir(isinstance(r.get("completo"), bool), "Twitch: falta 'completo'")
+    exigir("espectadores_forma_antigua" not in r or (es_entero(r["espectadores_forma_antigua"])
+           and r["espectadores_forma_antigua"] <= r["espectadores"]), "Twitch: espectadores_forma_antigua inválido")   # 9.13
     canales = r.get("canales")
     exigir(isinstance(canales, list) and len(canales) <= 20, "Twitch: lista de canales inválida")
     exigir(r["transmisiones"] >= len(canales), "Twitch: hay más canales que transmisiones")
@@ -58,6 +60,8 @@ def _kick(r):
     exigir(es_entero(r.get("espectadores")), "Kick: espectadores no es un número válido")
     exigir(es_entero(r.get("transmisiones")), "Kick: transmisiones no es un número válido")
     exigir(isinstance(r.get("completo"), bool), "Kick: falta 'completo'")
+    exigir("espectadores_forma_antigua" not in r or (es_entero(r["espectadores_forma_antigua"])
+           and r["espectadores_forma_antigua"] <= r["espectadores"]), "Kick: espectadores_forma_antigua inválido")   # 9.13
     canales = r.get("canales")
     exigir(isinstance(canales, list) and len(canales) <= 10, "Kick: lista de canales inválida")
     exigir(r["transmisiones"] >= len(canales), "Kick: hay más canales que transmisiones")

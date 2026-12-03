@@ -112,13 +112,20 @@ def mensaje_seguro(e, secretos):
     return texto[:300] or type(e).__name__
 
 
+def _cortado(r):
+    """Tarea 9.13: avisa si faltaron páginas y cuánto habría dado la forma de antes."""
+    falta = "" if r.get("completo", True) else ", CORTADO (faltaron páginas)"
+    antes = r.get("espectadores_forma_antigua")
+    return falta + (f"; forma antigua: {antes}" if antes is not None and antes != r["espectadores"] else "")
+
+
 def resumen(nombre, r):
     if "error" in r:
         return f"HUECO: {r['error']}"
     if nombre == "twitch":
-        return f"{r['espectadores']} espectadores en {r['transmisiones']} transmisiones"
+        return f"{r['espectadores']} espectadores en {r['transmisiones']} transmisiones{_cortado(r)}"
     if nombre == "kick":
-        return f"{r['espectadores']} espectadores en {r['transmisiones']} directos"
+        return f"{r['espectadores']} espectadores en {r['transmisiones']} directos{_cortado(r)}"
     if nombre in ("youtube", "youtube_largos"):
         v = r["videos"][0]
         busco = "" if "busco" not in r else ("; buscó" if r["busco"] else "; sin búsqueda")

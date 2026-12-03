@@ -45,11 +45,14 @@ origen       "github" (las de prueba en el PC nunca llegan a datos/)
 ejecucion    número de la ejecución de GitHub
 duracion_s   segundos que tardó
 twitch       espectadores (suma de todas las transmisiones de la categoría), transmisiones,
-             completo (false si había más páginas de las leídas), canales: los 20 con más
+             completo (false si había más páginas de las leídas), desde la 9.13 (dic 2026)
+             espectadores_forma_antigua (lo que daba leer solo 60 páginas, el tope de antes),
+             canales: los 20 con más
              público (login, nombre, espectadores, titulo, idioma, inicio, miniatura y,
              desde el 2026-11-13, foto: la foto de perfil). Si la consulta de fotos falla,
              los canales van sin foto y se anota error_fotos (la medición no se pierde)
-kick         (desde el 2026-11-16) espectadores, transmisiones, completo, canales: los 10 con más
+kick         (desde el 2026-11-16) espectadores, transmisiones, completo, desde la 9.13 (dic 2026)
+             espectadores_forma_antigua (lo que daba leer solo 5 páginas), canales: los 10 con más
              público (canal, espectadores, idioma y, desde el 2026-11-17, foto: la foto de perfil, solo
              si es de files.kick.com)
 youtube      busqueda, unidades gastadas, videos (hasta 50): id, titulo, canal, canal_id,
