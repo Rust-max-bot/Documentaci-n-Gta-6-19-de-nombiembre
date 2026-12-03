@@ -2,7 +2,8 @@
 
 Uso:  python recolector/analizar.py
 
-Solo LEE datos/ y escribe analisis/tabla_horas.csv: una fila por medición y una columna por
+Solo LEE datos/ y escribe analisis/tabla_horas.csv (y, a partir de ella, analisis/INFORME.md con
+recolector/informe.py): una fila por medición y una columna por
 dato, como una hoja de Excel (Bruno eligió CSV para abrirla en Excel o Google Sheets). Cada hora
 se rehace entera con la medición nueva, así que no se edita a mano.
 
@@ -28,6 +29,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import informe
 from generar_web import DATOS, RAIZ, hora_de_medicion, horas_trends, kick_desde_ranking, leer_mediciones
 
 SALIDA = RAIZ / "analisis" / "tabla_horas.csv"
@@ -199,6 +201,9 @@ def main():
     SALIDA.write_text(a_csv(filas), encoding="utf-8-sig", newline="")
     print(f"{SALIDA.relative_to(RAIZ).as_posix()} listo: {len(filas)} filas, {len(COLUMNAS)} columnas "
           f"(de {medidas[0]['t']} a {medidas[-1]['t']} UTC).")
+    # El informe lee solo la tabla recién escrita (no datos/).
+    ruta = informe.escribir(informe.leer_tabla(SALIDA))
+    print(f"{ruta.relative_to(RAIZ).as_posix()} listo.")
 
 
 if __name__ == "__main__":

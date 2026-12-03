@@ -133,7 +133,9 @@ las reglas, en `CLAUDE.md`.
       sola escala** (columna `trends_encadenado`, estimación; Bruno eligió encadenar): enlaza cada
       medición con las anteriores por sus horas en común. Comprobada contra la serie diaria de 3
       meses de la 6.1: del 10 al 20 nov difiere 0 a 2 puntos (18 nov: 71 contra 79); después del
-      21 nov no hay con qué compararla. Faltan el informe, YouTube de búsqueda y que corra sola.
+      21 nov no hay con qué compararla. **Informe hecho** (`analisis/INFORME.md`, con
+      `recolector/informe.py`; `analizar.py` rehace tabla e informe): Twitch, Trends y Kick.
+      Faltan noticias, tráilers, YouTube de búsqueda y que corra sola cada hora.
 - [ ] **7.13 Sección de memes** (pedido de Bruno, 2026-11-15; investigar antes de hacer nada).
       Va con la "búsqueda calmada". A investigar: de dónde salen (imágenes de Reddit ya
       guardadas, Know Your Meme, o memes que Bruno suba como en el álbum); derechos de autor (la
