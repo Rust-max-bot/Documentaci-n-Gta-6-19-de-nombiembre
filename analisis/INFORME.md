@@ -2,7 +2,7 @@
 
 > Informe automático (tarea 4.3). Se rehace con cada medición: **no editar a mano.** Sale solo de `analisis/tabla_horas.csv`, que sale de `datos/` sin tocarlo.
 
-**Configuración:** datos hasta 2026-12-03T16:07:35Z (UTC) · generado el 2026-12-03 16:15 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
+**Configuración:** datos hasta 2026-12-03T16:07:35Z (UTC) · generado el 2026-12-03 16:21 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
 
 **Cómo leerlo:** *día más fuerte* es el día de valor más alto; *cayó a la mitad*, el primer día después con la mitad o menos; *se estabilizó*, desde qué día dejó de bajar.
 
@@ -193,7 +193,46 @@ Visitas ganadas en el día (barra):
 - Una sola medida: las visitas que sumaron ese día los tráilers oficiales medidos (último valor del día menos el del día anterior).
 - El 17 nov se pasó de 4 a 7 tráilers medidos: ese día queda fuera, porque el total saltó por los 3 nuevos y no por visitas ganadas.
 
+## YouTube: visitas ganadas por día de los videos de GTA 6 que sigue el recolector
+
+Columna de la tabla: `youtube_ganadas_todos / youtube_ganadas_rust`.
+
+| Medida | Todos los videos | El de Rust |
+|---|---|---|
+| Día más fuerte | 18 nov (156.517.443) | 20 nov (128.851.592) |
+| Cayó a la mitad | 23 nov (5 días) | 23 nov (3 días) |
+| Se estabilizó | parece desde 30 nov (~35.818.900), falta confirmar | parece desde 30 nov (~29.612.958), falta confirmar |
+
+El de Rust (barra) y todos los videos:
+
+```
+12 nov  fuera: 19 horas sin dato
+13 nov  ███                       18.561.843  todos 19.354.115
+14 nov  █████                     24.685.369  todos 26.545.741
+15 nov  ██████                    31.714.398  todos 37.682.351
+16 nov  ██████                    34.489.195  todos 43.230.150
+17 nov  ██████                    34.258.203  todos 47.234.005
+18 nov  ██████████████████████   119.459.875  todos 156.517.443
+19 nov  ███████████████████████  125.907.851  todos 154.890.897  ← lanzamiento
+20 nov  ████████████████████████ 128.851.592  todos 145.923.909
+21 nov  █████████████████         92.296.857  todos 108.435.023
+22 nov  ████████████████          88.153.560  todos 96.665.878
+23 nov  ███████████               61.689.705  todos 69.154.989
+24 nov  ██████████                51.502.203  todos 58.892.656
+25 nov  ███████                   35.601.505  todos 41.777.412  ⚠ faltan 1 h
+26 nov  ██████                    34.178.982  todos 41.474.715
+27 nov  █████                     28.062.953  todos 39.785.984
+28 nov  ███████                   38.645.410  todos 49.602.211
+29 nov  ████████                  44.268.294  todos 55.202.223
+30 nov  █████                     28.192.634  todos 36.597.177
+ 1 dic  ██████                    30.098.165  todos 35.332.622
+ 2 dic  ██████                    30.548.074  todos 35.526.901
+```
+
+- Suma de lo que subió cada video entre una medición y la siguiente (solo videos medidos en las dos). Es un **mínimo**: solo los videos que encuentran las búsquedas (hasta 50 por búsqueda: general, largos y en español), no todo YouTube. Si un video viral entra o sale de la lista, la cifra se mueve aunque el interés no cambie.
+- *Todos* = todos los videos seguidos; *el de Rust* = solo los que muestra la página. Si las dos difieren mucho, eso también es un dato.
+- Configuración de "el de Rust": filtro modo "estricto", palabras excluidas: roblox; marcas de Rust (5 videos marcados), la más nueva del 2026-11-18.
+
 ## Pendiente
 
-- YouTube de búsqueda (todos los videos y "el de Rust").
 - Comparación con otros juegos (segunda etapa).

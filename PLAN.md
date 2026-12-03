@@ -138,8 +138,10 @@ las reglas, en `CLAUDE.md`.
       **Corre sola** desde el 3 dic: paso "Rehacer el análisis" en `recolectar.yml`, tras guardar
       la medición, en un commit aparte y con `continue-on-error` (si falla, la medición ya está a
       salvo). **Noticias y tráilers** en el informe (3 dic): noticias, total de titulares nuevos del
-      día; tráilers, visitas ganadas por día (fuera el 17 nov: pasó de 4 a 7 tráilers). Falta
-      YouTube de búsqueda. **Trends:** 429 cada vez más seguido (5 huecos el 2 dic, 12 el 3 dic);
+      día; tráilers, visitas ganadas por día (fuera el 17 nov: pasó de 4 a 7 tráilers).
+      **YouTube** (Bruno eligió "visitas ganadas"): suma de lo que sube cada video seguido entre
+      dos mediciones, con todos y con "el de Rust", y la configuración del filtro y las marcas.
+      **Paso 4 terminado.** Sigue: segunda etapa (otros juegos) o llevar resultados a la página. **Trends:** 429 cada vez más seguido (5 huecos el 2 dic, 12 el 3 dic);
       no se arregla de inmediato: vigilar unos días antes de tocar el recolector.
 - [ ] **7.13 Sección de memes** (pedido de Bruno, 2026-11-15; investigar antes de hacer nada).
       Va con la "búsqueda calmada". A investigar: de dónde salen (imágenes de Reddit ya

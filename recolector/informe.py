@@ -13,6 +13,7 @@ Reglas acordadas con Bruno:
   promedio. Si no hay días suficientes pero los que hay cumplen: "parece desde X, falta confirmar".
 """
 import csv
+import json
 import sys
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
@@ -149,7 +150,30 @@ def texto_medidas(r, fmt):
 DOS_MEDIDAS = (("max", "Máximo del día"), ("prom", "Promedio del día"))
 
 
-def seccion(titulo, dias, fmt, avisos, fuente, claves=DOS_MEDIDAS):
+def configuracion_videos():
+    """Con qué filtro y marcas de qué fecha se sacó "el de Rust" (regla de Bruno, 2026-11-18)."""
+    try:
+        f = json.loads((RAIZ / "recolector" / "filtro_videos.json").read_text(encoding="utf-8"))
+        m = json.loads((RAIZ / "recolector" / "marcas_videos.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        return f"no se pudo leer la configuración ({e})"
+    fechas = []
+    def buscar(x):
+        if isinstance(x, dict):
+            if isinstance(x.get("fecha"), str):
+                fechas.append(x["fecha"])
+            for v in x.values():
+                buscar(v)
+        elif isinstance(x, list):
+            for v in x:
+                buscar(v)
+    buscar(m)
+    palabras = ", ".join(f.get("excluir_palabras", [])) or "ninguna"
+    return (f"filtro modo \"{f.get('modo')}\", palabras excluidas: {palabras}; marcas de Rust "
+            f"({len(m.get('videos', {}))} videos marcados), la más nueva del {max(fechas) if fechas else '—'}")
+
+
+def seccion(titulo, dias, fmt, avisos, fuente, claves=DOS_MEDIDAS, etiqueta="máx"):
     """claves: las series diarias que se comparan lado a lado. La barra usa la última (con dos
     medidas, el promedio) y, si hay dos, la primera va escrita al lado."""
     textos = [texto_medidas(medidas(dias, c), fmt) for c, _ in claves]
@@ -168,7 +192,7 @@ def seccion(titulo, dias, fmt, avisos, fuente, claves=DOS_MEDIDAS):
         barra = "█" * max(1, round(BARRA * max(x[bar], 0) / tope)) if x[bar] > 0 else ""
         marca = f"  ⚠ faltan {x['horas_falta']} h" if x["horas_falta"] else ""
         lanz = "  ← lanzamiento" if d == LANZAMIENTO else ""
-        al_lado = f"  máx {fmt(x[extra])}" if extra else ""
+        al_lado = f"  {etiqueta} {fmt(x[extra])}" if extra else ""
         lineas.append(f"{fecha(d):>6}  {barra:<{BARRA}} {fmt(x[bar]):>11}{al_lado}{marca}{lanz}")
     lineas += ["```", ""]
     lineas += [f"- {a}" for a in avisos]
@@ -230,8 +254,21 @@ def escribir(filas, ahora=None):
                           "El 17 nov se pasó de 4 a 7 tráilers medidos: ese día queda fuera, porque el "
                           "total saltó por los 3 nuevos y no por visitas ganadas.",
                       ], "trailers_visitas_total", claves=(("ganancia", "Visitas ganadas en el día"),))
+    # YouTube de búsqueda: visitas ganadas por día, con todos los videos y con "el de Rust".
+    todos = por_dia(puntos(filas, "youtube_ganadas_todos"), hoy)
+    rust = por_dia(puntos(filas, "youtube_ganadas_rust"), hoy)
+    yt = {d: dict(x, todos=x["total"], rust=rust[d]["total"] if d in rust else 0) for d, x in todos.items()}
+    lineas += seccion("YouTube: visitas ganadas por día de los videos de GTA 6 que sigue el recolector", yt, miles, [
+        "Suma de lo que subió cada video entre una medición y la siguiente (solo videos medidos en las "
+        "dos). Es un **mínimo**: solo los videos que encuentran las búsquedas (hasta 50 por búsqueda: "
+        "general, largos y en español), no todo YouTube. Si un video viral entra o sale de la lista, "
+        "la cifra se mueve aunque el interés no cambie.",
+        "*Todos* = todos los videos seguidos; *el de Rust* = solo los que muestra la página. Si las "
+        "dos difieren mucho, eso también es un dato.",
+        "Configuración de \"el de Rust\": " + configuracion_videos() + ".",
+    ], "youtube_ganadas_todos / youtube_ganadas_rust",
+        claves=(("todos", "Todos los videos"), ("rust", "El de Rust")), etiqueta="todos")
     lineas += ["## Pendiente", "",
-               "- YouTube de búsqueda (todos los videos y \"el de Rust\").",
                "- Comparación con otros juegos (segunda etapa).", ""]
     SALIDA.write_text("\n".join(lineas), encoding="utf-8")
     return SALIDA

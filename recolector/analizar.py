@@ -30,7 +30,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import informe
-from generar_web import DATOS, RAIZ, hora_de_medicion, horas_trends, kick_desde_ranking, leer_mediciones
+from generar_web import (DATOS, RAIZ, hora_de_medicion, horas_trends, kick_desde_ranking, leer_filtro,
+                         leer_mediciones, pasa_filtro, videos_conocidos)
 
 SALIDA = RAIZ / "analisis" / "tabla_horas.csv"
 SANTIAGO = ZoneInfo("America/Santiago")
@@ -46,7 +47,9 @@ COLUMNAS = [
     "noticias_estado", "noticias_nuevas",
     "trailers_estado", "trailers_visitas_total", "trailers_medidos",
     "reddit_estado", "reddit_nuevas",
+    "youtube_estado", "youtube_videos_comunes", "youtube_ganadas_todos", "youtube_ganadas_rust",
 ]
+YOUTUBE_BUSQUEDAS = ("youtube", "youtube_largos", "youtube_es")
 # Fuente en datos/ -> prefijo de sus columnas
 FUENTES = {"twitch": "twitch", "kick": "kick", "twitch_ranking": "twitch_ranking", "kick_ranking": "kick_ranking",
            "trends": "trends", "noticias": "noticias", "youtube_trailers": "trailers", "reddit": "reddit"}
@@ -125,7 +128,51 @@ def trends_encadenado(medidas):
     return {h: 100 * v / alto for h, v in serie.items()}, sueltas
 
 
-def fila(m, est, trends, cadena):
+def visitas_de(m):
+    """{video: visitas} de todos los videos de las búsquedas de YouTube de una medición (general,
+    largos y en español). Si un video sale en dos, se toma la cifra más alta."""
+    v = {}
+    for clave in YOUTUBE_BUSQUEDAS:
+        r = m.get(clave)
+        if not isinstance(r, dict) or "error" in r:
+            continue
+        for x in r.get("videos", []):
+            if isinstance(x.get("visitas"), int):
+                v[x["id"]] = max(v.get(x["id"], 0), x["visitas"])
+    return v
+
+
+def youtube_ganadas(medidas, filtro):
+    """Tarea 4.3, YouTube (Bruno eligió "visitas ganadas", 2026-12-03): para cada medición, cuánto
+    subieron desde la medición anterior los videos que están en las dos. Videos que entran nuevos
+    no suman sus visitas viejas; los que salen dejan de sumar. Es un MÍNIMO: solo los videos que
+    sigue el recolector (hasta 50 por búsqueda), no todo YouTube.
+    "rust": solo los videos que pasan el filtro de la página (filtro_videos.json y las marcas de
+    Bruno), juzgados con su registro más nuevo, como hace la página.
+    Devuelve una lista, una entrada por medición: None (sin búsqueda) o (comunes, todos, rust)."""
+    ultimo = {}   # registro más nuevo de cada video (título y temas), para el filtro
+    for m in medidas:
+        for clave in YOUTUBE_BUSQUEDAS:
+            for x in (m.get(clave) or {}).get("videos", []) if isinstance(m.get(clave), dict) else []:
+                ultimo[x["id"]] = x
+    pasa = {i: pasa_filtro(x, filtro) for i, x in ultimo.items()}
+    salida, antes = [], None
+    for m in medidas:
+        ahora = visitas_de(m)
+        if not ahora:
+            salida.append(None)
+            continue
+        if antes is None:
+            salida.append((0, "", ""))
+        else:
+            comunes = [i for i in ahora if i in antes]
+            sube = {i: max(0, ahora[i] - antes[i]) for i in comunes}   # una cifra que baja (YouTube corrige) no resta
+            salida.append((len(comunes), sum(sube.values()), sum(v for i, v in sube.items() if pasa.get(i))))
+        antes = ahora
+    return salida
+
+
+def fila(m, est, trends, cadena, yt):
     t = datetime.strptime(m["t"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     loc = t.astimezone(SANTIAGO)
     f = {c: "" for c in COLUMNAS}
@@ -172,6 +219,11 @@ def fila(m, est, trends, cadena):
         # Cuántos tráilers suman el total: si cambia (4 -> 7 el 17 nov), el total salta sin que nadie
         # haya visto nada; el informe no cuenta ese día como visitas ganadas.
         f.update(trailers_visitas_total=sum(con), trailers_medidos=len(con))
+    if yt is None:
+        f["youtube_estado"] = "hueco" if any(isinstance(m.get(c), dict) for c in YOUTUBE_BUSQUEDAS) else "aun no se media"
+    else:
+        f["youtube_estado"] = "ok"
+        f["youtube_videos_comunes"], f["youtube_ganadas_todos"], f["youtube_ganadas_rust"] = yt
     if ok("reddit"):
         f["reddit_nuevas"] = m["reddit"].get("nuevas", "")
     return f
@@ -180,7 +232,8 @@ def fila(m, est, trends, cadena):
 def tabla(medidas):
     trends = horas_trends(medidas)
     cadena, _ = trends_encadenado(medidas)
-    return [fila(m, e, trends, cadena) for m, e in zip(medidas, estados(medidas))]
+    yt = youtube_ganadas(medidas, leer_filtro(videos_conocidos(medidas)))
+    return [fila(m, e, trends, cadena, y) for m, e, y in zip(medidas, estados(medidas), yt)]
 
 
 def a_csv(filas):

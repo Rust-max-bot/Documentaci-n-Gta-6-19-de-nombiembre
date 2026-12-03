@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "PLAN.md": {
-    "mtime": 1796314554.273463,
-    "seen": 1796314557.2545831,
-    "ast_hash": "98538f4dc65fdf79f0216d48f42401f5",
+    "mtime": 1796314883.76853,
+    "seen": 1796314886.9785492,
+    "ast_hash": "ced52dbca91ff5b519504e2410d6d38b",
     "semantic_hash": ""
   },
   "README.md": {
@@ -546,21 +546,21 @@
     "semantic_hash": ""
   },
   "recolector/analizar.py": {
-    "mtime": 1796314538.58505,
-    "seen": 1796314557.2545357,
-    "ast_hash": "448203611741beb62344d84bdfb83100",
+    "mtime": 1796314845.1627164,
+    "seen": 1796314886.9784718,
+    "ast_hash": "e48964208a00b74f3e336799f3e0a38e",
     "semantic_hash": ""
   },
   "recolector/informe.py": {
-    "mtime": 1796314543.3673656,
-    "seen": 1796314557.2545414,
-    "ast_hash": "5023f67dc0611d6030cc43a3ed3b9569",
+    "mtime": 1796314873.3442638,
+    "seen": 1796314886.9784822,
+    "ast_hash": "0e2a98a814915e0dd1601a0ae20215e4",
     "semantic_hash": ""
   },
   "analisis/INFORME.md": {
-    "mtime": 1796314544.5588832,
-    "seen": 1796314557.2545867,
-    "ast_hash": "1fa46334b57d630bc14d724b00a7f78c",
+    "mtime": 1796314874.3968377,
+    "seen": 1796314886.9785552,
+    "ast_hash": "b3d1eea0e54ef96a745691e8e60c4131",
     "semantic_hash": ""
   }
 }
