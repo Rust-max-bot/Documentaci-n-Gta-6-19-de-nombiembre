@@ -52,6 +52,28 @@ jobs:
           done
           exit 1
 
+      # Tarea 4.3 (Bruno, 2026-12-03): con cada medición se rehacen la tabla (analisis/tabla_horas.csv)
+      # y el informe (analisis/INFORME.md). Va DESPUÉS de guardar la medición y en un commit aparte:
+      # si el análisis falla o su push choca, la medición ya está a salvo y solo queda un aviso.
+      # Si el push choca, se toma lo nuevo de main y se rehace (son archivos que se rehacen enteros).
+      - name: Rehacer el análisis (tabla e informe)
+        continue-on-error: true
+        run: |
+          [ -d datos ] || { echo "Sin datos todavía."; exit 0; }
+          for intento in 1 2 3; do
+            python3 recolector/analizar.py || { echo "::warning::El análisis (4.3) falló; la medición se guardó igual."; exit 1; }
+            git add analisis/
+            if git diff --cached --quiet; then echo "El análisis no cambió."; exit 0; fi
+            git commit -q -m "Análisis automático $(date -u +%Y-%m-%dT%H:%MZ)"
+            if git push -q; then exit 0; fi
+            echo "El push del análisis falló (intento $intento); se trae main y se rehace."
+            git reset -q --hard HEAD~1
+            sleep $((intento * 5))
+            git pull -q --rebase
+          done
+          echo "::warning::No se pudo subir el análisis (4.3); la medición se guardó igual."
+          exit 1
+
       # Tarea 9.3 (2026-11-17): un 429/503 suelto de Google (Noticias o Trends) solo deja un aviso
       # amarillo y la ejecución sale en verde; si se repite en la medición siguiente, pasa a rojo.
       - name: Aviso suave si solo falló Google una vez
