@@ -85,9 +85,8 @@ las reglas, en `CLAUDE.md`.
       **Hecho el 2026-12-03 (puntos 1, 2, 3, 4, 6 y 7), unido a `main`:** prueba real (Probar fuentes,
       15:29 UTC): Twitch 137.352 en 11.217 transmisiones, forma antigua 133.963 (2,5 % menos; aún
       hoy se cortaba); Kick completo. Página: 127 de 131 mediciones cortadas de Kick usan el
-      ranking (máximo 1.573.550). `/code-review` (3 revisores): sin problemas. **Falta:** (5) la nota
-      en la página sobre Twitch hacia atrás (cambia la página: preguntar a Bruno) y comparar con
-      twitch.tv en el mismo minuto.
+      ranking (máximo 1.573.550). `/code-review` (3 revisores): sin problemas. (5) Nota en la página:
+      hecha el 3 dic. **Falta:** comparar con twitch.tv en el mismo minuto.
 - [ ] **9.14 Corregir con matemáticas datos que pueden ser imprecisos** (idea de Bruno,
       2026-11-23, para después de la 9.13; investigar antes de hacer nada). **Método elegido por
       Bruno: ajustar una curva** (2026-11-23). Ordenados de más a menos público, los canales de
