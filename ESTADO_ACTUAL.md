@@ -16,9 +16,11 @@
 
 *(2026-12-03. Entrevista de la 4.3 hecha; decisiones en `PLAN.md`.)*
 
-**Siguiente (orden de Bruno, 2026-12-03):** primero la **9.13** (contar todos los directos de
-Twitch y Kick, y guardar también la cifra "antigua" para medir la pérdida), después la **4.3**
-(informe "¿Cuánto duró el interés?").
+**Hecho el 3 dic:** la **9.13** (Twitch y Kick cuentan todo; falta comparar con twitch.tv) y
+la **4.3** en marcha: `analisis/tabla_horas.csv` (para Excel) y `analisis/INFORME.md` ("¿Cuánto
+duró el interés?": Twitch, Trends encadenado y Kick) se rehacen solos con cada medición
+(commit "Análisis automático"). **Siguiente:** noticias, tráilers y YouTube de búsqueda en el
+informe. **Ojo:** Google Trends da 429 seguido desde el 3 dic 14:07 UTC (huecos en rojo).
 
 **Antes:** se trabaja en `main`, todo guardado y subido; la página publicada está al día.
 Hecho el 21 nov: **7.1 Rebobinar unida a `main`** (con números que cuentan y gráficos "La línea
