@@ -125,6 +125,12 @@ las reglas, en `CLAUDE.md`.
       configuración usada), que se rehace con cada medición; a la página, después y con opciones
       de diseño. Riesgo a revisar: Trends es relativo (0–100); ver si días distintos se pueden
       comparar. Segunda etapa: comparar con otros juegos (`twitch_ranking`, `kick_ranking`).
+      **Tabla CSV (Bruno, 2026-12-03):** como las líneas de `datos/` no tienen todas la misma forma
+      (fuentes que empiezan después, Reddit que se dejó, huecos), `recolector/analizar.py` las
+      ordena en `analisis/tabla_horas.csv` (una fila por medición, `;`, se abre en Excel) con una
+      columna `_estado` por fuente: ok, hueco, aun no se media, ya no se mide, no tocaba. El
+      informe y los gráficos leen solo esa tabla. **Hecha la tabla** (622 filas); faltan Trends en
+      una sola escala, el informe, YouTube de búsqueda y que corra sola cada hora.
 - [ ] **7.13 Sección de memes** (pedido de Bruno, 2026-11-15; investigar antes de hacer nada).
       Va con la "búsqueda calmada". A investigar: de dónde salen (imágenes de Reddit ya
       guardadas, Know Your Meme, o memes que Bruno suba como en el álbum); derechos de autor (la

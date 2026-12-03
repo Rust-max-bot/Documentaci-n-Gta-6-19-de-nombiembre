@@ -1,18 +1,18 @@
 # Graph Report - Documentación Gta 6  (2026-12-03)
 
 ## Corpus Check
-- 86 files · ~217,416 words
+- 87 files · ~218,420 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 28 file(s) not represented in the graph (top: .jsonl 22, (none) 3, .bat 3)
-- WARNING: 28 of 119 files seen (24%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- Unclassified: 29 file(s) not represented in the graph (top: .jsonl 22, (none) 3, .bat 3)
+- WARNING: 29 of 121 files seen (24%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 1215 nodes · 2211 edges · 93 communities (72 shown, 21 thin omitted)
+- 1226 nodes · 2242 edges · 90 communities (70 shown, 20 thin omitted)
 - Extraction: 93% EXTRACTED · 7% INFERRED · 0% AMBIGUOUS · INFERRED: 164 edges (avg confidence: 0.88)
 - Token cost: 183,861 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ac6ef22d`
+- Built from commit: `2513f388`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -55,7 +55,7 @@
 - Plan del proyecto (PLAN.md)
 - Resultado de las pruebas reales de fuentes (12 nov 2026)
 - sincronizar_datos.ps1
-- kick_ranking
+- analizar.py
 - Hoteles
 - dibujar
 - probar_recarga.py
@@ -72,14 +72,14 @@
 - Cambios propuestos a `CLAUDE.md`: para elegir
 - publicar.py
 - trends_extra.py
-- Falla
+- youtube_tendencias
 - filtro-videos.js
 - Plan del proyecto: recuerdo del lanzamiento de GTA 6
 - Plan del proyecto: recuerdo del lanzamiento de GTA 6
 - revisar.py
 - Plan de trabajo
 - Plan del proyecto: recuerdo del lanzamiento de GTA 6
-- abrir
+- pintarBarra
 - probar_marcas.py
 - servidor.py
 - sys
@@ -90,18 +90,15 @@
 - abrir
 - Estado actual del proyecto
 - probar_panel.py
-- marcas.py
+- cargar
 - fuentes.py
 - inicio.js
 - pasa_filtro
 - Auditoría de las instrucciones de Claude Code (2026-11-24)
-- ir
-- partes
+- separar_por_dias
+- Panel de control de videos (Fase 10)
 - Tareas que faltan
-- pintar
-- probar_saltos.py
-- num
-- leer_filtro
+- Tareas que faltan
 - .claude/rules/datos.md
 - .claude/rules/github.md
 - .claude/rules/pagina.md
@@ -114,21 +111,21 @@
 5. `pintarRecords()` - 21 edges
 6. `limpio()` - 19 edges
 7. `pedir()` - 19 edges
-8. `convertir()` - 18 edges
-9. `exigir()` - 18 edges
+8. `exigir()` - 18 edges
+9. `convertir()` - 18 edges
 10. `Dibujo` - 17 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Fase 6 — Ideas nuevas de Bruno: más estadísticas, logros y comparaciones (lo que queda)` --references--> `kick()`  [INFERRED]
   historial/PLAN_DE_TRABAJO_2026-11-16.md → recolector/fuentes.py
-- `8. Dónde está cada cosa (por si quien ayuda puede leer código)` --references--> `fuegos()`  [INFERRED]
-  DISENO_VISUAL.md → web/app.js
+- `Lo ya hecho (detalle en `historial/PLAN_2026-11-18.md`, los anteriores y `git log`)` --references--> `kick_ranking()`  [INFERRED]
+  historial/PLAN_2026-11-18-2.md → recolector/fuentes.py
+- `Lo ya hecho (detalle en `historial/PLAN_2026-11-18-2.md`, los anteriores y `git log`)` --references--> `kick_ranking()`  [INFERRED]
+  historial/PLAN_2026-11-18-3.md → recolector/fuentes.py
+- `Lo ya hecho (detalle en `historial/PLAN_2026-11-18-3.md`, los anteriores y `git log`)` --references--> `kick_ranking()`  [INFERRED]
+  historial/PLAN_2026-11-20.md → recolector/fuentes.py
 - `Fase 1 — Recolector funcionando (lo más importante)` --references--> `compacto()`  [INFERRED]
   historial/PLAN_DE_TRABAJO_2026-11-13.md → web/app.js
-- `Pendiente` --references--> `partes()`  [INFERRED]
-  historial/ESTADO_2026-11-17.md → web/app.js
-- `Fase 6 — Ideas nuevas de Bruno: más estadísticas, logros y comparaciones` --references--> `youtube_es()`  [INFERRED]
-  historial/PLAN_DE_TRABAJO_2026-11-14.md → recolector/fuentes.py
 
 ## Import Cycles
 - None detected.
@@ -140,15 +137,15 @@
 - **Garantías de no inventar datos al guardar mediciones** — recolector_leeme_hueco, recolector_leeme_comprobaciones, recolector_leeme_formato_linea_jsonl, recolector_leeme_interruptor [INFERRED 0.85]
 - **Implementación de los dos estilos de Miami** — plan_diseno_miami_dos_estilos, web_index_escena_80, web_index_escena_26, web_index_boton_cambio_estilo, web_index_simbolo_edificios, web_index_simbolo_palmera [INFERRED 0.95]
 
-## Communities (93 total, 21 thin omitted)
+## Communities (90 total, 20 thin omitted)
 
 ### Community 0 - "Despertador y plan de trabajo"
 Cohesion: 0.09
 Nodes (28): Apagarlo, Comprobar que funciona, Cron Trigger 7,37 * * * * (UTC), Despertador del recolector (Cloudflare), Secreto GITHUB_TOKEN (solo Actions: Read and write, caduca 31 ene 2027), Montar el despertador (pasos en el navegador), Montarlo (lo hace Bruno en el navegador; no hace falta instalar nada), Semana del lanzamiento (SEMANA_INICIO / SEMANA_FIN) (+20 more)
 
 ### Community 1 - "poner"
-Cohesion: 0.20
-Nodes (9): aplicar(), claveDia(), contenido(), filas(), flechaHTML(), flechasShorts(), ico(), poner() (+1 more)
+Cohesion: 0.25
+Nodes (7): aplicar(), claveDia(), flechasShorts(), nombreDia(), pintarFiltro(), poner(), preparar()
 
 ### Community 2 - "Worker de Cloudflare despertador-recolector (horario 7,37 * * * *)"
 Cohesion: 0.13
@@ -175,8 +172,8 @@ Cohesion: 0.07
 Nodes (32): KICK_CLIENT_ID, KICK_CLIENT_SECRET, TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET, YOUTUBE_API_KEY, solo_trends_extra, jobs, probar (+24 more)
 
 ### Community 8 - "app.js"
-Cohesion: 0.10
-Nodes (27): abrirMenu(), ahora(), contar(), cuenta(), desdeSalida(), duracion(), horaCero(), lineaDeTiempo() (+19 more)
+Cohesion: 0.08
+Nodes (42): abrir(), abrirMenu(), ahora(), alMover(), alSalir(), auto(), contar(), cuenta() (+34 more)
 
 ### Community 9 - "trends_extra.py"
 Cohesion: 0.21
@@ -191,8 +188,8 @@ Cohesion: 0.31
 Nodes (8): despertar(), fetch(), scheduled(), SEMANA_FIN, SEMANA_INICIO, tocaMedir(), TRENDS_FIN, TRENDS_INICIO
 
 ### Community 23 - "Plan del proyecto: recuerdo del lanzamiento de GTA 6"
-Cohesion: 0.15
-Nodes (12): Antes o justo después del lanzamiento, Cómo se usa este archivo, Decisiones vigentes, Después del lanzamiento, Estructura de carpetas, Fase 10 — Panel de control de videos (después del lanzamiento), Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Fechas que mandan (+4 more)
+Cohesion: 0.14
+Nodes (13): Antes o justo después del lanzamiento, Cómo se usa este archivo, Decisiones vigentes, Después del lanzamiento, Estructura de carpetas, Fase 10 — Panel de control de videos (después del lanzamiento), Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Fechas que mandan (+5 more)
 
 ### Community 24 - "Decisiones ya tomadas"
 Cohesion: 0.15
@@ -211,8 +208,8 @@ Cohesion: 0.33
 Nodes (5): Cómo usar este archivo, Dónde quedamos, Estado actual del proyecto, Pendiente, Últimos cambios
 
 ### Community 30 - "Diseño visual de la página"
-Cohesion: 0.12
-Nodes (15): 1. Qué es la página, 2. Reglas que cualquier sugerencia tiene que respetar, 3. Estructura de la página, de arriba abajo, 4. Los dos estilos, 4b. Los hoteles de la portada (rediseño del 2026-11-17), 5. Día, atardecer y noche, 6. La "hora cero" (el momento del lanzamiento), 7. Letras, colores y medidas (+7 more)
+Cohesion: 0.11
+Nodes (19): 1. Qué es la página, 2. Reglas que cualquier sugerencia tiene que respetar, 3. Estructura de la página, de arriba abajo, 4. Los dos estilos, 4b. Los hoteles de la portada (rediseño del 2026-11-17), 5. Día, atardecer y noche, 6. La "hora cero" (el momento del lanzamiento), 7. Letras, colores y medidas (+11 more)
 
 ### Community 31 - "steps"
 Cohesion: 0.11
@@ -231,20 +228,20 @@ Cohesion: 0.17
 Nodes (11): Avisos para Bruno (cosas donde su idea tiene un límite o un fallo), Fase 2 — Mejoras rápidas (lo que queda), Fase 4 — Mejoras largas (lo que queda), Fase 5 — Lo que ya estaba acordado para después del lanzamiento, Fase 6 — Ideas nuevas de Bruno: más estadísticas, logros y comparaciones (lo que queda), Fase 7 — Ideas para que la página sea memorable (lo que queda), Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Fechas que mandan (+3 more)
 
 ### Community 35 - "generar_web.py"
-Cohesion: 0.15
-Nodes (13): abortar(), comprobar(), comprobar_extra(), comprobar_rebobinado(), elegir_con_extra(), escribir(), leer_album(), leer_mediciones() (+5 more)
+Cohesion: 0.17
+Nodes (11): abortar(), comprobar(), comprobar_extra(), comprobar_rebobinado(), elegir_con_extra(), escribir(), leer_album(), leer_filtro() (+3 more)
 
 ### Community 36 - "Plan del proyecto: recuerdo del lanzamiento de GTA 6"
 Cohesion: 0.18
 Nodes (10): Cómo se usa este archivo, Datos y recolección, Decisiones vigentes, Estructura de carpetas, Fechas que mandan, Lo ya hecho (detalle en `historial/` y en `git log`), Plan del proyecto: recuerdo del lanzamiento de GTA 6, Página (+2 more)
 
 ### Community 37 - "dia"
-Cohesion: 0.14
-Nodes (22): clase(), dia(), estado(), estadoRev(), filaRockstar(), mover(), hora(), horaLocal() (+14 more)
+Cohesion: 0.13
+Nodes (23): clase(), contarFichas(), paso(), dia(), estado(), estadoRev(), filaRockstar(), mover() (+15 more)
 
 ### Community 38 - "limpio"
-Cohesion: 0.16
-Nodes (22): armar(), barrasKick(), cuenta(), juego(), cifra(), cinta(), compacto(), enlace() (+14 more)
+Cohesion: 0.11
+Nodes (33): armar(), barrasKick(), cuenta(), juego(), cifra(), cinta(), compacto(), contenido() (+25 more)
 
 ### Community 39 - "Plan del proyecto (PLAN.md)"
 Cohesion: 0.16
@@ -254,17 +251,17 @@ Nodes (13): Fecha límite: recolector funcionando antes del 18 nov 2026, Lista d
 Cohesion: 0.24
 Nodes (10): Entorno de nube recuerdo-gta6, Workflow Probar fuentes (recolector/probar_fuentes.py), Estado de Rockstar: no funciona (se anota a mano), Fuente estado de servidores (PlayStation y Xbox funcionan), Fuente titulares de Google Noticias (RSS), Fuente Twitch (categoría Grand Theft Auto VI, id 1867279146, helix/streams), Resultado de las pruebas reales de fuentes (12 nov 2026), Gráfico espectadores Twitch (#g-twitch) (+2 more)
 
-### Community 42 - "kick_ranking"
+### Community 42 - "analizar.py"
 Cohesion: 0.18
-Nodes (7): Lo ya hecho (detalle en `historial/PLAN_2026-11-18.md`, los anteriores y `git log`), Lo ya hecho (detalle en `historial/PLAN_2026-11-18-2.md`, los anteriores y `git log`), Lo ya hecho (detalle en `historial/PLAN_2026-11-18-3.md`, los anteriores y `git log`), _cabeceras_kick(), _foto_kick(), kick(), kick_ranking()
+Nodes (9): a_csv(), estados(), fila(), main(), si_no(), tabla(), hora_de_medicion(), horas_trends() (+1 more)
 
 ### Community 43 - "Hoteles"
 Cohesion: 0.07
 Nodes (17): antena(), bezier(), bloque(), caseta(), Dibujo, Hoteles, junta(), main() (+9 more)
 
 ### Community 44 - "dibujar"
-Cohesion: 0.19
-Nodes (14): aPantalla(), conLetras(), cuadro(), cuadrosImagen(), dibujar(), dibujarHistoria(), dibujarSemana(), el() (+6 more)
+Cohesion: 0.11
+Nodes (25): aPantalla(), clave(), conLetras(), cuadro(), cuadrosImagen(), deSantiago(), desfase(), dibujar() (+17 more)
 
 ### Community 45 - "probar_recarga.py"
 Cohesion: 0.23
@@ -283,48 +280,48 @@ Cohesion: 0.43
 Nodes (5): Secretos de GitHub TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET, YOUTUBE_API_KEY guardados, Clave de Twitch (Client ID y Client Secret, dev.twitch.tv), Clave de API de YouTube Data API v3 (Google Cloud), Guardar claves en GitHub Secrets (TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET, YOUTUBE_API_KEY), Guía para crear las claves de Twitch y YouTube
 
 ### Community 49 - "json"
-Cohesion: 0.26
-Nodes (8): Dónde quedamos, Diseño de la página, _mensaje_youtube(), _toca_buscar(), youtube(), youtube_es(), youtube_largos(), youtube_trailers()
+Cohesion: 0.19
+Nodes (10): Dónde quedamos, Diseño de la página, _datos_video(), _mensaje_youtube(), _preguntar_short(), _toca_buscar(), youtube(), youtube_es() (+2 more)
 
 ### Community 50 - "probar_fuentes.py"
 Cohesion: 0.15
 Nodes (3): pedir(), prueba(), main()
 
 ### Community 51 - "Plan del proyecto: recuerdo del lanzamiento de GTA 6"
-Cohesion: 0.12
-Nodes (15): Antes o justo después del lanzamiento, Cómo se usa este archivo, Datos y recolección, Decisiones vigentes, Después del lanzamiento, Estructura de carpetas, Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Fechas que mandan (+7 more)
+Cohesion: 0.18
+Nodes (10): Cómo se usa este archivo, Datos y recolección, Decisiones vigentes, Estructura de carpetas, Fechas que mandan, Lo ya hecho (detalle en `historial/PLAN_2026-11-17.md` y en `git log`), Plan del proyecto: recuerdo del lanzamiento de GTA 6, Página (+2 more)
 
 ### Community 52 - "Plan del proyecto: recuerdo del lanzamiento de GTA 6"
 Cohesion: 0.17
 Nodes (11): Cómo se usa este archivo, Decisiones vigentes, Después del lanzamiento, Fase 10 — Panel de control de videos, Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Fechas que mandan, Ideas para después, sin fecha, Lo ya hecho (detalle en `historial/` y `git log`) (+3 more)
 
 ### Community 53 - "convertir"
-Cohesion: 0.12
-Nodes (11): armar_comparacion(), convertir(), armado(), estado_servidor(), gta_visibles(), horas_trends(), kick_desde_ranking(), marca_short() (+3 more)
+Cohesion: 0.15
+Nodes (9): armar_comparacion(), convertir(), armado(), estado_servidor(), gta_visibles(), marca_short(), meta(), serie_trends() (+1 more)
 
 ### Community 54 - "panel.js"
 Cohesion: 0.13
 Nodes (32): api(), aviso(), bien(), cambiado(), cambios(), cargar(), confsCambiadas(), copia() (+24 more)
 
 ### Community 55 - "lista.py"
-Cohesion: 0.18
-Nodes (5): armar(), conocidos(), descartados(), leer_todo(), pasa_filtro_base()
+Cohesion: 0.19
+Nodes (5): armar(), descartados(), leer_todo(), _segundos(), xbox()
 
 ### Community 57 - "Cambios propuestos a `CLAUDE.md`: para elegir"
 Cohesion: 0.12
 Nodes (15): A. Forma de trabajo: más rápida, pero con resultados a la vista, B. `prototype` y `review-animations` no se activan solas, Bloqueos de verdad (`permissions.deny` en `.claude/settings.json`), C. Graphify: decir cuándo sirve, no "siempre", Cambios propuestos a `CLAUDE.md`: para elegir, Cómo quedaría, D. Quitar frases de historia, E. Lista de acciones de GitHub incompleta (+7 more)
 
 ### Community 58 - "publicar.py"
-Cohesion: 0.14
-Nodes (19): contenido_completo(), descartar_borrador(), git(), guardar_borrador(), leer_borrador(), NoSePudo, por_subir(), publicar() (+11 more)
+Cohesion: 0.07
+Nodes (30): conocidos(), contenido_completo(), descartar_borrador(), git(), guardar_borrador(), leer_borrador(), NoSePudo, por_subir() (+22 more)
 
 ### Community 59 - "trends_extra.py"
-Cohesion: 0.20
-Nodes (9): a_iso(), abortar(), main(), paises(), preguntar(), relacionadas(), serie(), Trends (+1 more)
+Cohesion: 0.18
+Nodes (10): a_iso(), pedir(), abortar(), main(), paises(), preguntar(), relacionadas(), serie() (+2 more)
 
-### Community 60 - "Falla"
-Cohesion: 0.15
-Nodes (12): Fase 6 — Ideas nuevas de Bruno: más estadísticas, logros y comparaciones, Fase 6 — Ideas nuevas de Bruno: más estadísticas, logros y comparaciones, _cabeceras_twitch(), _fotos_de_perfil(), playstation(), twitch(), twitch_ranking(), xbox() (+4 more)
+### Community 60 - "youtube_tendencias"
+Cohesion: 0.29
+Nodes (4): Fase 6 — Ideas nuevas de Bruno: más estadísticas, logros y comparaciones, Fase 6 — Ideas nuevas de Bruno: más estadísticas, logros y comparaciones, twitch_ranking(), youtube_tendencias()
 
 ### Community 61 - "filtro-videos.js"
 Cohesion: 0.20
@@ -335,8 +332,8 @@ Cohesion: 0.15
 Nodes (12): Antes o justo después del lanzamiento, Cómo se usa este archivo, Decisiones vigentes, Después del lanzamiento, Estructura de carpetas, Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Fechas que mandan, Ideas para después, sin fecha (+4 more)
 
 ### Community 63 - "Plan del proyecto: recuerdo del lanzamiento de GTA 6"
-Cohesion: 0.17
-Nodes (11): Antes o justo después del lanzamiento, Cómo se usa este archivo, Decisiones vigentes, Después del lanzamiento, Estructura de carpetas, Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Fechas que mandan, Ideas para después, sin fecha (+3 more)
+Cohesion: 0.15
+Nodes (12): Antes o justo después del lanzamiento, Cómo se usa este archivo, Decisiones vigentes, Después del lanzamiento, Estructura de carpetas, Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Fechas que mandan, Ideas para después, sin fecha (+4 more)
 
 ### Community 64 - "revisar.py"
 Cohesion: 0.21
@@ -347,12 +344,12 @@ Cohesion: 0.20
 Nodes (9): Avisos para Bruno (cosas donde su idea tiene un límite o un fallo), Fase 2 — Mejoras rápidas (lo que queda), Fase 4 — Mejoras largas (lo que queda), Fase 5 — Lo que ya estaba acordado para después del lanzamiento, Fase 7 — Ideas para que la página sea memorable, Fechas que mandan, Lo ya hecho (detalle en el historial), Plan de trabajo (+1 more)
 
 ### Community 66 - "Plan del proyecto: recuerdo del lanzamiento de GTA 6"
-Cohesion: 0.15
-Nodes (12): Antes o justo después del lanzamiento, Cómo se usa este archivo, Decisiones vigentes, Después del lanzamiento, Estructura de carpetas, Fase 10 — Panel de control de videos (después del lanzamiento), Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Fechas que mandan (+4 more)
-
-### Community 67 - "abrir"
 Cohesion: 0.14
-Nodes (15): abrir(), activar(), cargar(), cargarScript(), diaUTC(), fijar(), isoDe(), limpiar() (+7 more)
+Nodes (13): Antes o justo después del lanzamiento, Cómo se usa este archivo, Decisiones vigentes, Después del lanzamiento, Estructura de carpetas, Fase 10 — Panel de control de videos (después del lanzamiento), Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Fechas que mandan (+5 more)
+
+### Community 67 - "pintarBarra"
+Cohesion: 0.22
+Nodes (7): activar(), enChile(), horaLocal(), medirBarra(), pintarBarra(), pintarPulso(), primeroDesde()
 
 ### Community 68 - "probar_marcas.py"
 Cohesion: 0.18
@@ -363,24 +360,24 @@ Cohesion: 0.20
 Nodes (3): arrancar(), main(), Panel
 
 ### Community 71 - "rebobinado"
-Cohesion: 0.25
-Nodes (4): elegir_videos(), fallo_fuente(), hora_de_medicion(), rebobinado()
+Cohesion: 0.33
+Nodes (3): elegir_videos(), fallo_fuente(), rebobinado()
 
 ### Community 72 - "gota"
-Cohesion: 0.53
-Nodes (6): Antes o justo después del lanzamiento, gota(), actualizar(), botones(), ir(), repetir()
+Cohesion: 0.70
+Nodes (5): Antes o justo después del lanzamiento, gota(), actualizar(), botones(), ir()
 
 ### Community 73 - "hacer_compartir.py"
-Cohesion: 0.43
-Nodes (4): escena(), hacer(), main(), titulo()
+Cohesion: 0.26
+Nodes (5): escena(), hacer(), main(), titulo(), main()
 
 ### Community 74 - "json"
 Cohesion: 0.33
 Nodes (7): abortar(), _cortado(), leer_estado(), leer_interruptor(), main(), mensaje_seguro(), resumen()
 
 ### Community 75 - "abrir"
-Cohesion: 0.21
-Nodes (6): main(), abrir(), preparar_salida(), main(), main(), recorrer()
+Cohesion: 0.18
+Nodes (10): abrir(), preparar_salida(), main(), main(), recorrer(), ancla(), main(), menu() (+2 more)
 
 ### Community 76 - "Estado actual del proyecto"
 Cohesion: 0.40
@@ -390,65 +387,57 @@ Nodes (4): Cómo usar este archivo, Estado actual del proyecto, Pendiente, Últi
 Cohesion: 0.31
 Nodes (4): git(), otra_copia(), pedir(), repositorio_falso()
 
-### Community 78 - "marcas.py"
-Cohesion: 0.18
-Nodes (9): _codigo(), _configuraciones(), _fecha(), leer(), leer_todo(), MarcasMal, sin_repetidos(), validar() (+1 more)
+### Community 78 - "cargar"
+Cohesion: 0.29
+Nodes (8): cargar(), cargarScript(), diaUTC(), isoDe(), maximoEn(), ultimosHasta(), videoEn(), vista()
 
 ### Community 79 - "fuentes.py"
-Cohesion: 0.16
-Nodes (7): _datos_video(), noticias(), _preguntar_short(), _segundos(), _serie_trends(), trends(), _Trends429
+Cohesion: 0.12
+Nodes (14): _cabeceras_kick(), _cabeceras_twitch(), _foto_kick(), _fotos_de_perfil(), kick(), kick_ranking(), noticias(), playstation() (+6 more)
 
 ### Community 81 - "pasa_filtro"
-Cohesion: 0.15
-Nodes (10): Decisiones (Bruno, 2026-11-18), Panel de control de videos (Fase 10), Para después, Para qué sirve, Partes (cada una termina usable y verificada, nunca a medias), Requisitos técnicos (revisión a favor y en contra, 2026-11-18), configuraciones_visitante(), pasa_filtro() (+2 more)
+Cohesion: 0.25
+Nodes (6): Partes (cada una termina usable y verificada, nunca a medias), configuraciones_visitante(), pasa_filtro(), pasa_filtro_base(), records_videos(), videos_extra()
 
 ### Community 82 - "Auditoría de las instrucciones de Claude Code (2026-11-24)"
 Cohesion: 0.33
 Nodes (5): Auditoría de las instrucciones de Claude Code (2026-11-24), En resumen, Hallazgos, No aplica, Qué se revisó
 
-### Community 83 - "ir"
-Cohesion: 0.21
-Nodes (14): alMover(), alSalir(), auto(), destino(), empezar(), enlaceMomento(), fiesta(), fuegos() (+6 more)
+### Community 83 - "separar_por_dias"
+Cohesion: 0.33
+Nodes (3): segundos(), separar_por_dias(), serie_corta()
 
-### Community 84 - "partes"
-Cohesion: 0.21
-Nodes (11): clave(), desfase(), enChile(), dibujar(), lineas(), tramosHasta(), trazo(), horaCorta() (+3 more)
+### Community 84 - "Panel de control de videos (Fase 10)"
+Cohesion: 0.33
+Nodes (5): Decisiones (Bruno, 2026-11-18), Panel de control de videos (Fase 10), Para después, Para qué sirve, Requisitos técnicos (revisión a favor y en contra, 2026-11-18)
 
 ### Community 85 - "Tareas que faltan"
 Cohesion: 0.40
 Nodes (5): Antes o justo después del lanzamiento, Después del lanzamiento, Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Ideas para después, sin fecha, Tareas que faltan
 
-### Community 86 - "pintar"
-Cohesion: 0.25
-Nodes (9): deSantiago(), hace(), nombreDia(), numeros(), pintar(), pintarFiltro(), pintarPaginas(), urlCanal() (+1 more)
-
-### Community 87 - "probar_saltos.py"
-Cohesion: 0.43
-Nodes (5): ancla(), main(), menu(), preparar(), subir()
-
-### Community 88 - "num"
-Cohesion: 0.50
-Nodes (5): contarFichas(), paso(), hitosLinea(), num(), textoBoton()
+### Community 86 - "Tareas que faltan"
+Cohesion: 0.40
+Nodes (5): Antes o justo después del lanzamiento, Después del lanzamiento, Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Ideas para después, sin fecha, Tareas que faltan
 
 ## Knowledge Gaps
 - **31 isolated node(s):** `Estilos visuales Miami 1986 y Miami 2026`, `Enlaces y miniaturas guardados (tareas 2.1 y 2.2)`, `Series continuas de YouTube (25 más vistos + re-medición)`, `Aviso legal (proyecto de fans, no afiliado a Rockstar/Take-Two)`, `Python 3.14 para Graphify (no desinstalar)` (+26 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 521 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **21 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 524 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Diseño de la página` connect `json` to `Plan del proyecto: recuerdo del lanzamiento de GTA 6`, `limpio`?**
-  _High betweenness centrality (0.179) - this node is a cross-community bridge._
+  _High betweenness centrality (0.182) - this node is a cross-community bridge._
 - **What connects `Estilos visuales Miami 1986 y Miami 2026`, `Enlaces y miniaturas guardados (tareas 2.1 y 2.2)`, `Series continuas de YouTube (25 más vistos + re-medición)` to the rest of the system?**
   _31 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Despertador y plan de trabajo` be split into smaller, more focused modules?**
   _Cohesion score 0.08817204301075268 - nodes in this community are weakly interconnected._
-- **Why does `limpio()` connect `limpio` to `poner`, `dia`, `app.js`, `dibujar`, `json`, `pintar`?**
-  _High betweenness centrality (0.169) - this node is a cross-community bridge._
+- **Why does `limpio()` connect `limpio` to `app.js`, `json`, `dibujar`, `poner`?**
+  _High betweenness centrality (0.167) - this node is a cross-community bridge._
 - **Should `Worker de Cloudflare despertador-recolector (horario 7,37 * * * *)` be split into smaller, more focused modules?**
   _Cohesion score 0.1286549707602339 - nodes in this community are weakly interconnected._
-- **Why does `youtube_es()` connect `json` to `trends_extra.py`, `Falla`, `fuentes.py`?**
-  _High betweenness centrality (0.061) - this node is a cross-community bridge._
+- **Why does `youtube_es()` connect `json` to `json`, `trends_extra.py`, `youtube_tendencias`, `fuentes.py`?**
+  _High betweenness centrality (0.055) - this node is a cross-community bridge._
 - **Should `steps` be split into smaller, more focused modules?**
   _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._

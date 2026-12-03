@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1796311508.9768245,
-    "seen": 1796311694.9091692,
-    "ast_hash": "ccfe96f413674d4f41c55b36ee830c8d",
+    "mtime": 1796311993.1685047,
+    "seen": 1796312819.1787753,
+    "ast_hash": "a2a999d8fa24d7b5ee74152422c88f5f",
     "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "PLAN.md": {
-    "mtime": 1796311501.9665613,
-    "seen": 1796311694.9091737,
-    "ast_hash": "6d41406843b19cab48fa07b79dac6794",
+    "mtime": 1796312815.6718278,
+    "seen": 1796312819.1787806,
+    "ast_hash": "9d5147c13e0ee8a22c87548120717286",
     "semantic_hash": ""
   },
   "README.md": {
@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "web/index.html": {
-    "mtime": 1795285498.3634436,
-    "seen": 1795296619.4727879,
-    "ast_hash": "f72a7a65caa5d83a4ea0dc13a5a9aa00",
+    "mtime": 1796312066.7432418,
+    "seen": 1796312819.1788113,
+    "ast_hash": "ae596385f2ab527f12a3c3ad49389c06",
     "semantic_hash": ""
   },
   ".github/workflows/probar-fuentes.yml": {
@@ -96,9 +96,9 @@
     "semantic_hash": ""
   },
   "recolector/fuentes.py": {
-    "mtime": 1796311630.678695,
-    "seen": 1796311694.9091308,
-    "ast_hash": "ea26f2f75cb1d89d3da5393c2dd23e1a",
+    "mtime": 1796311976.1560705,
+    "seen": 1796312819.1787314,
+    "ast_hash": "561c60cbf8e373487b45b01b8ba9a690",
     "semantic_hash": ""
   },
   "recolector/interruptor.json": {
@@ -108,9 +108,9 @@
     "semantic_hash": "b8c4851586f3fbbdd7b1ac30238e6af6"
   },
   "recolector/recolectar.py": {
-    "mtime": 1796311642.7493484,
-    "seen": 1796311694.9091408,
-    "ast_hash": "8d77147b2179f9a7beb9343ee2b29423",
+    "mtime": 1796311976.1570747,
+    "seen": 1796312819.1787426,
+    "ast_hash": "309d8443c8785e82bd3929454be3eecf",
     "semantic_hash": ""
   },
   "recolector/red.py": {
@@ -126,20 +126,20 @@
     "semantic_hash": ""
   },
   "recolector/validar.py": {
-    "mtime": 1796311642.7493484,
-    "seen": 1796311694.9091463,
-    "ast_hash": "95c5fe45a644779d0134b2de4831fe5c",
+    "mtime": 1796311976.1580715,
+    "seen": 1796312819.1787488,
+    "ast_hash": "cd1dcbf0ce9d03b81cb3a6ba8a2db9d6",
     "semantic_hash": ""
   },
   "recolector/LEEME.md": {
-    "mtime": 1796311642.7493484,
-    "seen": 1796311694.9092,
-    "ast_hash": "7e0ad36a925e78ec4884464039f604f5",
+    "mtime": 1796311976.1550653,
+    "seen": 1796312819.1788087,
+    "ast_hash": "87d2be36cc271a21fc1f5635c08e68f2",
     "semantic_hash": ""
   },
   "recolector/generar_web.py": {
-    "mtime": 1796311659.5466907,
-    "seen": 1796311694.9091322,
+    "mtime": 1796311976.1570747,
+    "seen": 1796312819.1787333,
     "ast_hash": "70a1ad205738fbece2c40be77722b7a0",
     "semantic_hash": ""
   },
@@ -543,6 +543,12 @@
     "mtime": 1795285498.362435,
     "seen": 1796311694.9091537,
     "ast_hash": "94b0530f486304caa80a1b6a5b5b61bb",
+    "semantic_hash": ""
+  },
+  "recolector/analizar.py": {
+    "mtime": 1796312794.0833638,
+    "seen": 1796312819.1787274,
+    "ast_hash": "820408c1489e783cc3b89c88bc928d4c",
     "semantic_hash": ""
   }
 }
