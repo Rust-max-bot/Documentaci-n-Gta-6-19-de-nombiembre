@@ -2,7 +2,7 @@
 
 > Informe automático (tarea 4.3). Se rehace con cada medición: **no editar a mano.** Sale solo de `analisis/tabla_horas.csv`, que sale de `datos/` sin tocarlo.
 
-**Configuración:** datos hasta 2026-12-05T02:07:32Z (UTC) · generado el 2026-12-05 02:08 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
+**Configuración:** datos hasta 2026-12-05T03:07:33Z (UTC) · generado el 2026-12-05 03:08 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
 
 **Cómo leerlo:** *día más fuerte* es el día de valor más alto; *cayó a la mitad*, el primer día después con la mitad o menos; *se estabilizó*, desde qué día dejó de bajar.
 
@@ -41,6 +41,7 @@ Promedio del día (barra) y máximo del día:
  1 dic  ███                          211.776  máx 337.565
  2 dic  ███                          192.319  máx 342.080
  3 dic  ██                           151.296  máx 236.423
+ 4 dic  ██                           135.354  máx 226.916
 ```
 
 - Hasta el 3 dic (9.13) se leía solo parte de los directos: esas cifras son un mínimo (un 6 % menos en una comparación con twitch.tv; el 3 dic, un 2,5 %). Desde el 3 dic se cuentan todos.
@@ -80,6 +81,7 @@ Promedio del día (barra) y máximo del día:
  1 dic  ████████                          26  máx 37
  2 dic  ███████                           23  máx 35
  3 dic  ███████                           23  máx 34
+ 4 dic  ███████                           24  máx 36
 ```
 
 - **Estimación:** cada medición de Trends viene en su propia escala; se pasaron todas a una sola encadenándolas (100 = la hora más alta). Comprobada contra la serie diaria de Google hasta el 20 nov (difiere 0 a 2 puntos; 18 nov: 71 contra 79). Después no hay referencia.
@@ -93,7 +95,7 @@ Columna de la tabla: `kick_espectadores_completo`.
 |---|---|---|
 | Día más fuerte | 19 nov (1.573.550) | 19 nov (1.051.775) |
 | Cayó a la mitad | 23 nov (4 días) | 22 nov (3 días) |
-| Se estabilizó | parece desde 30 nov (~204.352), falta confirmar | parece desde 1 dic (~112.623), falta confirmar |
+| Se estabilizó | todavía no | parece desde 2 dic (~100.587), falta confirmar |
 
 Promedio del día (barra) y máximo del día:
 
@@ -116,6 +118,7 @@ Promedio del día (barra) y máximo del día:
  1 dic  ███                          124.727  máx 203.185
  2 dic  ███                          114.609  máx 206.816
  3 dic  ██                            98.532  máx 186.054
+ 4 dic  ██                            88.619  máx 134.841
 ```
 
 - Desde el 16 nov. Si una medición quedó cortada (5.000 directos), se usa el conteo completo del ranking de Kick de esa misma medición; si no había, la hora queda sin dato.
@@ -128,7 +131,7 @@ Columna de la tabla: `noticias_nuevas`.
 |---|---|
 | Día más fuerte | 18 nov (271) |
 | Cayó a la mitad | 21 nov (3 días) |
-| Se estabilizó | parece desde 1 dic (~113), falta confirmar |
+| Se estabilizó | parece desde 1 dic (~108), falta confirmar |
 
 Total del día (barra):
 
@@ -155,6 +158,7 @@ Total del día (barra):
  1 dic  ██████████                       116
  2 dic  █████████                        107  ⚠ faltan 1 h
  3 dic  ██████████                       115
+ 4 dic  ████████                          94  ⚠ faltan 1 h
 ```
 
 - Una sola medida: el total de titulares nuevos del día.
@@ -193,6 +197,7 @@ Visitas ganadas en el día (barra):
  1 dic  ██                           694.747
  2 dic  ██                           724.579
  3 dic  ██                           591.325
+ 4 dic  ██                           655.225
 ```
 
 - Una sola medida: las visitas que sumaron ese día los tráilers oficiales medidos (último valor del día menos el del día anterior).
@@ -206,7 +211,7 @@ Columna de la tabla: `youtube_ganadas_todos / youtube_ganadas_rust`.
 |---|---|---|
 | Día más fuerte | 18 nov (156.517.443) | 20 nov (128.851.592) |
 | Cayó a la mitad | 23 nov (5 días) | 23 nov (3 días) |
-| Se estabilizó | parece desde 30 nov (~36.066.472), falta confirmar | parece desde 30 nov (~29.964.621), falta confirmar |
+| Se estabilizó | parece desde 30 nov (~36.492.233), falta confirmar | parece desde 30 nov (~29.922.553), falta confirmar |
 
 El de Rust (barra) y todos los videos:
 
@@ -233,6 +238,7 @@ El de Rust (barra) y todos los videos:
  1 dic  ██████                    30.098.165  todos 35.332.622
  2 dic  ██████                    30.548.074  todos 35.526.901
  3 dic  ██████                    31.019.610  todos 36.809.187
+ 4 dic  ██████                    29.754.280  todos 38.195.277
 ```
 
 - Suma de lo que subió cada video entre una medición y la siguiente (solo videos medidos en las dos). Es un **mínimo**: solo los videos que encuentran las búsquedas (hasta 50 por búsqueda: general, largos y en español), no todo YouTube. Si un video viral entra o sale de la lista, la cifra se mueve aunque el interés no cambie.
@@ -277,10 +283,11 @@ Veces Just Chatting (barra) y veces GTA V:
  1 dic  ██                              0,7×  GTA V 6,1×
  2 dic  ██                              0,8×  GTA V 5,9×
  3 dic  ██                              0,6×  GTA V 4,3×
+ 4 dic  ██                              0,6×  GTA V 3,8×
 ```
 
 - Twitch: con los 100 directos más vistos de cada categoría (la API no da el total de las demás); es la misma aproximación para las tres, así que la proporción es justa.
-- Puesto medio de GTA 6 entre todas las categorías, por día: 18 nov 4,7 · 19 nov 1,0 · 20 nov 1,0 · 21 nov 1,0 · 22 nov 1,0 · 23 nov 1,0 · 24 nov 1,0 · 25 nov 1,0 · 26 nov 1,0 · 27 nov 1,2 · 28 nov 1,8 · 29 nov 1,6 · 30 nov 1,9 · 1 dic 2,0 · 2 dic 2,4 · 3 dic 2,4.
+- Puesto medio de GTA 6 entre todas las categorías, por día: 18 nov 4,7 · 19 nov 1,0 · 20 nov 1,0 · 21 nov 1,0 · 22 nov 1,0 · 23 nov 1,0 · 24 nov 1,0 · 25 nov 1,0 · 26 nov 1,0 · 27 nov 1,2 · 28 nov 1,8 · 29 nov 1,6 · 30 nov 1,9 · 1 dic 2,0 · 2 dic 2,4 · 3 dic 2,4 · 4 dic 2,6.
 
 ## Kick: GTA 6 frente a Just Chatting y GTA V (promedio del día)
 
@@ -290,7 +297,7 @@ Columna de la tabla: `kick_gta6_pct_just_chatting / kick_gta6_pct_gta5`.
 |---|---|---|
 | Día más fuerte | 19 nov (16,0×) | 19 nov (6,8×) |
 | Cayó a la mitad | 24 nov (5 días) | 22 nov (3 días) |
-| Se estabilizó | todavía no | parece desde 1 dic (~0,5×), falta confirmar |
+| Se estabilizó | parece desde 2 dic (~1,1×), falta confirmar | parece desde 2 dic (~0,4×), falta confirmar |
 
 Veces Just Chatting (barra) y veces GTA V:
 
@@ -311,10 +318,11 @@ Veces Just Chatting (barra) y veces GTA V:
  1 dic  ██                              0,5×  GTA V 1,3×
  2 dic  ██                              0,4×  GTA V 1,1×  ⚠ faltan 1 h
  3 dic  █                               0,4×  GTA V 1,0×
+ 4 dic  ██                              0,4×  GTA V 1,1×
 ```
 
 - Kick: con la cifra completa de cada categoría (el ranking lee todos los directos de Kick); las mediciones en que el ranking quedó incompleto no cuentan.
-- Puesto medio de GTA 6 entre todas las categorías, por día: 19 nov 1,0 · 20 nov 1,0 · 21 nov 1,0 · 22 nov 1,1 · 23 nov 1,0 · 24 nov 1,1 · 25 nov 1,1 · 26 nov 1,7 · 27 nov 2,1 · 28 nov 2,4 · 29 nov 2,7 · 30 nov 2,8 · 1 dic 2,8 · 2 dic 3,3 · 3 dic 4,2.
+- Puesto medio de GTA 6 entre todas las categorías, por día: 19 nov 1,0 · 20 nov 1,0 · 21 nov 1,0 · 22 nov 1,1 · 23 nov 1,0 · 24 nov 1,1 · 25 nov 1,1 · 26 nov 1,7 · 27 nov 2,1 · 28 nov 2,4 · 29 nov 2,7 · 30 nov 2,8 · 1 dic 2,8 · 2 dic 3,3 · 3 dic 4,2 · 4 dic 4,7.
 
 ## Pendiente
 
