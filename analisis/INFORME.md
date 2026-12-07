@@ -2,7 +2,7 @@
 
 > Informe automático (tarea 4.3). Se rehace con cada medición: **no editar a mano.** Sale solo de `analisis/tabla_horas.csv`, que sale de `datos/` sin tocarlo.
 
-**Configuración:** datos hasta 2026-12-07T08:07:32Z (UTC) · generado el 2026-12-07 08:08 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
+**Configuración:** datos hasta 2026-12-07T09:07:34Z (UTC) · generado el 2026-12-07 09:08 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
 
 **Cómo leerlo:** *día más fuerte* es el día de valor más alto; *cayó a la mitad*, el primer día después con la mitad o menos; *se estabilizó*, desde qué día dejó de bajar.
 
@@ -56,7 +56,7 @@ Columna de la tabla: `trends_encadenado`.
 |---|---|---|
 | Día más fuerte | 18 nov (100) | 19 nov (78) |
 | Cayó a la mitad | 25 nov (7 días) | 24 nov (5 días) |
-| Se estabilizó | 30 nov (~37) | 30 nov (~26) |
+| Se estabilizó | 30 nov (~37) | 30 nov (~25) |
 
 Promedio del día (barra) y máximo del día:
 
