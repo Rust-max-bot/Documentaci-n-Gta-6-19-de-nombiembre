@@ -2,7 +2,7 @@
 
 > Informe automático (tarea 4.3). Se rehace con cada medición: **no editar a mano.** Sale solo de `analisis/tabla_horas.csv`, que sale de `datos/` sin tocarlo.
 
-**Configuración:** datos hasta 2026-12-13T09:07:35Z (UTC) · generado el 2026-12-13 09:08 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
+**Configuración:** datos hasta 2026-12-13T10:07:41Z (UTC) · generado el 2026-12-13 10:07 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
 
 **Cómo leerlo:** *día más fuerte* es el día de valor más alto; *cayó a la mitad*, el primer día después con la mitad o menos; *se estabilizó*, desde qué día dejó de bajar.
 
@@ -94,7 +94,7 @@ Promedio del día (barra) y máximo del día:
  6 dic  █████████                         28  máx 38
  7 dic  ███████                           23  máx 34
  8 dic  ███████                           22  máx 32
- 9 dic  ██████                            20  máx 31
+ 9 dic  ██████                            20  máx 30
 10 dic  ██████                            19  máx 29
 11 dic  ██████                            21  máx 31
 12 dic  ███████                           24  máx 35
