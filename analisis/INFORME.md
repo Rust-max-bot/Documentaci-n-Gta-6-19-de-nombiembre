@@ -2,7 +2,7 @@
 
 > Informe automático (tarea 4.3). Se rehace con cada medición: **no editar a mano.** Sale solo de `analisis/tabla_horas.csv`, que sale de `datos/` sin tocarlo.
 
-**Configuración:** datos hasta 2026-12-17T19:07:47Z (UTC) · generado el 2026-12-17 19:08 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
+**Configuración:** datos hasta 2026-12-17T20:07:47Z (UTC) · generado el 2026-12-17 20:08 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
 
 **Cómo leerlo:** *día más fuerte* es el día de valor más alto; *cayó a la mitad*, el primer día después con la mitad o menos; *se estabilizó*, desde qué día dejó de bajar.
 
@@ -271,7 +271,7 @@ Columna de la tabla: `youtube_ganadas_todos / youtube_ganadas_rust`.
 |---|---|---|
 | Día más fuerte | 18 nov (156.517.443) | 20 nov (128.851.592) |
 | Cayó a la mitad | 23 nov (5 días) | 23 nov (3 días) |
-| Se estabilizó | parece desde 14 dic (~29.279.105), falta confirmar | parece desde 14 dic (~23.329.340), falta confirmar |
+| Se estabilizó | parece desde 14 dic (~29.279.105), falta confirmar | parece desde 14 dic (~23.307.605), falta confirmar |
 
 El de Rust (barra) y todos los videos:
 
@@ -300,17 +300,17 @@ El de Rust (barra) y todos los videos:
  3 dic  ██████                    31.019.610  todos 36.809.187
  4 dic  ██████                    29.754.280  todos 38.195.277
  5 dic  ███████                   36.367.797  todos 41.432.879
- 6 dic  ██████████                51.718.776  todos 56.521.054
- 7 dic  ██████                    33.115.739  todos 37.979.680
- 8 dic  █████                     26.025.655  todos 30.776.691
- 9 dic  ████                      22.672.101  todos 27.753.088
-10 dic  █████                     24.765.951  todos 29.312.856
-11 dic  █████                     28.777.071  todos 32.210.287
-12 dic  █████                     29.012.966  todos 33.198.958
-13 dic  ██████                    33.551.815  todos 38.777.187
-14 dic  ████                      23.853.747  todos 29.205.134
-15 dic  ████                      22.920.480  todos 30.742.960
-16 dic  ████                      23.213.792  todos 27.889.222
+ 6 dic  ██████████                51.714.261  todos 56.521.054
+ 7 dic  ██████                    32.998.965  todos 37.979.680
+ 8 dic  █████                     25.930.051  todos 30.776.691
+ 9 dic  ████                      22.589.305  todos 27.753.088
+10 dic  █████                     24.711.092  todos 29.312.856
+11 dic  █████                     28.724.503  todos 32.210.287
+12 dic  █████                     28.972.131  todos 33.198.958
+13 dic  ██████                    33.518.880  todos 38.777.187
+14 dic  ████                      23.828.652  todos 29.205.134
+15 dic  ████                      22.898.348  todos 30.742.960
+16 dic  ████                      23.195.815  todos 27.889.222
 ```
 
 - Suma de lo que subió cada video entre una medición y la siguiente (solo videos medidos en las dos). Es un **mínimo**: solo los videos que encuentran las búsquedas (hasta 50 por búsqueda: general, largos y en español), no todo YouTube. Si un video viral entra o sale de la lista, la cifra se mueve aunque el interés no cambie.
