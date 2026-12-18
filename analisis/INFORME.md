@@ -2,7 +2,7 @@
 
 > Informe automático (tarea 4.3). Se rehace con cada medición: **no editar a mano.** Sale solo de `analisis/tabla_horas.csv`, que sale de `datos/` sin tocarlo.
 
-**Configuración:** datos hasta 2026-12-18T06:07:40Z (UTC) · generado el 2026-12-18 06:08 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
+**Configuración:** datos hasta 2026-12-18T07:08:28Z (UTC) · generado el 2026-12-18 07:08 UTC · días cortados a medianoche de Santiago (el de hoy, en curso, no cuenta) · día fuera si le faltan más de 4 horas · estable = 7 días seguidos dentro de ±15 % de su promedio.
 
 **Cómo leerlo:** *día más fuerte* es el día de valor más alto; *cayó a la mitad*, el primer día después con la mitad o menos; *se estabilizó*, desde qué día dejó de bajar.
 
@@ -107,7 +107,7 @@ Promedio del día (barra) y máximo del día:
 14 dic  ██████                            19  máx 29
 15 dic  ██████                            18  máx 27
 16 dic  █████                             17  máx 26
-17 dic  █████                             15  máx 22
+17 dic  █████                             15  máx 23
 ```
 
 - **Estimación:** cada medición de Trends viene en su propia escala; se pasaron todas a una sola encadenándolas (100 = la hora más alta). Comprobada contra la serie diaria de Google hasta el 20 nov (difiere 0 a 2 puntos; 18 nov: 71 contra 79). Después no hay referencia.
