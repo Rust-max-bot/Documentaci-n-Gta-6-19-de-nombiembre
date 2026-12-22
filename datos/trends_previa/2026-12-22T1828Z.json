@@ -1,0 +1,4755 @@
+{
+ "v": 1,
+ "t": "2026-12-22T18:28:03Z",
+ "origen": "github",
+ "ejecucion": "51136123128",
+ "tarea": "6.7",
+ "nota": "Interés de 0 a 100 dentro de cada pregunta: no se comparan entre preguntas.",
+ "paises": {
+  "palabra": "GTA 6",
+  "rango": "now 7-d",
+  "lista": [
+   {
+    "codigo": "GB",
+    "pais": "Reino Unido",
+    "interes": 100
+   },
+   {
+    "codigo": "US",
+    "pais": "Estados Unidos",
+    "interes": 98
+   },
+   {
+    "codigo": "CA",
+    "pais": "Canadá",
+    "interes": 84
+   },
+   {
+    "codigo": "PR",
+    "pais": "Puerto Rico",
+    "interes": 78
+   },
+   {
+    "codigo": "AU",
+    "pais": "Australia",
+    "interes": 75
+   },
+   {
+    "codigo": "NZ",
+    "pais": "Nueva Zelanda",
+    "interes": 75
+   },
+   {
+    "codigo": "NO",
+    "pais": "Noruega",
+    "interes": 67
+   },
+   {
+    "codigo": "NL",
+    "pais": "Países Bajos",
+    "interes": 66
+   },
+   {
+    "codigo": "DE",
+    "pais": "Alemania",
+    "interes": 64
+   },
+   {
+    "codigo": "IE",
+    "pais": "Irlanda",
+    "interes": 64
+   },
+   {
+    "codigo": "DK",
+    "pais": "Dinamarca",
+    "interes": 58
+   },
+   {
+    "codigo": "FR",
+    "pais": "Francia",
+    "interes": 57
+   },
+   {
+    "codigo": "SE",
+    "pais": "Suecia",
+    "interes": 54
+   },
+   {
+    "codigo": "BE",
+    "pais": "Bélgica",
+    "interes": 52
+   },
+   {
+    "codigo": "FI",
+    "pais": "Finlandia",
+    "interes": 52
+   },
+   {
+    "codigo": "AT",
+    "pais": "Austria",
+    "interes": 48
+   },
+   {
+    "codigo": "LT",
+    "pais": "Lituania",
+    "interes": 48
+   },
+   {
+    "codigo": "CH",
+    "pais": "Suiza",
+    "interes": 46
+   },
+   {
+    "codigo": "PL",
+    "pais": "Polonia",
+    "interes": 45
+   },
+   {
+    "codigo": "HU",
+    "pais": "Hungría",
+    "interes": 41
+   },
+   {
+    "codigo": "CR",
+    "pais": "Costa Rica",
+    "interes": 41
+   },
+   {
+    "codigo": "PT",
+    "pais": "Portugal",
+    "interes": 37
+   },
+   {
+    "codigo": "CZ",
+    "pais": "Chequia",
+    "interes": 36
+   },
+   {
+    "codigo": "RO",
+    "pais": "Rumanía",
+    "interes": 35
+   },
+   {
+    "codigo": "MX",
+    "pais": "México",
+    "interes": 34
+   },
+   {
+    "codigo": "ES",
+    "pais": "España",
+    "interes": 34
+   },
+   {
+    "codigo": "BR",
+    "pais": "Brasil",
+    "interes": 32
+   },
+   {
+    "codigo": "SG",
+    "pais": "Singapur",
+    "interes": 32
+   },
+   {
+    "codigo": "IT",
+    "pais": "Italia",
+    "interes": 32
+   },
+   {
+    "codigo": "SK",
+    "pais": "Eslovaquia",
+    "interes": 31
+   },
+   {
+    "codigo": "HR",
+    "pais": "Croacia",
+    "interes": 30
+   },
+   {
+    "codigo": "CL",
+    "pais": "Chile",
+    "interes": 30
+   },
+   {
+    "codigo": "ZA",
+    "pais": "Sudáfrica",
+    "interes": 24
+   },
+   {
+    "codigo": "HK",
+    "pais": "Hong Kong",
+    "interes": 23
+   },
+   {
+    "codigo": "BG",
+    "pais": "Bulgaria",
+    "interes": 23
+   },
+   {
+    "codigo": "AE",
+    "pais": "Emiratos Árabes Unidos",
+    "interes": 22
+   },
+   {
+    "codigo": "PH",
+    "pais": "Filipinas",
+    "interes": 22
+   },
+   {
+    "codigo": "IL",
+    "pais": "Israel",
+    "interes": 21
+   },
+   {
+    "codigo": "AR",
+    "pais": "Argentina",
+    "interes": 21
+   },
+   {
+    "codigo": "RS",
+    "pais": "Serbia",
+    "interes": 20
+   },
+   {
+    "codigo": "CO",
+    "pais": "Colombia",
+    "interes": 19
+   },
+   {
+    "codigo": "GR",
+    "pais": "Grecia",
+    "interes": 18
+   },
+   {
+    "codigo": "MY",
+    "pais": "Malasia",
+    "interes": 17
+   },
+   {
+    "codigo": "VE",
+    "pais": "Venezuela",
+    "interes": 17
+   },
+   {
+    "codigo": "TR",
+    "pais": "Turquía",
+    "interes": 16
+   },
+   {
+    "codigo": "RU",
+    "pais": "Rusia",
+    "interes": 14
+   },
+   {
+    "codigo": "SA",
+    "pais": "Arabia Saudí",
+    "interes": 14
+   },
+   {
+    "codigo": "PK",
+    "pais": "Pakistán",
+    "interes": 11
+   },
+   {
+    "codigo": "PE",
+    "pais": "Perú",
+    "interes": 9
+   },
+   {
+    "codigo": "UA",
+    "pais": "Ucrania",
+    "interes": 9
+   },
+   {
+    "codigo": "EG",
+    "pais": "Egipto",
+    "interes": 9
+   },
+   {
+    "codigo": "ID",
+    "pais": "Indonesia",
+    "interes": 8
+   },
+   {
+    "codigo": "TH",
+    "pais": "Tailandia",
+    "interes": 7
+   },
+   {
+    "codigo": "IN",
+    "pais": "India",
+    "interes": 6
+   },
+   {
+    "codigo": "IR",
+    "pais": "Irán",
+    "interes": 5
+   },
+   {
+    "codigo": "VN",
+    "pais": "Vietnam",
+    "interes": 4
+   },
+   {
+    "codigo": "JP",
+    "pais": "Japón",
+    "interes": 1
+   }
+  ]
+ },
+ "relacionadas": {
+  "palabra": "GTA 6",
+  "rango": "now 7-d",
+  "mas_buscadas": [
+   {
+    "busqueda": "lucia gta 6",
+    "valor": "100"
+   },
+   {
+    "busqueda": "gta6",
+    "valor": "88"
+   },
+   {
+    "busqueda": "jason gta 6",
+    "valor": "77"
+   },
+   {
+    "busqueda": "gta 6 cars",
+    "valor": "76"
+   },
+   {
+    "busqueda": "gta 6 pc",
+    "valor": "74"
+   },
+   {
+    "busqueda": "gta 6 ps5",
+    "valor": "61"
+   },
+   {
+    "busqueda": "gta 6 map",
+    "valor": "57"
+   },
+   {
+    "busqueda": "gta 6 xbox",
+    "valor": "49"
+   },
+   {
+    "busqueda": "vodka",
+    "valor": "33"
+   },
+   {
+    "busqueda": "gta 6 online",
+    "valor": "31"
+   },
+   {
+    "busqueda": "thrax gta 6",
+    "valor": "25"
+   },
+   {
+    "busqueda": "gta 6 mod",
+    "valor": "22"
+   },
+   {
+    "busqueda": "raul gta 6",
+    "valor": "18"
+   },
+   {
+    "busqueda": "gta 6 mission list",
+    "valor": "15"
+   },
+   {
+    "busqueda": "gta 6 criminal profile",
+    "valor": "15"
+   },
+   {
+    "busqueda": "halifax gta 6",
+    "valor": "14"
+   },
+   {
+    "busqueda": "mandy gta 6",
+    "valor": "14"
+   },
+   {
+    "busqueda": "mattia gta 6",
+    "valor": "13"
+   },
+   {
+    "busqueda": "gta 6 best cars",
+    "valor": "13"
+   },
+   {
+    "busqueda": "gta 6 mods",
+    "valor": "13"
+   },
+   {
+    "busqueda": "gta 6 release date",
+    "valor": "13"
+   },
+   {
+    "busqueda": "gta 6 on pc",
+    "valor": "12"
+   },
+   {
+    "busqueda": "growler gta 6",
+    "valor": "12"
+   },
+   {
+    "busqueda": "emerus gta 6",
+    "valor": "12"
+   },
+   {
+    "busqueda": "toros gta 6",
+    "valor": "12"
+   }
+  ],
+  "en_aumento": [
+   {
+    "busqueda": "rockstar reason no gta 6 postgame",
+    "valor": "+1.900 %"
+   },
+   {
+    "busqueda": "rockstar comments gta 6 dlc",
+    "valor": "+400 %"
+   },
+   {
+    "busqueda": "gta 6 snow",
+    "valor": "+300 %"
+   },
+   {
+    "busqueda": "gta 6 march 2027",
+    "valor": "+160 %"
+   },
+   {
+    "busqueda": "gta 6 mods",
+    "valor": "+90 %"
+   },
+   {
+    "busqueda": "vodka",
+    "valor": "+60 %"
+   },
+   {
+    "busqueda": "gta 6 mod",
+    "valor": "+60 %"
+   },
+   {
+    "busqueda": "dlc gta 6",
+    "valor": "+60 %"
+   },
+   {
+    "busqueda": "save garage gta 6",
+    "valor": "+60 %"
+   },
+   {
+    "busqueda": "one eyed willies gta 6",
+    "valor": "+50 %"
+   }
+  ]
+ },
+ "comparacion": {
+  "palabras": [
+   "GTA 6",
+   "GTA 5",
+   "Minecraft",
+   "Fortnite",
+   "Marvel Rivals"
+  ],
+  "rango": "now 7-d",
+  "puntos": [
+   {
+    "t": "2026-12-15T18:00:00Z",
+    "interes": {
+     "GTA 6": 59,
+     "GTA 5": 5,
+     "Minecraft": 22,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-15T19:00:00Z",
+    "interes": {
+     "GTA 6": 67,
+     "GTA 5": 5,
+     "Minecraft": 22,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-15T20:00:00Z",
+    "interes": {
+     "GTA 6": 75,
+     "GTA 5": 5,
+     "Minecraft": 23,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-15T21:00:00Z",
+    "interes": {
+     "GTA 6": 82,
+     "GTA 5": 5,
+     "Minecraft": 23,
+     "Fortnite": 12,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-15T22:00:00Z",
+    "interes": {
+     "GTA 6": 89,
+     "GTA 5": 6,
+     "Minecraft": 25,
+     "Fortnite": 12,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-15T23:00:00Z",
+    "interes": {
+     "GTA 6": 95,
+     "GTA 5": 6,
+     "Minecraft": 26,
+     "Fortnite": 13,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T00:00:00Z",
+    "interes": {
+     "GTA 6": 90,
+     "GTA 5": 6,
+     "Minecraft": 26,
+     "Fortnite": 17,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T01:00:00Z",
+    "interes": {
+     "GTA 6": 89,
+     "GTA 5": 6,
+     "Minecraft": 25,
+     "Fortnite": 13,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T02:00:00Z",
+    "interes": {
+     "GTA 6": 89,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 12,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T03:00:00Z",
+    "interes": {
+     "GTA 6": 89,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T04:00:00Z",
+    "interes": {
+     "GTA 6": 79,
+     "GTA 5": 6,
+     "Minecraft": 22,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T05:00:00Z",
+    "interes": {
+     "GTA 6": 69,
+     "GTA 5": 5,
+     "Minecraft": 20,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T06:00:00Z",
+    "interes": {
+     "GTA 6": 56,
+     "GTA 5": 4,
+     "Minecraft": 18,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T07:00:00Z",
+    "interes": {
+     "GTA 6": 43,
+     "GTA 5": 4,
+     "Minecraft": 16,
+     "Fortnite": 6,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T08:00:00Z",
+    "interes": {
+     "GTA 6": 37,
+     "GTA 5": 3,
+     "Minecraft": 15,
+     "Fortnite": 6,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T09:00:00Z",
+    "interes": {
+     "GTA 6": 32,
+     "GTA 5": 3,
+     "Minecraft": 15,
+     "Fortnite": 5,
+     "Marvel Rivals": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T10:00:00Z",
+    "interes": {
+     "GTA 6": 34,
+     "GTA 5": 3,
+     "Minecraft": 15,
+     "Fortnite": 5,
+     "Marvel Rivals": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T11:00:00Z",
+    "interes": {
+     "GTA 6": 33,
+     "GTA 5": 3,
+     "Minecraft": 16,
+     "Fortnite": 5,
+     "Marvel Rivals": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T12:00:00Z",
+    "interes": {
+     "GTA 6": 34,
+     "GTA 5": 3,
+     "Minecraft": 16,
+     "Fortnite": 6,
+     "Marvel Rivals": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T13:00:00Z",
+    "interes": {
+     "GTA 6": 36,
+     "GTA 5": 4,
+     "Minecraft": 18,
+     "Fortnite": 6,
+     "Marvel Rivals": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T14:00:00Z",
+    "interes": {
+     "GTA 6": 39,
+     "GTA 5": 4,
+     "Minecraft": 19,
+     "Fortnite": 7,
+     "Marvel Rivals": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T15:00:00Z",
+    "interes": {
+     "GTA 6": 43,
+     "GTA 5": 4,
+     "Minecraft": 19,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T16:00:00Z",
+    "interes": {
+     "GTA 6": 45,
+     "GTA 5": 4,
+     "Minecraft": 19,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T17:00:00Z",
+    "interes": {
+     "GTA 6": 51,
+     "GTA 5": 4,
+     "Minecraft": 21,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T18:00:00Z",
+    "interes": {
+     "GTA 6": 59,
+     "GTA 5": 5,
+     "Minecraft": 23,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T19:00:00Z",
+    "interes": {
+     "GTA 6": 64,
+     "GTA 5": 5,
+     "Minecraft": 23,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T20:00:00Z",
+    "interes": {
+     "GTA 6": 71,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T21:00:00Z",
+    "interes": {
+     "GTA 6": 80,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T22:00:00Z",
+    "interes": {
+     "GTA 6": 89,
+     "GTA 5": 6,
+     "Minecraft": 26,
+     "Fortnite": 13,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T23:00:00Z",
+    "interes": {
+     "GTA 6": 88,
+     "GTA 5": 6,
+     "Minecraft": 26,
+     "Fortnite": 14,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T00:00:00Z",
+    "interes": {
+     "GTA 6": 86,
+     "GTA 5": 6,
+     "Minecraft": 26,
+     "Fortnite": 17,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T01:00:00Z",
+    "interes": {
+     "GTA 6": 85,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 13,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T02:00:00Z",
+    "interes": {
+     "GTA 6": 81,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 12,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T03:00:00Z",
+    "interes": {
+     "GTA 6": 80,
+     "GTA 5": 5,
+     "Minecraft": 23,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T04:00:00Z",
+    "interes": {
+     "GTA 6": 76,
+     "GTA 5": 5,
+     "Minecraft": 22,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T05:00:00Z",
+    "interes": {
+     "GTA 6": 66,
+     "GTA 5": 5,
+     "Minecraft": 20,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T06:00:00Z",
+    "interes": {
+     "GTA 6": 53,
+     "GTA 5": 4,
+     "Minecraft": 17,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T07:00:00Z",
+    "interes": {
+     "GTA 6": 41,
+     "GTA 5": 3,
+     "Minecraft": 16,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T08:00:00Z",
+    "interes": {
+     "GTA 6": 37,
+     "GTA 5": 3,
+     "Minecraft": 16,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T09:00:00Z",
+    "interes": {
+     "GTA 6": 31,
+     "GTA 5": 3,
+     "Minecraft": 16,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T10:00:00Z",
+    "interes": {
+     "GTA 6": 32,
+     "GTA 5": 3,
+     "Minecraft": 16,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T11:00:00Z",
+    "interes": {
+     "GTA 6": 33,
+     "GTA 5": 4,
+     "Minecraft": 16,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T12:00:00Z",
+    "interes": {
+     "GTA 6": 32,
+     "GTA 5": 4,
+     "Minecraft": 18,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T13:00:00Z",
+    "interes": {
+     "GTA 6": 34,
+     "GTA 5": 4,
+     "Minecraft": 18,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T14:00:00Z",
+    "interes": {
+     "GTA 6": 36,
+     "GTA 5": 4,
+     "Minecraft": 19,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T15:00:00Z",
+    "interes": {
+     "GTA 6": 42,
+     "GTA 5": 4,
+     "Minecraft": 21,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T16:00:00Z",
+    "interes": {
+     "GTA 6": 44,
+     "GTA 5": 4,
+     "Minecraft": 22,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T17:00:00Z",
+    "interes": {
+     "GTA 6": 53,
+     "GTA 5": 5,
+     "Minecraft": 23,
+     "Fortnite": 13,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T18:00:00Z",
+    "interes": {
+     "GTA 6": 60,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 14,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T19:00:00Z",
+    "interes": {
+     "GTA 6": 64,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 14,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T20:00:00Z",
+    "interes": {
+     "GTA 6": 68,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 14,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T21:00:00Z",
+    "interes": {
+     "GTA 6": 74,
+     "GTA 5": 5,
+     "Minecraft": 23,
+     "Fortnite": 15,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T22:00:00Z",
+    "interes": {
+     "GTA 6": 80,
+     "GTA 5": 6,
+     "Minecraft": 26,
+     "Fortnite": 16,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T23:00:00Z",
+    "interes": {
+     "GTA 6": 86,
+     "GTA 5": 5,
+     "Minecraft": 26,
+     "Fortnite": 17,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T00:00:00Z",
+    "interes": {
+     "GTA 6": 85,
+     "GTA 5": 5,
+     "Minecraft": 27,
+     "Fortnite": 22,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T01:00:00Z",
+    "interes": {
+     "GTA 6": 78,
+     "GTA 5": 5,
+     "Minecraft": 26,
+     "Fortnite": 17,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T02:00:00Z",
+    "interes": {
+     "GTA 6": 77,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 16,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T03:00:00Z",
+    "interes": {
+     "GTA 6": 77,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 14,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T04:00:00Z",
+    "interes": {
+     "GTA 6": 73,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 13,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T05:00:00Z",
+    "interes": {
+     "GTA 6": 61,
+     "GTA 5": 4,
+     "Minecraft": 23,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T06:00:00Z",
+    "interes": {
+     "GTA 6": 54,
+     "GTA 5": 4,
+     "Minecraft": 21,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T07:00:00Z",
+    "interes": {
+     "GTA 6": 42,
+     "GTA 5": 4,
+     "Minecraft": 17,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T08:00:00Z",
+    "interes": {
+     "GTA 6": 37,
+     "GTA 5": 4,
+     "Minecraft": 17,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T09:00:00Z",
+    "interes": {
+     "GTA 6": 34,
+     "GTA 5": 3,
+     "Minecraft": 17,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T10:00:00Z",
+    "interes": {
+     "GTA 6": 33,
+     "GTA 5": 4,
+     "Minecraft": 17,
+     "Fortnite": 6,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T11:00:00Z",
+    "interes": {
+     "GTA 6": 33,
+     "GTA 5": 4,
+     "Minecraft": 17,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T12:00:00Z",
+    "interes": {
+     "GTA 6": 34,
+     "GTA 5": 4,
+     "Minecraft": 18,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T13:00:00Z",
+    "interes": {
+     "GTA 6": 35,
+     "GTA 5": 4,
+     "Minecraft": 19,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T14:00:00Z",
+    "interes": {
+     "GTA 6": 40,
+     "GTA 5": 4,
+     "Minecraft": 22,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T15:00:00Z",
+    "interes": {
+     "GTA 6": 42,
+     "GTA 5": 4,
+     "Minecraft": 23,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T16:00:00Z",
+    "interes": {
+     "GTA 6": 48,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 12,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T17:00:00Z",
+    "interes": {
+     "GTA 6": 51,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T18:00:00Z",
+    "interes": {
+     "GTA 6": 54,
+     "GTA 5": 5,
+     "Minecraft": 26,
+     "Fortnite": 13,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T19:00:00Z",
+    "interes": {
+     "GTA 6": 64,
+     "GTA 5": 5,
+     "Minecraft": 26,
+     "Fortnite": 13,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T20:00:00Z",
+    "interes": {
+     "GTA 6": 71,
+     "GTA 5": 6,
+     "Minecraft": 25,
+     "Fortnite": 14,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T21:00:00Z",
+    "interes": {
+     "GTA 6": 77,
+     "GTA 5": 6,
+     "Minecraft": 28,
+     "Fortnite": 14,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T22:00:00Z",
+    "interes": {
+     "GTA 6": 87,
+     "GTA 5": 6,
+     "Minecraft": 28,
+     "Fortnite": 16,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T23:00:00Z",
+    "interes": {
+     "GTA 6": 89,
+     "GTA 5": 6,
+     "Minecraft": 30,
+     "Fortnite": 15,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T00:00:00Z",
+    "interes": {
+     "GTA 6": 83,
+     "GTA 5": 6,
+     "Minecraft": 29,
+     "Fortnite": 21,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T01:00:00Z",
+    "interes": {
+     "GTA 6": 79,
+     "GTA 5": 6,
+     "Minecraft": 30,
+     "Fortnite": 16,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T02:00:00Z",
+    "interes": {
+     "GTA 6": 81,
+     "GTA 5": 6,
+     "Minecraft": 30,
+     "Fortnite": 15,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T03:00:00Z",
+    "interes": {
+     "GTA 6": 78,
+     "GTA 5": 5,
+     "Minecraft": 30,
+     "Fortnite": 14,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T04:00:00Z",
+    "interes": {
+     "GTA 6": 76,
+     "GTA 5": 5,
+     "Minecraft": 27,
+     "Fortnite": 12,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T05:00:00Z",
+    "interes": {
+     "GTA 6": 70,
+     "GTA 5": 5,
+     "Minecraft": 27,
+     "Fortnite": 11,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T06:00:00Z",
+    "interes": {
+     "GTA 6": 61,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T07:00:00Z",
+    "interes": {
+     "GTA 6": 52,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T08:00:00Z",
+    "interes": {
+     "GTA 6": 43,
+     "GTA 5": 4,
+     "Minecraft": 21,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T09:00:00Z",
+    "interes": {
+     "GTA 6": 41,
+     "GTA 5": 4,
+     "Minecraft": 22,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T10:00:00Z",
+    "interes": {
+     "GTA 6": 42,
+     "GTA 5": 4,
+     "Minecraft": 23,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T11:00:00Z",
+    "interes": {
+     "GTA 6": 43,
+     "GTA 5": 5,
+     "Minecraft": 22,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T12:00:00Z",
+    "interes": {
+     "GTA 6": 43,
+     "GTA 5": 4,
+     "Minecraft": 22,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T13:00:00Z",
+    "interes": {
+     "GTA 6": 43,
+     "GTA 5": 5,
+     "Minecraft": 23,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T14:00:00Z",
+    "interes": {
+     "GTA 6": 49,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T15:00:00Z",
+    "interes": {
+     "GTA 6": 53,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T16:00:00Z",
+    "interes": {
+     "GTA 6": 56,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T17:00:00Z",
+    "interes": {
+     "GTA 6": 63,
+     "GTA 5": 5,
+     "Minecraft": 26,
+     "Fortnite": 13,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T18:00:00Z",
+    "interes": {
+     "GTA 6": 70,
+     "GTA 5": 6,
+     "Minecraft": 27,
+     "Fortnite": 15,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T19:00:00Z",
+    "interes": {
+     "GTA 6": 72,
+     "GTA 5": 6,
+     "Minecraft": 28,
+     "Fortnite": 14,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T20:00:00Z",
+    "interes": {
+     "GTA 6": 80,
+     "GTA 5": 6,
+     "Minecraft": 27,
+     "Fortnite": 14,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T21:00:00Z",
+    "interes": {
+     "GTA 6": 88,
+     "GTA 5": 6,
+     "Minecraft": 28,
+     "Fortnite": 15,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T22:00:00Z",
+    "interes": {
+     "GTA 6": 92,
+     "GTA 5": 6,
+     "Minecraft": 29,
+     "Fortnite": 15,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T23:00:00Z",
+    "interes": {
+     "GTA 6": 89,
+     "GTA 5": 6,
+     "Minecraft": 30,
+     "Fortnite": 15,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T00:00:00Z",
+    "interes": {
+     "GTA 6": 91,
+     "GTA 5": 6,
+     "Minecraft": 31,
+     "Fortnite": 20,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T01:00:00Z",
+    "interes": {
+     "GTA 6": 81,
+     "GTA 5": 6,
+     "Minecraft": 30,
+     "Fortnite": 15,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T02:00:00Z",
+    "interes": {
+     "GTA 6": 81,
+     "GTA 5": 6,
+     "Minecraft": 31,
+     "Fortnite": 14,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T03:00:00Z",
+    "interes": {
+     "GTA 6": 85,
+     "GTA 5": 6,
+     "Minecraft": 32,
+     "Fortnite": 14,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T04:00:00Z",
+    "interes": {
+     "GTA 6": 76,
+     "GTA 5": 6,
+     "Minecraft": 31,
+     "Fortnite": 13,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T05:00:00Z",
+    "interes": {
+     "GTA 6": 75,
+     "GTA 5": 6,
+     "Minecraft": 30,
+     "Fortnite": 11,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T06:00:00Z",
+    "interes": {
+     "GTA 6": 66,
+     "GTA 5": 5,
+     "Minecraft": 28,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T07:00:00Z",
+    "interes": {
+     "GTA 6": 55,
+     "GTA 5": 5,
+     "Minecraft": 26,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T08:00:00Z",
+    "interes": {
+     "GTA 6": 49,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T09:00:00Z",
+    "interes": {
+     "GTA 6": 45,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T10:00:00Z",
+    "interes": {
+     "GTA 6": 47,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T11:00:00Z",
+    "interes": {
+     "GTA 6": 47,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T12:00:00Z",
+    "interes": {
+     "GTA 6": 50,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T13:00:00Z",
+    "interes": {
+     "GTA 6": 50,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T14:00:00Z",
+    "interes": {
+     "GTA 6": 54,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T15:00:00Z",
+    "interes": {
+     "GTA 6": 58,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T16:00:00Z",
+    "interes": {
+     "GTA 6": 62,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T17:00:00Z",
+    "interes": {
+     "GTA 6": 67,
+     "GTA 5": 6,
+     "Minecraft": 26,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T18:00:00Z",
+    "interes": {
+     "GTA 6": 70,
+     "GTA 5": 5,
+     "Minecraft": 27,
+     "Fortnite": 12,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T19:00:00Z",
+    "interes": {
+     "GTA 6": 81,
+     "GTA 5": 6,
+     "Minecraft": 28,
+     "Fortnite": 13,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T20:00:00Z",
+    "interes": {
+     "GTA 6": 84,
+     "GTA 5": 6,
+     "Minecraft": 29,
+     "Fortnite": 13,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T21:00:00Z",
+    "interes": {
+     "GTA 6": 93,
+     "GTA 5": 6,
+     "Minecraft": 29,
+     "Fortnite": 13,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T22:00:00Z",
+    "interes": {
+     "GTA 6": 100,
+     "GTA 5": 6,
+     "Minecraft": 30,
+     "Fortnite": 15,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T23:00:00Z",
+    "interes": {
+     "GTA 6": 99,
+     "GTA 5": 6,
+     "Minecraft": 31,
+     "Fortnite": 14,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T00:00:00Z",
+    "interes": {
+     "GTA 6": 90,
+     "GTA 5": 6,
+     "Minecraft": 31,
+     "Fortnite": 19,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T01:00:00Z",
+    "interes": {
+     "GTA 6": 85,
+     "GTA 5": 5,
+     "Minecraft": 29,
+     "Fortnite": 15,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T02:00:00Z",
+    "interes": {
+     "GTA 6": 85,
+     "GTA 5": 5,
+     "Minecraft": 31,
+     "Fortnite": 13,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T03:00:00Z",
+    "interes": {
+     "GTA 6": 81,
+     "GTA 5": 5,
+     "Minecraft": 29,
+     "Fortnite": 12,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T04:00:00Z",
+    "interes": {
+     "GTA 6": 71,
+     "GTA 5": 5,
+     "Minecraft": 28,
+     "Fortnite": 11,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T05:00:00Z",
+    "interes": {
+     "GTA 6": 63,
+     "GTA 5": 5,
+     "Minecraft": 24,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T06:00:00Z",
+    "interes": {
+     "GTA 6": 50,
+     "GTA 5": 4,
+     "Minecraft": 21,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T07:00:00Z",
+    "interes": {
+     "GTA 6": 42,
+     "GTA 5": 4,
+     "Minecraft": 19,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T08:00:00Z",
+    "interes": {
+     "GTA 6": 37,
+     "GTA 5": 3,
+     "Minecraft": 18,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T09:00:00Z",
+    "interes": {
+     "GTA 6": 34,
+     "GTA 5": 4,
+     "Minecraft": 18,
+     "Fortnite": 6,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T10:00:00Z",
+    "interes": {
+     "GTA 6": 33,
+     "GTA 5": 3,
+     "Minecraft": 18,
+     "Fortnite": 6,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T11:00:00Z",
+    "interes": {
+     "GTA 6": 36,
+     "GTA 5": 4,
+     "Minecraft": 20,
+     "Fortnite": 6,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T12:00:00Z",
+    "interes": {
+     "GTA 6": 35,
+     "GTA 5": 4,
+     "Minecraft": 20,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T13:00:00Z",
+    "interes": {
+     "GTA 6": 37,
+     "GTA 5": 4,
+     "Minecraft": 20,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T14:00:00Z",
+    "interes": {
+     "GTA 6": 40,
+     "GTA 5": 4,
+     "Minecraft": 21,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T15:00:00Z",
+    "interes": {
+     "GTA 6": 42,
+     "GTA 5": 4,
+     "Minecraft": 21,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T16:00:00Z",
+    "interes": {
+     "GTA 6": 47,
+     "GTA 5": 5,
+     "Minecraft": 23,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T17:00:00Z",
+    "interes": {
+     "GTA 6": 61,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T18:00:00Z",
+    "interes": {
+     "GTA 6": 60,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T19:00:00Z",
+    "interes": {
+     "GTA 6": 67,
+     "GTA 5": 5,
+     "Minecraft": 27,
+     "Fortnite": 12,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T20:00:00Z",
+    "interes": {
+     "GTA 6": 79,
+     "GTA 5": 5,
+     "Minecraft": 28,
+     "Fortnite": 12,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T21:00:00Z",
+    "interes": {
+     "GTA 6": 81,
+     "GTA 5": 6,
+     "Minecraft": 29,
+     "Fortnite": 13,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T22:00:00Z",
+    "interes": {
+     "GTA 6": 86,
+     "GTA 5": 6,
+     "Minecraft": 31,
+     "Fortnite": 14,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T23:00:00Z",
+    "interes": {
+     "GTA 6": 86,
+     "GTA 5": 5,
+     "Minecraft": 31,
+     "Fortnite": 14,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T00:00:00Z",
+    "interes": {
+     "GTA 6": 87,
+     "GTA 5": 6,
+     "Minecraft": 31,
+     "Fortnite": 19,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T01:00:00Z",
+    "interes": {
+     "GTA 6": 79,
+     "GTA 5": 5,
+     "Minecraft": 29,
+     "Fortnite": 16,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T02:00:00Z",
+    "interes": {
+     "GTA 6": 81,
+     "GTA 5": 5,
+     "Minecraft": 30,
+     "Fortnite": 14,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T03:00:00Z",
+    "interes": {
+     "GTA 6": 76,
+     "GTA 5": 5,
+     "Minecraft": 28,
+     "Fortnite": 12,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T04:00:00Z",
+    "interes": {
+     "GTA 6": 70,
+     "GTA 5": 5,
+     "Minecraft": 29,
+     "Fortnite": 12,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T05:00:00Z",
+    "interes": {
+     "GTA 6": 66,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 10,
+     "Marvel Rivals": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T06:00:00Z",
+    "interes": {
+     "GTA 6": 53,
+     "GTA 5": 4,
+     "Minecraft": 24,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T07:00:00Z",
+    "interes": {
+     "GTA 6": 43,
+     "GTA 5": 4,
+     "Minecraft": 20,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T08:00:00Z",
+    "interes": {
+     "GTA 6": 37,
+     "GTA 5": 4,
+     "Minecraft": 19,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T09:00:00Z",
+    "interes": {
+     "GTA 6": 36,
+     "GTA 5": 4,
+     "Minecraft": 18,
+     "Fortnite": 6,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T10:00:00Z",
+    "interes": {
+     "GTA 6": 34,
+     "GTA 5": 3,
+     "Minecraft": 18,
+     "Fortnite": 6,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T11:00:00Z",
+    "interes": {
+     "GTA 6": 32,
+     "GTA 5": 4,
+     "Minecraft": 21,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T12:00:00Z",
+    "interes": {
+     "GTA 6": 34,
+     "GTA 5": 4,
+     "Minecraft": 23,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T13:00:00Z",
+    "interes": {
+     "GTA 6": 37,
+     "GTA 5": 4,
+     "Minecraft": 23,
+     "Fortnite": 7,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T14:00:00Z",
+    "interes": {
+     "GTA 6": 36,
+     "GTA 5": 4,
+     "Minecraft": 25,
+     "Fortnite": 8,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T15:00:00Z",
+    "interes": {
+     "GTA 6": 40,
+     "GTA 5": 4,
+     "Minecraft": 25,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T16:00:00Z",
+    "interes": {
+     "GTA 6": 49,
+     "GTA 5": 4,
+     "Minecraft": 24,
+     "Fortnite": 9,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T17:00:00Z",
+    "interes": {
+     "GTA 6": 52,
+     "GTA 5": 5,
+     "Minecraft": 25,
+     "Fortnite": 10,
+     "Marvel Rivals": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T18:00:00Z",
+    "interes": {
+     "GTA 6": 59,
+     "GTA 5": 5,
+     "Minecraft": 28,
+     "Fortnite": 11,
+     "Marvel Rivals": 1
+    },
+    "parcial": true
+   }
+  ]
+ },
+ "historica": {
+  "palabras": [
+   "GTA 6",
+   "GTA 5",
+   "Ocarina of Time",
+   "Avengers Doomsday"
+  ],
+  "rango": "2013-01-01 2026-12-22",
+  "puntos": [
+   {
+    "t": "2013-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 3,
+     "Ocarina of Time": 1,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 2,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 2,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 2,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 3,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 2,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 4,
+     "Ocarina of Time": 1,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 42,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 36,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 21,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2013-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 20,
+     "Ocarina of Time": 1,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 17,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 14,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 12,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 11,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 10,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 11,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 12,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 11,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 9,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 8,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 13,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2014-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 15,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 13,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 11,
+     "Ocarina of Time": 1,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 13,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 20,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 16,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 14,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 14,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 12,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 10,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 10,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 9,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2015-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 12,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 12,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 11,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 10,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 9,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 9,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 11,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 11,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 10,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 8,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 8,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 8,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2016-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 12,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 11,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 10,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 8,
+     "Ocarina of Time": 1,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 9,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 8,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 9,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 10,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 8,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2017-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 10,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 9,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2018-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2019-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 8,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 11,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 14,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 8,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2020-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 8,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2021-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2022-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 0,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2023-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 6,
+     "GTA 5": 7,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 3,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 3,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 3,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 3,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2024-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 5,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 3,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "GTA 5": 3,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2025-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 6,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-01-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-02-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-03-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-04-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-05-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 4,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-06-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 10,
+     "GTA 5": 5,
+     "Ocarina of Time": 1,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-07-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 4,
+     "GTA 5": 5,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-08-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 9,
+     "GTA 5": 4,
+     "Ocarina of Time": 0,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-09-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 6,
+     "GTA 5": 5,
+     "Ocarina of Time": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 7,
+     "GTA 5": 4,
+     "Ocarina of Time": 1,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 100,
+     "GTA 5": 11,
+     "Ocarina of Time": 7,
+     "Avengers Doomsday": 3
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 84,
+     "GTA 5": 7,
+     "Ocarina of Time": 2,
+     "Avengers Doomsday": 17
+    },
+    "parcial": true
+   }
+  ]
+ },
+ "pelicula": {
+  "palabras": [
+   "GTA 6",
+   "Avengers Doomsday"
+  ],
+  "rango": "today 3-m",
+  "puntos": [
+   {
+    "t": "2026-09-22T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-09-23T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-09-24T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-09-25T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-09-26T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-09-27T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-09-28T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-09-29T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-09-30T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 1,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-02T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-03T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-04T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-05T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-06T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-07T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-08T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-09T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-10T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-11T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-12T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-13T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-14T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-15T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-16T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-17T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-18T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-19T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-20T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-21T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-22T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-23T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-24T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-25T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-26T00:00:00Z",
+    "interes": {
+     "GTA 6": 2,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-27T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-28T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-29T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-30T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-10-31T00:00:00Z",
+    "interes": {
+     "GTA 6": 3,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 4,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-02T00:00:00Z",
+    "interes": {
+     "GTA 6": 4,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-03T00:00:00Z",
+    "interes": {
+     "GTA 6": 5,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-04T00:00:00Z",
+    "interes": {
+     "GTA 6": 5,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-05T00:00:00Z",
+    "interes": {
+     "GTA 6": 5,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-06T00:00:00Z",
+    "interes": {
+     "GTA 6": 5,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-07T00:00:00Z",
+    "interes": {
+     "GTA 6": 6,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-08T00:00:00Z",
+    "interes": {
+     "GTA 6": 7,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-09T00:00:00Z",
+    "interes": {
+     "GTA 6": 9,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-10T00:00:00Z",
+    "interes": {
+     "GTA 6": 14,
+     "Avengers Doomsday": 0
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-11T00:00:00Z",
+    "interes": {
+     "GTA 6": 13,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-12T00:00:00Z",
+    "interes": {
+     "GTA 6": 14,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-13T00:00:00Z",
+    "interes": {
+     "GTA 6": 15,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-14T00:00:00Z",
+    "interes": {
+     "GTA 6": 14,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-15T00:00:00Z",
+    "interes": {
+     "GTA 6": 16,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-16T00:00:00Z",
+    "interes": {
+     "GTA 6": 20,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-17T00:00:00Z",
+    "interes": {
+     "GTA 6": 27,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-18T00:00:00Z",
+    "interes": {
+     "GTA 6": 77,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-19T00:00:00Z",
+    "interes": {
+     "GTA 6": 100,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-20T00:00:00Z",
+    "interes": {
+     "GTA 6": 83,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-21T00:00:00Z",
+    "interes": {
+     "GTA 6": 78,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-22T00:00:00Z",
+    "interes": {
+     "GTA 6": 72,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-23T00:00:00Z",
+    "interes": {
+     "GTA 6": 59,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-24T00:00:00Z",
+    "interes": {
+     "GTA 6": 51,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-25T00:00:00Z",
+    "interes": {
+     "GTA 6": 46,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-26T00:00:00Z",
+    "interes": {
+     "GTA 6": 46,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-27T00:00:00Z",
+    "interes": {
+     "GTA 6": 42,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-28T00:00:00Z",
+    "interes": {
+     "GTA 6": 46,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-29T00:00:00Z",
+    "interes": {
+     "GTA 6": 46,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-11-30T00:00:00Z",
+    "interes": {
+     "GTA 6": 39,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-01T00:00:00Z",
+    "interes": {
+     "GTA 6": 34,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-02T00:00:00Z",
+    "interes": {
+     "GTA 6": 30,
+     "Avengers Doomsday": 1
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-03T00:00:00Z",
+    "interes": {
+     "GTA 6": 30,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-04T00:00:00Z",
+    "interes": {
+     "GTA 6": 31,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-05T00:00:00Z",
+    "interes": {
+     "GTA 6": 36,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-06T00:00:00Z",
+    "interes": {
+     "GTA 6": 37,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-07T00:00:00Z",
+    "interes": {
+     "GTA 6": 30,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-08T00:00:00Z",
+    "interes": {
+     "GTA 6": 29,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-09T00:00:00Z",
+    "interes": {
+     "GTA 6": 25,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-10T00:00:00Z",
+    "interes": {
+     "GTA 6": 24,
+     "Avengers Doomsday": 2
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-11T00:00:00Z",
+    "interes": {
+     "GTA 6": 27,
+     "Avengers Doomsday": 3
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-12T00:00:00Z",
+    "interes": {
+     "GTA 6": 31,
+     "Avengers Doomsday": 3
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-13T00:00:00Z",
+    "interes": {
+     "GTA 6": 32,
+     "Avengers Doomsday": 3
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-14T00:00:00Z",
+    "interes": {
+     "GTA 6": 26,
+     "Avengers Doomsday": 4
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-15T00:00:00Z",
+    "interes": {
+     "GTA 6": 24,
+     "Avengers Doomsday": 8
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-16T00:00:00Z",
+    "interes": {
+     "GTA 6": 22,
+     "Avengers Doomsday": 17
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-17T00:00:00Z",
+    "interes": {
+     "GTA 6": 22,
+     "Avengers Doomsday": 17
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-18T00:00:00Z",
+    "interes": {
+     "GTA 6": 21,
+     "Avengers Doomsday": 17
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-19T00:00:00Z",
+    "interes": {
+     "GTA 6": 25,
+     "Avengers Doomsday": 14
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-20T00:00:00Z",
+    "interes": {
+     "GTA 6": 27,
+     "Avengers Doomsday": 12
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-21T00:00:00Z",
+    "interes": {
+     "GTA 6": 23,
+     "Avengers Doomsday": 9
+    },
+    "parcial": false
+   },
+   {
+    "t": "2026-12-22T00:00:00Z",
+    "interes": {
+     "GTA 6": 20,
+     "Avengers Doomsday": 7
+    },
+    "parcial": true
+   }
+  ]
+ },
+ "consultas": 9
+}
