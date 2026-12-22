@@ -20,7 +20,10 @@
 `recolector/interruptor.json`; ya había terminado el 19 dic por fecha). Última consulta: GTA 6
 frente a Avengers: Doomsday (`datos/trends_previa/2026-12-22T1828Z.json`): en los últimos 90
 días, mejor día de GTA 6 = 100 (19 nov) y de Doomsday = 17 (16 a 18 dic); Doomsday no pasó a
-GTA 6 ningún día. La página no cambió (sigue con la consulta del 21 nov).
+GTA 6 ningún día. **Ya está en la página** (Bruno vio la vista previa): Doomsday y el mes a mes
+usan la consulta del 22 dic; la semana del lanzamiento, la del 21 nov. **Visto al probar:** la
+miniatura de un Short (`TjY5HC52pBU`) da 404 en YouTube y `probar_pagina.py` lo cuenta como
+fallo (ajeno al cambio; se podría marcar en el panel de videos).
 
 **4.3:** `analisis/tabla_horas.csv` e `analisis/INFORME.md` ya tienen todas las fuentes y la
 comparación con Just Chatting y GTA V. Falta llevarlo a la página (opciones de diseño antes).

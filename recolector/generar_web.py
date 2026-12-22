@@ -741,8 +741,17 @@ def leer_trends_extra(carpeta):
         return None
     r = json.loads(archivos[-1].read_text(encoding="utf-8"))
     sal = {"t": r["t"], "tarea": r.get("tarea", "6.1"), "archivo": f"{sub}/{archivos[-1].name}"}
-    for nombre in ("pelicula", "historica", "comparacion"):
-        s = r[nombre]
+    series = {n: r[n] for n in ("pelicula", "historica", "comparacion")}
+    # Bruno, 2026-12-22: una consulta MÁS NUEVA que la 6.1 (tras el estreno de Doomsday) pone el
+    # "mes a mes" y el día por día. La semana del lanzamiento, los países y las búsquedas siguen
+    # siendo los de la 6.1: una consulta posterior ya no los tiene.
+    nuevas = sorted((carpeta / "trends_previa").glob("*.json"))
+    if sub == "trends_extra" and nuevas:
+        n = json.loads(nuevas[-1].read_text(encoding="utf-8"))
+        if n["t"] > r["t"]:
+            series.update(pelicula=n["pelicula"], historica=n["historica"])
+            sal["t_mensual"] = n["t"]
+    for nombre, s in series.items():
         palabras = s["palabras"]
         puntos = [[segundos(x["t"])] + [x["interes"][k] for k in palabras] for x in s["puntos"]]
         if not puntos or any(not (0 <= v <= 100) for x in puntos for v in x[1:]):

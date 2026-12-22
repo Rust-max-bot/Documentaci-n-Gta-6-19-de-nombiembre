@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   "web/app.js": {
-    "mtime": 1795364356.9455473,
-    "seen": 1795364534.521418,
-    "ast_hash": "6c39bbcfb29bcc1d74f06837a73afc2c",
+    "mtime": 1797974416.0621865,
+    "seen": 1797975232.2528996,
+    "ast_hash": "4f49211db5ba2c33bd3c4619be3111fb",
     "semantic_hash": ""
   },
   "web/datos-ejemplo.js": {
@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1797964243.9631166,
-    "seen": 1797964245.4049537,
-    "ast_hash": "0d95630d644d18a10992e322c675fc0c",
+    "mtime": 1797975230.0765061,
+    "seen": 1797975232.2529166,
+    "ast_hash": "ad6543e4e1df730b9c265a97eec927a9",
     "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "PLAN.md": {
-    "mtime": 1797964243.9641173,
-    "seen": 1797964245.404958,
-    "ast_hash": "7b9ac0a126ce14188de8c0522d10817c",
+    "mtime": 1797975230.0777943,
+    "seen": 1797975232.2529209,
+    "ast_hash": "4f7fea116341a2b92bbca749946bfe66",
     "semantic_hash": ""
   },
   "README.md": {
@@ -138,9 +138,9 @@
     "semantic_hash": ""
   },
   "recolector/generar_web.py": {
-    "mtime": 1796311976.1570747,
-    "seen": 1796312819.1787333,
-    "ast_hash": "70a1ad205738fbece2c40be77722b7a0",
+    "mtime": 1797974416.0621865,
+    "seen": 1797975232.2528827,
+    "ast_hash": "0bb27f5e2e8a47f80c8570007c0289dc",
     "semantic_hash": ""
   },
   "despertador/worker.js": {
@@ -150,9 +150,9 @@
     "semantic_hash": ""
   },
   "despertador/LEEME.md": {
-    "mtime": 1794856242.9914305,
-    "seen": 1794951380.1556144,
-    "ast_hash": "fa3357ef8a392e3cff7e6e02a29985f3",
+    "mtime": 1797964618.3872104,
+    "seen": 1797975232.2529252,
+    "ast_hash": "98d7451e52fc2576184b579e2b7d8aa7",
     "semantic_hash": ""
   },
   ".claude/hooks/preparar-nube.sh": {

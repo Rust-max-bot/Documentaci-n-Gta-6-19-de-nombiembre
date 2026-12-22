@@ -37,8 +37,8 @@ las reglas, en `CLAUDE.md`.
       `#trends61`; si se repite la consulta, la sección se oculta sola). El despertador la vuelve a
       lanzar el 22, 23 y 24 nov a las 15:41 UTC (y el `schedule` de respaldo), pero ve que ya existe
       y termina sin guardar. Doomsday repetido tras su estreno (Bruno, 2026-12-22):
-      `datos/trends_previa/2026-12-22T1828Z.json`; la página sigue usando la del 21 nov. Con el mes
-      de noviembre completo, el mejor mes de GTA 6 es 2,4× el de GTA 5 (la página dice 1,6×).
+      `datos/trends_previa/2026-12-22T1828Z.json`; la página la usa para Doomsday y el mes a mes
+      (mejor mes de GTA 6: 2,4× el de GTA 5); la semana del lanzamiento sigue con la del 21 nov.
 - [ ] **9.11 Skill de animación y forma de administrarlas** (Bruno, 2026-11-17). (a) **Hecho
       (2026-11-17):** instaladas seis skills de `emilkowalski/skills` (MIT): `prototype`,
       `find-animation-opportunities`, `animate`, `choreograph`, `review-animations` y

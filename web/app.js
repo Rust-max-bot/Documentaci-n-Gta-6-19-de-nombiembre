@@ -1523,7 +1523,8 @@
       '<div class="dd-barra d"><b>' + maxD + '</b><i style="height:' + Math.max(maxD, 1.5) + '%"></i></div></div>' +
       '<div class="dd-nom"><span>GTA 6</span><span>Doomsday</span></div></div><div class="dd-hist"></div></div>' +
       '<p class="dd-nota">Google Trends, todo el mundo. 100 = el punto con más búsquedas de cada consulta; Trends no dice cuántas fueron, y los números de las dos partes no se comparan entre sí. ' +
-      "Consulta del " + fecha(Date.parse(X.t) / 1000) + (X.tarea === "6.1" ? "" : " (previa)") + "; Doomsday se estrena el 18 dic.</p>";
+      "Consulta del " + fecha(Date.parse(X.t_mensual || X.t) / 1000) + (X.tarea === "6.1" ? "" : " (previa)") +
+      (Date.parse(X.t_mensual || X.t) < Date.UTC(2026, 11, 18) ? "; Doomsday se estrena el 18 dic." : "; Doomsday se estrenó el 18 dic.") + "</p>";
     var hist = caja.querySelector(".dd-hist"), ancho = 0;
     function dibujar() {
       var W = Math.round(Math.min(600, Math.max(320, hist.clientWidth || 600)));
@@ -1563,16 +1564,17 @@
     var rival = -1;   // el que más se acercó a GTA 6
     J.forEach(function (n, j) { if (j !== g6 && (rival < 0 || suma[j] > suma[rival])) rival = j; });
     var veces = function (j) { return suma[j] ? suma[g6] / suma[j] : null; };
-    // Mes a mes: el último mes de GTA 6 (todavía sin terminar) frente al mejor mes de GTA 5.
-    var ultH = H.puntos[H.puntos.length - 1], mejor5 = null;
+    // Mes a mes: el mejor mes de GTA 6 frente al mejor mes de GTA 5.
+    var ultH = H.puntos[H.puntos.length - 1], mejor6 = ultH, mejor5 = null;
+    H.puntos.forEach(function (p) { if (p[g6h + 1] > mejor6[g6h + 1]) mejor6 = p; });
     if (g5h >= 0) H.puntos.forEach(function (p) { if (!mejor5 || p[g5h + 1] > mejor5[g5h + 1]) mejor5 = p; });
     var P = X.paises, chile = -1;
     P.forEach(function (p, i) { if (p[2] === "CL") chile = i; });
 
     var cifras = [];
     if (rival >= 0 && veces(rival) > 1) cifras.push([fDec1.format(veces(rival)) + "×", "más búsquedas que " + limpio(J[rival]) + " en la semana del lanzamiento, el juego que más se le acercó"]);
-    if (mejor5 && mejor5[g5h + 1]) cifras.push([fDec1.format(ultH[g6h + 1] / mejor5[g5h + 1]) + "×",
-      "el interés de GTA 6 en " + mes(ultH[0]) + " (mes todavía sin terminar) frente al de GTA 5 en su mejor mes, " + mes(mejor5[0])]);
+    if (mejor5 && mejor5[g5h + 1]) cifras.push([fDec1.format(mejor6[g6h + 1] / mejor5[g5h + 1]) + "×",
+      "el interés de GTA 6 en su mejor mes, " + mes(mejor6[0]) + (mejor6 === ultH ? " (todavía sin terminar)" : "") + ", frente al de GTA 5 en el suyo, " + mes(mejor5[0])]);
     cifras.push([String(P.length), "países en la lista de Google · 1.º " + limpio(P[0][0]) + (chile > 0 ? ", Chile " + (chile + 1) + ".º" : "")]);
 
     function barras(filas) {   // filas: [nombre, ancho 0-100, valor, clase, color (opcional)]
@@ -1595,7 +1597,7 @@
     var buscadas = (X.mas_buscadas || []).map(function (x) { return "<span>" + limpio(x) + "</span>"; }).join("");
     var leyenda = function (nombres) { return '<p class="t61-leyenda">' + nombres.map(function (n) { return '<span><i style="background:' + color(n) + '"></i>' + limpio(n) + "</span>"; }).join("") + "</p>"; };
 
-    $("trends61-nota").textContent = "Google Trends, todo el mundo, consulta del " + dia(Date.parse(X.t)) + ". Dentro de cada gráfico, los juegos están en la misma escala " +
+    $("trends61-nota").textContent = "Google Trends, todo el mundo, consulta del " + dia(Date.parse(X.t)) + (X.t_mensual ? " (el mes a mes, del " + dia(Date.parse(X.t_mensual)) + ")" : "") + ". Dentro de cada gráfico, los juegos están en la misma escala " +
       "(100 = el momento con más búsquedas de esa consulta), así que se pueden comparar entre sí; un gráfico con otro, no. Trends no dice cuántas búsquedas fueron.";
     caja.innerHTML = '<div class="t61-cifras">' + cifras.map(function (c) { return '<div class="t61-cifra"><b>' + c[0] + "</b><span>" + c[1] + "</span></div>"; }).join("") + "</div>" +
       '<div class="t61-grid"><div><h3 class="sub">GTA 6 frente a otros juegos grandes · hora por hora</h3>' + leyenda(J) + '<div class="t61-g" data-g="semana"></div></div>' +
