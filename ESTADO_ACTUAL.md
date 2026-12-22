@@ -14,13 +14,16 @@
 
 ## Dónde quedamos
 
-*(2026-12-03. Entrevista de la 4.3 hecha; decisiones en `PLAN.md`.)*
+*(2026-12-22. Recolección en pausa.)*
 
-**Hecho el 3 dic:** la **9.13** (Twitch y Kick cuentan todo; comparada con twitch.tv: ~4 % por debajo de la web) y
-la **4.3** en marcha: `analisis/tabla_horas.csv` (para Excel) y `analisis/INFORME.md` ("¿Cuánto
-duró el interés?": Twitch, Trends encadenado y Kick) se rehacen solos con cada medición
-(commit "Análisis automático"). **Siguiente:** noticias, tráilers y YouTube de búsqueda en el
-informe. **Ojo:** Google Trends da 429 seguido desde el 3 dic 14:07 UTC (huecos en rojo).
+**Hecho el 22 dic (pedido de Bruno):** la **recolección está en pausa** (`activo: false` en
+`recolector/interruptor.json`; ya había terminado el 19 dic por fecha). Última consulta: GTA 6
+frente a Avengers: Doomsday (`datos/trends_previa/2026-12-22T1828Z.json`): en los últimos 90
+días, mejor día de GTA 6 = 100 (19 nov) y de Doomsday = 17 (16 a 18 dic); Doomsday no pasó a
+GTA 6 ningún día. La página no cambió (sigue con la consulta del 21 nov).
+
+**4.3:** `analisis/tabla_horas.csv` e `analisis/INFORME.md` ya tienen todas las fuentes y la
+comparación con Just Chatting y GTA V. Falta llevarlo a la página (opciones de diseño antes).
 
 **Antes:** se trabaja en `main`, todo guardado y subido; la página publicada está al día.
 Hecho el 21 nov: **7.1 Rebobinar unida a `main`** (con números que cuentan y gráficos "La línea
@@ -38,7 +41,7 @@ La rama `rebobinar-7-1` ya no hace falta (Bruno puede borrarla en GitHub).
 y la 9 de la 9.1 a la 9.12, salvo la 9.11 (b). Qué tiene la página, sección por
 sección: `historial/ESTADO_2026-11-17.md` y `README.md`.
 
-**El recolector funciona solo.** Lo lanza el despertador de Cloudflare (Worker
+**El recolector está en pausa** (desde el 22 dic). Lo sigue lanzando el despertador de Cloudflare (Worker
 `despertador-recolector`, horario `7,37 * * * *` y, para la 6.1, `41 15 21-24 11 *`; el minuto
 37 solo mide del 17 nov 00:07 al 22 nov 00:07 UTC). Se apaga, enciende o alarga en
 `recolector/interruptor.json` (por defecto, hasta el 19 dic). La clave de GitHub del Worker
@@ -93,6 +96,7 @@ lanzamiento (revisión completa y menos alarmas por Google). Antes: 9.12 y más 
 ## Últimos cambios
 
 - 2026-11-17: estado anterior archivado en historial/ESTADO_2026-11-17.md
+- 2026-12-22: recolección en pausa y última consulta de Doomsday (arriba). El informe ya no lleva la hora en que se generó: dejaba un commit sin datos nuevos cada hora (64 desde el 20 dic).
 - 2026-12-03: entrevista de la 4.3 (análisis "¿cuánto duró el interés?") anotada en `PLAN.md`. Después, 9.13 hecha y unida a `main`: Twitch (hasta 200 páginas) y Kick (hasta 30) cuentan todo y guardan `espectadores_forma_antigua`; la página usa el ranking de Kick si la medición quedó cortada.
 - 2026-11-24: mejorada la configuración de Claude Code (instructivo del proyecto de inglés, pasos 1 a 8, pedido de Bruno): `CLAUDE.md` nuevo (forma de trabajo por tandas con entregas cortas, tope de archivo 30.000 bytes), reglas por carpeta en `.claude/rules/`, skills `archivar` e `improve-animations`, bloqueos de `--force` (también `git -C … push` y `+rama`) y de editar `datos/` a mano, probados. Qué se eligió y por qué: `REVISION_CLAUDE_MD.md` y `AUDITORIA_PROMPTS.md`.
 - 2026-11-23: anotadas en `PLAN.md` la 9.13 (Kick se cortaba en 5.000 directos: faltaba hasta un 29 % en las horas fuertes; Twitch, un 6 %) y la 9.14 (corregir con matemáticas datos imprecisos; Bruno eligió ajustar una curva). Después, la 9.15 (horas vistas en total). Bruno aprobó el arreglo de la 9.13 y pidió dejarlo para después: no se tocó el recolector.
@@ -120,8 +124,8 @@ La lista completa y su orden están en `PLAN.md`. Resumen (2026-11-17):
 1. **7.4:** "Lo que espero" ya está en la página. Después del lanzamiento, Bruno escribe "Lo que
    me pareció" en `web/capsula.js`.
 2. **Fase 4:** 4.3 análisis de datos (necesita varios días de datos).
-3. **Fase 6:** 6.1 guardada y mostrada (6.8); solo queda la idea de repetir lo de Doomsday en
-   enero. 6.6 Instagram (parece difícil; ver `PLAN.md`).
+3. **Fase 6:** 6.1 guardada y mostrada (6.8); Doomsday repetido el 22 dic (sin mostrar en la
+   página). 6.6 Instagram (parece difícil; ver `PLAN.md`).
 4. **Fase 7:** 7.13 sección de memes (requiere
    investigación). Cuando Take-Two publique las ventas, escribirlas en `gta6` de
    `web/lanzamientos.js`. **Fase 8 (GTA 6 en PC):** dormida hasta que Bruno avise con

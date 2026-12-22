@@ -226,8 +226,10 @@ def escribir(filas, ahora=None):
         "> Informe automático (tarea 4.3). Se rehace con cada medición: **no editar a mano.** "
         "Sale solo de `analisis/tabla_horas.csv`, que sale de `datos/` sin tocarlo.",
         "",
-        f"**Configuración:** datos hasta {filas[-1]['t_utc'] if filas else '—'} (UTC) · generado el "
-        f"{ahora.strftime('%Y-%m-%d %H:%M')} UTC · días cortados a medianoche de Santiago (el de hoy, "
+        # Sin la hora en que se generó: cambiaba en cada turno y dejaba un commit sin datos nuevos
+        # cada hora, incluso con la medición terminada (Bruno, 2026-12-22).
+        f"**Configuración:** datos hasta {filas[-1]['t_utc'] if filas else '—'} (UTC) · "
+        f"días cortados a medianoche de Santiago (el de hoy, "
         f"en curso, no cuenta) · día fuera si le faltan más de {DIA_HORAS_FALTA_MAX} horas · estable = "
         f"{ESTABLE_DIAS} días seguidos dentro de ±{round(ESTABLE_MARGEN * 100)} % de su promedio.",
         "",

@@ -1,5 +1,5 @@
 {
-  "activo": true,
+  "activo": false,
   "ultimo_dia": "2026-12-19",
   "ayuda": [
     "activo: true = mide (cada hora; cada 30 minutos del 17 al 21 nov); false = apagado (no borra nada, solo deja de medir).",

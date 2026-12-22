@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1796314127.4896798,
-    "seen": 1796314557.2545786,
-    "ast_hash": "00374f4ed0fcf29da0c0b4b6f7dcf5ca",
+    "mtime": 1797964243.9631166,
+    "seen": 1797964245.4049537,
+    "ast_hash": "0d95630d644d18a10992e322c675fc0c",
     "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "PLAN.md": {
-    "mtime": 1796315140.8616428,
-    "seen": 1796315145.0678148,
-    "ast_hash": "a32eabd347a9995dca6ffb76f04ce446",
+    "mtime": 1797964243.9641173,
+    "seen": 1797964245.404958,
+    "ast_hash": "7b9ac0a126ce14188de8c0522d10817c",
     "semantic_hash": ""
   },
   "README.md": {
@@ -102,10 +102,10 @@
     "semantic_hash": ""
   },
   "recolector/interruptor.json": {
-    "mtime": 1794578394.2167525,
-    "seen": 1794951380.1555867,
-    "ast_hash": "b8c4851586f3fbbdd7b1ac30238e6af6",
-    "semantic_hash": "b8c4851586f3fbbdd7b1ac30238e6af6"
+    "mtime": 1797964211.9696078,
+    "seen": 1797964245.404923,
+    "ast_hash": "b680be3c160a13ac6dc423990a04fdcd",
+    "semantic_hash": ""
   },
   "recolector/recolectar.py": {
     "mtime": 1796311976.1570747,
@@ -552,15 +552,21 @@
     "semantic_hash": ""
   },
   "recolector/informe.py": {
-    "mtime": 1796315140.6530821,
-    "seen": 1796315145.067766,
-    "ast_hash": "c59b3eb50647de8c0f67452362161e4b",
+    "mtime": 1797964211.9696078,
+    "seen": 1797964245.4049218,
+    "ast_hash": "3cf96318d72076c227ba172ffd6a5f27",
     "semantic_hash": ""
   },
   "analisis/INFORME.md": {
-    "mtime": 1796315143.0123117,
-    "seen": 1796315145.0678184,
-    "ast_hash": "edd1eb42c4eba700e9c86a80cb4ae56e",
+    "mtime": 1797964211.9686086,
+    "seen": 1797964245.404961,
+    "ast_hash": "31711e7ccb6ee62f5a9dcaaefdf733a1",
+    "semantic_hash": ""
+  },
+  "datos/trends_previa/2026-12-22T1828Z.json": {
+    "mtime": 1797964211.8818638,
+    "seen": 1797964245.4048932,
+    "ast_hash": "01e1d2448cbcaa6289f0a3bc6173d2c3",
     "semantic_hash": ""
   }
 }

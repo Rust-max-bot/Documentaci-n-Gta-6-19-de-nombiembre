@@ -36,8 +36,9 @@ las reglas, en `CLAUDE.md`.
       `recolector/trends_extra.py`, workflow "Trends extra (6.1)") y **mostrada** (6.8, sección
       `#trends61`; si se repite la consulta, la sección se oculta sola). El despertador la vuelve a
       lanzar el 22, 23 y 24 nov a las 15:41 UTC (y el `schedule` de respaldo), pero ve que ya existe
-      y termina sin guardar. **Falta:** solo una idea sin decidir: repetir lo de Doomsday en enero,
-      después de su estreno (18 dic); si se hace, que `#trends61` siga usando la del 21 nov.
+      y termina sin guardar. Doomsday repetido tras su estreno (Bruno, 2026-12-22):
+      `datos/trends_previa/2026-12-22T1828Z.json`; la página sigue usando la del 21 nov. Con el mes
+      de noviembre completo, el mejor mes de GTA 6 es 2,4× el de GTA 5 (la página dice 1,6×).
 - [ ] **9.11 Skill de animación y forma de administrarlas** (Bruno, 2026-11-17). (a) **Hecho
       (2026-11-17):** instaladas seis skills de `emilkowalski/skills` (MIT): `prototype`,
       `find-animation-opportunities`, `animate`, `choreograph`, `review-animations` y
@@ -245,8 +246,8 @@ El porqué y las opciones descartadas, en `historial/PLAN_2026-11-21.md`, `histo
 - **Fuentes:** Twitch, YouTube y Google Trends (imprescindibles); además Kick, Google Noticias,
   PlayStation y Xbox, ranking de Twitch y Kick, tendencias de YouTube y los 7 videos oficiales de
   GTA VI. Las caídas de Rockstar se anotan a mano en `web/eventos.js`.
-- **Medición** cada hora (minuto 7; también al 37 del 17 al 21 nov UTC) hasta el 19 dic, con
-  interruptor manual; la lanza el despertador de Cloudflare (`despertador/`), no el `schedule`.
+- **Medición en pausa desde el 2026-12-22** (Bruno: ya no había nada nuevo que medir). Fue cada
+  hora (minuto 7; también al 37 del 17 al 21 nov UTC) hasta el 19 dic, con interruptor manual; la lanza el despertador de Cloudflare (`despertador/`), no el `schedule`.
 - **Datos:** un archivo de texto por día UTC (`datos/AAAA-MM-DD.jsonl`), horas en UTC; si una
   fuente falla, hueco visible, nunca un dato inventado.
 - **YouTube:** las tres búsquedas como mucho una vez por hora; visitas en cada turno (~7.500 de
