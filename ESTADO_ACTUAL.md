@@ -41,12 +41,9 @@ La rama `rebobinar-7-1` ya no hace falta (Bruno puede borrarla en GitHub).
 y la 9 de la 9.1 a la 9.12, salvo la 9.11 (b). Qué tiene la página, sección por
 sección: `historial/ESTADO_2026-11-17.md` y `README.md`.
 
-**El recolector está en pausa** (desde el 22 dic). Lo sigue lanzando el despertador de Cloudflare (Worker
-`despertador-recolector`, horario `7,37 * * * *` y, para la 6.1, `41 15 21-24 11 *`; el minuto
-37 solo mide del 17 nov 00:07 al 22 nov 00:07 UTC). Se apaga, enciende o alarga en
-`recolector/interruptor.json` (por defecto, hasta el 19 dic). La clave de GitHub del Worker
-caduca después del 19 dic. **Si un día faltan mediciones:** mirar el registro del Worker en
-Cloudflare (*Observability*); lo más probable sería la clave.
+**El recolector está en pausa** (desde el 22 dic): `activo: false` en
+`recolector/interruptor.json` y **despertador de Cloudflare sin horarios** (no lanza nada).
+Cómo volver a encenderlo: arriba de `despertador/LEEME.md`.
 
 **Tráilers oficiales (2026-11-17, pedido de Bruno):** "Logros y récords" mide ahora 7 videos de
 GTA VI del canal principal de Rockstar (antes 4). Los 3 nuevos aparecen en la página desde la

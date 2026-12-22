@@ -247,7 +247,7 @@ El porqué y las opciones descartadas, en `historial/PLAN_2026-11-21.md`, `histo
   PlayStation y Xbox, ranking de Twitch y Kick, tendencias de YouTube y los 7 videos oficiales de
   GTA VI. Las caídas de Rockstar se anotan a mano en `web/eventos.js`.
 - **Medición en pausa desde el 2026-12-22** (Bruno: ya no había nada nuevo que medir). Fue cada
-  hora (minuto 7; también al 37 del 17 al 21 nov UTC) hasta el 19 dic, con interruptor manual; la lanza el despertador de Cloudflare (`despertador/`), no el `schedule`.
+  hora (minuto 7; también al 37 del 17 al 21 nov UTC) hasta el 19 dic, con interruptor manual (el despertador quedó sin horarios el 22 dic, ver `despertador/LEEME.md`); la lanza el despertador de Cloudflare (`despertador/`), no el `schedule`.
 - **Datos:** un archivo de texto por día UTC (`datos/AAAA-MM-DD.jsonl`), horas en UTC; si una
   fuente falla, hueco visible, nunca un dato inventado.
 - **YouTube:** las tres búsquedas como mucho una vez por hora; visitas en cada turno (~7.500 de

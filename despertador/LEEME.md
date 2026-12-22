@@ -1,5 +1,11 @@
 # Despertador del recolector (Cloudflare)
 
+> **APAGADO el 2026-12-22 (pedido de Bruno).** Claude quitó los dos Cron Triggers desde su
+> navegador (comprobado recargando: no queda ninguno). El Worker y el secreto `GITHUB_TOKEN`
+> siguen ahí. **Para volver a medir:** agregar el Cron Trigger `7,37 * * * *` y, en
+> `recolector/interruptor.json`, poner `activo: true` con un `ultimo_dia` posterior (la clave
+> caduca el 31 de enero de 2027). El otro, `41 15 21-24 11 *`, era de la 6.1 y ya no hace falta.
+
 > **Montado el 2026-11-13 (~01:30 UTC).** Ya público el repositorio, GitHub seguía sin
 > lanzar las ejecuciones programadas (ninguna en 2 horas), así que Bruno pidió montarlo.
 > Claude creó el Worker, pegó el código y puso el horario desde el navegador de Bruno; Bruno
