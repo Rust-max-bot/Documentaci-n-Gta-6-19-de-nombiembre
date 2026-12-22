@@ -27,6 +27,8 @@ fallo (ajeno al cambio; se podría marcar en el panel de videos).
 
 **4.3:** `analisis/tabla_horas.csv` e `analisis/INFORME.md` ya tienen todas las fuentes y la
 comparación con Just Chatting y GTA V. Falta llevarlo a la página (opciones de diseño antes).
+**Excel (22 dic):** `analisis/analisis_gta6.xlsx`, primera versión; se rehace a mano con
+`python recolector/excel.py`. Falta que Bruno lo revise y sume sus propios hitos.
 
 **Antes:** se trabaja en `main`, todo guardado y subido; la página publicada está al día.
 Hecho el 21 nov: **7.1 Rebobinar unida a `main`** (con números que cuentan y gráficos "La línea

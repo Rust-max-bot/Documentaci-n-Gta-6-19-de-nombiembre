@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1797975230.0765061,
-    "seen": 1797975232.2529166,
-    "ast_hash": "ad6543e4e1df730b9c265a97eec927a9",
+    "mtime": 1797976062.2231562,
+    "seen": 1797976064.6501048,
+    "ast_hash": "998385bc9d31dac562a02e230e0838f4",
     "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
@@ -132,9 +132,9 @@
     "semantic_hash": ""
   },
   "recolector/LEEME.md": {
-    "mtime": 1796311976.1550653,
-    "seen": 1796312819.1788087,
-    "ast_hash": "87d2be36cc271a21fc1f5635c08e68f2",
+    "mtime": 1797976049.058056,
+    "seen": 1797976064.6501584,
+    "ast_hash": "3dcc3e9fa990fedd0499eaa18e5f92d7",
     "semantic_hash": ""
   },
   "recolector/generar_web.py": {
@@ -567,6 +567,18 @@
     "mtime": 1797964211.8818638,
     "seen": 1797964245.4048932,
     "ast_hash": "01e1d2448cbcaa6289f0a3bc6173d2c3",
+    "semantic_hash": ""
+  },
+  "recolector/excel.py": {
+    "mtime": 1797976049.0575411,
+    "seen": 1797976064.6500335,
+    "ast_hash": "1d6411a381043938496d2b96a90958a4",
+    "semantic_hash": ""
+  },
+  "graphify-out/converted/analisis_gta6_6c54c048.md": {
+    "mtime": 1797976063.5619142,
+    "seen": 1797976064.6501238,
+    "ast_hash": "9b208fe8dcc1c3b7534a7e949514b3bb",
     "semantic_hash": ""
   }
 }

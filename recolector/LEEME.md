@@ -17,6 +17,7 @@ de texto por día en vez de una base de datos SQL (motivos en `PLAN.md`).
 | `revisar.py` | Resumen de cómo va: mediciones, turnos que faltan, fallos y huecos de cada fuente (por código, día, hora y rachas seguidas), cupo de YouTube y peso |
 | `generar_web.py` | Convierte `datos/` en `web/datos.js`, `web/dias/` y `web/version.json` para la página (lo usa `ver_pagina.bat`) |
 | `probar_fuentes.py` | Prueba suelta de las fuentes (workflow "Probar fuentes"); no guarda nada |
+| `excel.py` | Arma `analisis/analisis_gta6.xlsx` (tabla por hora y por día, hitos, titulares y gráficos). A mano, necesita `openpyxl` |
 | `trends_extra.py` | Tarea 6.1: 5 preguntas extra a Google Trends, **una sola vez** (ver abajo) |
 
 El workflow `.github/workflows/recolectar.yml` corre en GitHub al minuto 7 de cada hora,
