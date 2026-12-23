@@ -6,7 +6,8 @@ description: Deja el proyecto listo para seguir en otro chat sin perder nada. Ú
 # Cerrar el chat sin perder progreso
 
 Se usa cuando Bruno corta este chat y sigue en otro. Un chat nuevo no recuerda nada: solo ve los
-archivos. Esta skill hace que los archivos digan todo lo necesario.
+archivos. Esta skill hace que los archivos digan todo lo necesario. Al abrir el chat nuevo,
+`.claude/hooks/aviso-inicio.sh` avisa si quedó algo sin guardar o si el estado está viejo.
 
 ## Pasos
 

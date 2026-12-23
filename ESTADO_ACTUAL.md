@@ -53,7 +53,7 @@
 
 ## Últimos cambios
 
-- 2026-12-22: skill `cerrar-chat` para pasar el trabajo a otro chat, y `AGENTS.md` para otras IA.
+- 2026-12-22: skill `cerrar-chat` para pasar el trabajo a otro chat, aviso al abrir el chat y `AGENTS.md`.
 - 2026-12-22: 11.1, archivos ordenados (revisión de la configuración a `historial/`; fuera la
   sincronización del PC y la prueba de Kick; 8 ramas viejas borradas).
 - 2026-12-22: recolección en pausa, última consulta de Doomsday en la página y primera versión

@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   ".claude/settings.json": {
-    "mtime": 1795555252.1961777,
-    "seen": 1795555305.0170162,
-    "ast_hash": "9f1e0ba36d1c4419774996abe0a92093",
+    "mtime": 1797987561.302446,
+    "seen": 1797987564.2532523,
+    "ast_hash": "0156520748f008936b33c1fb36860a8c",
     "semantic_hash": ""
   },
   "web/app.js": {
@@ -42,15 +42,15 @@
     "semantic_hash": "9b31786b637be3c13978bec4c2330752"
   },
   "CLAUDE.md": {
-    "mtime": 1795555764.6934185,
-    "seen": 1796311694.9091663,
-    "ast_hash": "cd9c85f1aeaca7b581cfc220fc97c19b",
+    "mtime": 1797987561.302446,
+    "seen": 1797987564.253333,
+    "ast_hash": "bd75ef7f367d9497d114564a9ea4c2fa",
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1797987019.360334,
-    "seen": 1797987027.9374187,
-    "ast_hash": "2c64858e1bfc03166be3941061aad777",
+    "mtime": 1797987561.305616,
+    "seen": 1797987564.2533352,
+    "ast_hash": "5f7194fc326782c1ee9a0bbb3bdd78c3",
     "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
@@ -567,6 +567,18 @@
     "mtime": 1795554419.0226092,
     "seen": 1797987027.937448,
     "ast_hash": "b0cdb6e3887a6cf0e72dbdefebe18914",
+    "semantic_hash": ""
+  },
+  ".claude/hooks/aviso-inicio.sh": {
+    "mtime": 1797987561.2409704,
+    "seen": 1797987564.2532308,
+    "ast_hash": "e23ba480e0a36428a8b6531ac3f9dc98",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1797987561.3038096,
+    "seen": 1797987564.2533314,
+    "ast_hash": "11d85a2bade20359210c45ac3f3c8b8f",
     "semantic_hash": ""
   }
 }

@@ -136,6 +136,8 @@ permiso para llenarlos: solo dice cuándo archivar.
 - Hook `Stop` `.claude/hooks/revisar-guardado.sh`: frena el final de una respuesta si quedan
   cambios sin commit o sin push, y recuerda esta regla (avisa una sola vez por respuesta).
   También avisa si `ESTADO_ACTUAL.md` o `PLAN.md` pasó de 30.000 bytes.
+- Hook `SessionStart` `.claude/hooks/aviso-inicio.sh`: al abrir un chat dice cuándo se guardaron
+  `PLAN.md` y `ESTADO_ACTUAL.md` y si quedó algo sin guardar.
 - Bloqueos (`permissions.deny`): `git push --force` y editar `datos/` a mano no se pueden hacer,
   aunque se pidan.
 - `.gitattributes` fuerza finales de línea LF en los `.sh` para que funcionen en Windows y en
