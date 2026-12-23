@@ -12,15 +12,19 @@
 
 ## Dónde quedamos
 
-*(2026-12-22, al cerrar el chat. Proyecto en pausa. Sigue la **Fase 11** de `PLAN.md`: 11.1 hecha.)*
+*(2026-12-22. Proyecto en pausa. **Fase 11** de `PLAN.md`: 11.1 hecha; crítica de la 11.2 hecha,
+sin cambios en la página.)*
 
-- **Siguiente paso:** hacer la 11.2: `/impeccable critique web/index.html` y darle a Bruno una
-  lista corta de mejoras para que elija, **sin tocar la página**. Antes, `git pull` y
-  `python recolector/generar_web.py`.
-- **De la 11.2:** Impeccable ya está en 4.13.20. El primer intento se cortó al sacar las capturas
-  (Bruno pidió otra cosa): no hay resultados. No hay `PRODUCT.md` ni `DESIGN.md`; no crearlos sin
-  que lo pida. El método usa dos subagentes; mantenerlo acotado. Los cambios que se vean van
-  después, con opciones y capturas.
+- **Siguiente paso:** Bruno elige qué arreglar de la crítica de la 11.2 (26/40). Lo que se vea va
+  con opciones y capturas.
+  1. **Trends engaña (P0):** la página marca 100 el 22 nov, 25 nov, 5 y 13 dic; la serie
+     `trends_encadenado` del análisis da 78, 55, 38 y 34.
+  2. Textos que suenan a "en vivo" con la recolección en pausa.
+  3. Capítulos para ordenar la página; ahí entra el análisis (4.3).
+  4. Contraste bajo en botones y textos (sobre todo en "Miami 2026").
+  5. Retoques: líneas partidas, rejillas cojas, muros de explicación, menú, móvil.
+- **Informe completo** (18 hallazgos): `.impeccable/critique/`, solo en el PC (no va a git). No hay
+  `PRODUCT.md` ni `DESIGN.md`; no crearlos sin que lo pida.
 - **Falta comprobar:** que el aviso al abrir salte solo en un chat nuevo (a mano funciona).
   `cerrar-chat` no se ha probado con otra IA.
 - **Recolección en pausa:** `activo: false` en `recolector/interruptor.json` y despertador de
