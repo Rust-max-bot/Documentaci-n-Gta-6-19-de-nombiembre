@@ -26,6 +26,29 @@ las reglas, en `CLAUDE.md`.
 
 ## Tareas que faltan
 
+### Fase 11 — Siguiente etapa (ideas de Bruno, 2026-12-22)
+
+El proyecto queda **en pausa**; se retoma con calma, puliendo bien. **Regla de la fase: conservar
+lo hecho** (los estilos nuevos se suman o se prueban aparte; no reemplazan sin que Bruno elija).
+
+- [ ] **11.1 Ordenar archivos y quitar redundancias.** Primero una lista (qué es, quién lo usa,
+      propuesta: dejar, mover a `historial/` o borrar) y Bruno elige; nada de `datos/`. Candidatos
+      vistos, **sin comprobar**: `AUDITORIA_PROMPTS.md` y `REVISION_CLAUDE_MD.md` (revisión ya
+      aplicada); `sincronizar_datos.ps1` y `sincronizar_interruptor.bat` (sincronización apagada
+      desde el 16 nov); secciones viejas de `ESTADO_ACTUAL.md`; `graphify-out/` al día.
+- [ ] **11.2 Pulir la página: más profesional.** Manteniendo las mejoras hechas. Antes, una
+      crítica de diseño (Impeccable) para tener una lista concreta; Bruno elige. Incluye la
+      sección del análisis de la 4.3 (con opciones de diseño).
+- [ ] **11.3 Más color en "Miami 1986"**, con más variedad y sin perder la energía de neón.
+      2 a 3 propuestas de paleta con capturas, revisando contraste (que se lea).
+- [ ] **11.4 Profundidad o modelos 3D** (idea, a investigar). Probar primero sin librerías (CSS,
+      SVG, capas); un 3D real (p. ej. three.js) rompe la decisión "sin librerías" y pesa más en
+      el celular (hoy carga en ~3,7 s en uno lento). Un prototipo aparte y Bruno decide.
+- [ ] **11.5 Preparar el análisis de GTA 6 en PC** (junto con la Fase 8). Antes del anuncio:
+      decidir qué comparar con consolas y que los datos nuevos queden separados de los de
+      noviembre; revisar que `analizar.py`, `informe.py` y `excel.py` acepten otra fecha de
+      lanzamiento (hoy está fija). Si Bruno quiere seguir también el precio, anotarlo aquí.
+
 ### Antes o justo después del lanzamiento
 
 - [ ] **7.4 Cápsula del tiempo.** "Lo que espero" ya está (texto de Bruno, 2026-11-15; diseño

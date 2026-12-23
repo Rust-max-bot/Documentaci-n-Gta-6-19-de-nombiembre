@@ -14,7 +14,7 @@
 
 ## Dónde quedamos
 
-*(2026-12-22. Recolección en pausa.)*
+*(2026-12-22. Proyecto en pausa; lo que sigue es la **Fase 11** de `PLAN.md`.)*
 
 **Hecho el 22 dic (pedido de Bruno):** la **recolección está en pausa** (`activo: false` en
 `recolector/interruptor.json`; ya había terminado el 19 dic por fecha). Última consulta: GTA 6
