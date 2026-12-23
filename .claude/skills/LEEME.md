@@ -11,8 +11,8 @@ skills de terceros **no se editan**: se sobrescriben al actualizarlas.
 | `graphify` | La instala Graphify (paquete `graphifyy`). Versión en `graphify/.graphify_version` | La reinstala el propio programa | Claude o Bruno (`/graphify`) |
 | `archivar` | Propia del proyecto | Se edita aquí | Claude, cuando el aviso dice que un archivo pasó de 30.000 bytes |
 
-**Nota:** en el PC de Bruno hay también una copia más vieja de Impeccable en
-`~/.claude/skills/impeccable` (4.8.2, frente a la 4.9.2 del proyecto). Según la documentación de
-Claude Code, la personal tiene prioridad. Eso se decide aparte, porque está fuera del proyecto.
+**Nota:** en el PC de Bruno hay también una copia personal de Impeccable en
+`~/.claude/skills/impeccable`, que tiene prioridad. El 2026-12-22 las dos quedaron en 4.13.20
+(commit `e5dff61` del repositorio oficial para la del proyecto).
 
 Todas las skills de esta carpeta quedan fuera del grafo (`.graphifyignore`).
