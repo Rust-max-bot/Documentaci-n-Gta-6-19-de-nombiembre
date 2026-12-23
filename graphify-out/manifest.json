@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1797976062.2231562,
-    "seen": 1797976064.6501048,
-    "ast_hash": "998385bc9d31dac562a02e230e0838f4",
+    "mtime": 1797987019.360334,
+    "seen": 1797987027.9374187,
+    "ast_hash": "2c64858e1bfc03166be3941061aad777",
     "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "PLAN.md": {
-    "mtime": 1797975230.0777943,
-    "seen": 1797975232.2529209,
-    "ast_hash": "4f7fea116341a2b92bbca749946bfe66",
+    "mtime": 1797987019.435852,
+    "seen": 1797987027.9374242,
+    "ast_hash": "cd4697ed9352c5324043544c71704f97",
     "semantic_hash": ""
   },
   "README.md": {
@@ -279,24 +279,6 @@
     "mtime": 1794956326.5932777,
     "seen": 1794956701.1534235,
     "ast_hash": "97ebe41b7413b9d60927007724e7e825",
-    "semantic_hash": ""
-  },
-  ".github/workflows/probar-kick.yml": {
-    "mtime": 1794796362.3887396,
-    "seen": 1794951380.1555626,
-    "ast_hash": "66d5cbdf8427a6fd6604070fe4f7d557",
-    "semantic_hash": ""
-  },
-  "recolector/probar_kick.py": {
-    "mtime": 1794956544.6304567,
-    "seen": 1794956701.1533918,
-    "ast_hash": "39e16c9140efcc1acc280857e6068823",
-    "semantic_hash": ""
-  },
-  "sincronizar_datos.ps1": {
-    "mtime": 1794847225.1936316,
-    "seen": 1794951380.155598,
-    "ast_hash": "10c2d9fcc560d17bd83169bf294750e4",
     "semantic_hash": ""
   },
   "historial/PLAN_2026-11-16.md": {
@@ -521,18 +503,6 @@
     "ast_hash": "dd2bddea9715f83c86d0b45f3f81b713",
     "semantic_hash": ""
   },
-  "AUDITORIA_PROMPTS.md": {
-    "mtime": 1795553306.357695,
-    "seen": 1795555008.6792657,
-    "ast_hash": "14a5ec9fe8ca05b792977bd708662afa",
-    "semantic_hash": ""
-  },
-  "REVISION_CLAUDE_MD.md": {
-    "mtime": 1795554419.0226092,
-    "seen": 1795555008.6792862,
-    "ast_hash": "b0cdb6e3887a6cf0e72dbdefebe18914",
-    "semantic_hash": ""
-  },
   "panel/panel.css": {
     "mtime": 1795039528.789593,
     "seen": 1796311694.909106,
@@ -579,6 +549,24 @@
     "mtime": 1797976063.5619142,
     "seen": 1797976064.6501238,
     "ast_hash": "9b208fe8dcc1c3b7534a7e949514b3bb",
+    "semantic_hash": ""
+  },
+  "historial/AUDITORIA_PROMPTS.md": {
+    "mtime": 1795553306.357695,
+    "seen": 1797987027.9374306,
+    "ast_hash": "14a5ec9fe8ca05b792977bd708662afa",
+    "semantic_hash": ""
+  },
+  "historial/ESTADO_2026-12-22.md": {
+    "mtime": 1797987019.3322923,
+    "seen": 1797987027.9374344,
+    "ast_hash": "746d80a1c83c86baef6e30399ea4ff78",
+    "semantic_hash": ""
+  },
+  "historial/REVISION_CLAUDE_MD.md": {
+    "mtime": 1795554419.0226092,
+    "seen": 1797987027.937448,
+    "ast_hash": "b0cdb6e3887a6cf0e72dbdefebe18914",
     "semantic_hash": ""
   }
 }

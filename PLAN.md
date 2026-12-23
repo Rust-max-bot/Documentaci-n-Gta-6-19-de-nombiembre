@@ -31,11 +31,9 @@ las reglas, en `CLAUDE.md`.
 El proyecto queda **en pausa**; se retoma con calma, puliendo bien. **Regla de la fase: conservar
 lo hecho** (los estilos nuevos se suman o se prueban aparte; no reemplazan sin que Bruno elija).
 
-- [ ] **11.1 Ordenar archivos y quitar redundancias.** Primero una lista (qué es, quién lo usa,
-      propuesta: dejar, mover a `historial/` o borrar) y Bruno elige; nada de `datos/`. Candidatos
-      vistos, **sin comprobar**: `AUDITORIA_PROMPTS.md` y `REVISION_CLAUDE_MD.md` (revisión ya
-      aplicada); `sincronizar_datos.ps1` y `sincronizar_interruptor.bat` (sincronización apagada
-      desde el 16 nov); secciones viejas de `ESTADO_ACTUAL.md`; `graphify-out/` al día.
+- [x] **11.1 Ordenar archivos** (2026-12-22, lista elegida por Bruno): revisión de la
+      configuración a `historial/`; borradas la sincronización del PC (y su tarea de Windows), la
+      prueba de Kick y 8 ramas viejas; `ESTADO_ACTUAL.md` resumido.
 - [ ] **11.2 Pulir la página: más profesional.** Manteniendo las mejoras hechas. Antes, una
       crítica de diseño (Impeccable) para tener una lista concreta; Bruno elige. Incluye la
       sección del análisis de la 4.3 (con opciones de diseño).
@@ -265,7 +263,7 @@ El porqué y las opciones descartadas, en `historial/PLAN_2026-11-21.md`, `histo
 
 - **Tope de `ESTADO_ACTUAL.md` y `PLAN.md`: 30.000 bytes** (Bruno, 2026-11-24; antes 20.000), para
   trabajar con algo más de margen. Siguen cortos: lo viejo se borra igual (está en `git log`). Se
-  aplica con la mejora de la configuración (`REVISION_CLAUDE_MD.md`, cambio G).
+  aplica con la mejora de la configuración (`historial/REVISION_CLAUDE_MD.md`, cambio G).
 - **Fuentes:** Twitch, YouTube y Google Trends (imprescindibles); además Kick, Google Noticias,
   PlayStation y Xbox, ranking de Twitch y Kick, tendencias de YouTube y los 7 videos oficiales de
   GTA VI. Las caídas de Rockstar se anotan a mano en `web/eventos.js`.
@@ -292,7 +290,7 @@ El porqué y las opciones descartadas, en `historial/PLAN_2026-11-21.md`, `histo
   medición; diseño "Pulso", números que cuentan y gráficos "La línea avanza". Detalle en `historial/PLAN_2026-11-21.md`.
 - **Muchas visitas:** `datos.js` lleva lo necesario al abrir; titulares por día en `web/dias/`.
   Plan B solo si GitHub avisa: Cloudflare Pages.
-- **Sincronización del PC** (`sincronizar_interruptor.bat`): **apagada por Bruno el 2026-11-16**.
+- **Sincronización del PC:** quitada el 2026-12-22 (archivos y tarea de Windows).
 
 ## Riesgos y avisos vigentes
 
