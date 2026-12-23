@@ -55,6 +55,8 @@
 
 ## Últimos cambios
 
+- 2026-12-22: grafo de Graphify releído entero con IA (forzado con permiso de Bruno). Queda a
+  medias el Excel convertido: otro `--update` con IA lo relee (unos 300.000 tokens).
 - 2026-12-22: skill `cerrar-chat` para pasar el trabajo a otro chat, aviso al abrir el chat y `AGENTS.md`.
 - 2026-12-22: 11.1, archivos ordenados (revisión de la configuración a `historial/`; fuera la
   sincronización del PC y la prueba de Kick; 8 ramas viejas borradas).
