@@ -9,6 +9,7 @@ skills de terceros **no se editan**: se sobrescriben al actualizarlas.
 | `prototype`, `review-animations` | Igual que las anteriores | Igual | **Solo Bruno**, con `/prototype` o `/review-animations` (tienen `disable-model-invocation: true`) |
 | `impeccable` | `pbakaus/impeccable`, Apache 2.0. Versión en `impeccable/scripts/VERSION` | Copiar `.claude/skills/impeccable/` del repositorio oficial encima de la carpeta, o usar `npx impeccable update` | Claude o Bruno (`/impeccable`) |
 | `graphify` | La instala Graphify (paquete `graphifyy`). Versión en `graphify/.graphify_version` | La reinstala el propio programa | Claude o Bruno (`/graphify`) |
+| `cerrar-chat` | Propia del proyecto (adaptada de otro proyecto de Bruno) | Se edita aquí | Bruno (`/cerrar-chat`), o Claude cuando Bruno dice que cambia de chat |
 | `archivar` | Propia del proyecto | Se edita aquí | Claude, cuando el aviso dice que un archivo pasó de 30.000 bytes |
 
 **Nota:** en el PC de Bruno hay también una copia personal de Impeccable en

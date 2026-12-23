@@ -29,6 +29,11 @@ tiempo y tablas de números de Twitch, YouTube y Google Trends. Es un proyecto p
    dice qué hacer, empieza sin esperar; espera su confirmación solo si el estado choca con lo
    que pidió.
 
+**Cambiar de chat:** cuando Bruno diga que va a cerrar este chat o abrir otro, o escriba
+"cerrar chat", correr la skill `cerrar-chat`: guarda lo verificado y deja en
+`ESTADO_ACTUAL.md` el siguiente paso exacto. Las IA que no sean Claude la encuentran por
+`AGENTS.md`.
+
 **Fuentes de verdad:**
 
 - **Las reglas:** aquí y en `.claude/rules/`, que se cargan solas al abrir archivos de ciertas
@@ -183,6 +188,7 @@ permiso para llenarlos: solo dice cuándo archivar.
       presentan a Bruno) y `review-animations`. Se lanzan con `/prototype` y
       `/review-animations`; Claude se las propone cuando toque.
   - **Impeccable** (diseño).
+  - **`cerrar-chat`** (ver "Cambiar de chat").
   - **`archivar`** (ver "Guardado al terminar cada paso").
 
 ## Máquina y herramientas (PC de Bruno)

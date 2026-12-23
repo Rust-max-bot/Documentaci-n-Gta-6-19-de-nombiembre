@@ -14,6 +14,11 @@
 
 *(2026-12-22. Proyecto en pausa. Sigue la **Fase 11** de `PLAN.md`: 11.1 hecha.)*
 
+- **Siguiente paso:** hacer la 11.2, la crítica de diseño de `web/index.html` con Impeccable
+  (`/impeccable critique web/index.html`) y darle a Bruno una lista corta para que elija, sin
+  tocar la página. Impeccable ya está actualizado (4.13.20). La crítica se empezó y se cortó al
+  sacar las capturas: no hay resultados todavía. No hay `PRODUCT.md` ni `DESIGN.md`.
+
 - **Recolección en pausa:** `activo: false` en `recolector/interruptor.json` y despertador de
   Cloudflare sin horarios. Cómo encenderlo: arriba de `despertador/LEEME.md`.
 - **Página publicada y al día:**
@@ -48,6 +53,7 @@
 
 ## Últimos cambios
 
+- 2026-12-22: skill `cerrar-chat` para pasar el trabajo a otro chat, y `AGENTS.md` para otras IA.
 - 2026-12-22: 11.1, archivos ordenados (revisión de la configuración a `historial/`; fuera la
   sincronización del PC y la prueba de Kick; 8 ramas viejas borradas).
 - 2026-12-22: recolección en pausa, última consulta de Doomsday en la página y primera versión
