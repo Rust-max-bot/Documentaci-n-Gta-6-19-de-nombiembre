@@ -14,14 +14,15 @@
 
 *(2026-12-23. Proyecto en pausa. **Fase 11** de `PLAN.md`: 11.1 hecha; 11.2 en marcha.)*
 
-- **Siguiente paso:** Bruno elige qué sigue de la crítica de la 11.2 (26/40): puntos 3, 4 o 5. Lo
+- **Siguiente paso:** Bruno elige qué sigue de la crítica de la 11.2 (26/40): puntos 3 o 5. Lo
   que se vea va con opciones y capturas.
   1. **Hecho (23 dic):** Trends en una sola escala, una barra por día (opción C). Al rebobinar sigue
      la línea por hora con la escala de ese momento.
   2. **Hecho (23 dic):** "Medición terminada" (opción A) y textos en pasado. Sale solo de `activo`
      en `recolector/interruptor.json`: si se enciende, vuelven los de antes.
   3. Capítulos para ordenar la página; ahí entra el análisis (4.3).
-  4. Contraste bajo en botones y textos (sobre todo en "Miami 2026").
+  4. **Hecho (23 dic):** contraste (opción A): letras y botones más oscuros con `--t1`, `--t2`, `--t3`,
+     `--t-ok` y `--boton` en `web/estilos.css`; barras y dibujos siguen vivos. Falta la portada (va en 5).
   5. Retoques: líneas partidas, rejillas cojas, muros de explicación, menú, móvil.
 - **Informe completo** (18 hallazgos): `.impeccable/critique/`, solo en el PC (no va a git). No hay
   `PRODUCT.md` ni `DESIGN.md`; no crearlos sin que lo pida.
@@ -59,6 +60,7 @@
 
 ## Últimos cambios
 
+- 2026-12-23: letras y botones con contraste suficiente en los dos estilos.
 - 2026-12-23: Trends por día en una sola escala y página en modo "medición terminada".
 - 2026-12-22: grafo de Graphify releído entero con IA (forzado con permiso de Bruno). Queda a
   medias el Excel convertido: otro `--update` con IA lo relee (unos 300.000 tokens).

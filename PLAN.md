@@ -37,7 +37,7 @@ lo hecho** (los estilos nuevos se suman o se prueban aparte; no reemplazan sin q
 - [ ] **11.2 Pulir la página: más profesional.** Manteniendo las mejoras hechas. Antes, una
       crítica de diseño (Impeccable) para tener una lista concreta; Bruno elige. Incluye la
       sección del análisis de la 4.3 (con opciones de diseño). *(22 dic: crítica hecha, lista en
-      `ESTADO_ACTUAL.md`. 23 dic: hechos los puntos 1 y 2.)*
+      `ESTADO_ACTUAL.md`. 23 dic: hechos los puntos 1, 2 y 4.)*
 - [ ] **11.3 Más color en "Miami 1986"**, con más variedad y sin perder la energía de neón.
       2 a 3 propuestas de paleta con capturas, revisando contraste (que se lea).
 - [ ] **11.4 Profundidad o modelos 3D** (idea, a investigar). Probar primero sin librerías (CSS,
