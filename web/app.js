@@ -1249,7 +1249,8 @@
       var c = pl.canal(m);
       // La fila más nueva (al rebobinar, la que acaba de llegar) cuenta desde la medición anterior (pedido de Bruno).
       var previa = m === nuevas[0] && nuevas[1] ? pl.esp(nuevas[1]) : null;
-      return "<tr>" + horaTd + plTd + '<td class="n">' + cifra("tb:" + m.ts + pl.nombre, e, num, previa) +'</td><td class="barra-celda ' + pl.clase + '"><i style="--w:' + (e / tope * 100).toFixed(1) + '%"></i></td><td>' +
+      return "<tr>" + horaTd + plTd + '<td class="n">' + cifra("tb:" + m.ts + pl.nombre, e, num, previa) +
+        (c ? '<small class="canal-cel">' + enlace(c.url, limpio(c.nombre)) + " <span>(" + compacto(c.espectadores) + ")</span></small>" : "") + '</td><td class="barra-celda ' + pl.clase + '"><i style="--w:' + (e / tope * 100).toFixed(1) + '%"></i></td><td>' +
         (c ? '<span class="canal">' + c.foto + "<span>" + enlace(c.url, limpio(c.nombre)) + " (" + cifra("tbc:" + m.ts + pl.nombre, c.espectadores, compacto) + ")</span></span>" : "—") + "</td></tr>";
     }
     function pintar() {
@@ -2291,6 +2292,7 @@
       }).join("");
       var r = resumen(elegido), ts = deSantiago(elegido + " 12:00");
       caja.innerHTML = '<h3 class="rd-titulo">' + fLargo.format(new Date(ts)) + "</h3>" +
+        '<p class="rd-med">' + num(r.med) + (r.med === 1 ? " medición guardada" : " mediciones guardadas") + ", " + (r.huecos ? r.huecos + " con algún hueco" : "sin huecos") + "</p>" +
         (elegido === ultimoDia && !CERRADA ? '<p class="rd-curso">Día en curso: se completa con cada medición.</p>' : "") +
         '<ul class="rc-vitrina rd-cuadros">' +
         (r.tw ? cuadro("Máximo en Twitch", num(r.tw.espectadores), "espectadores a la vez",
@@ -2305,7 +2307,6 @@
         (r.tr ? cuadro("Interés en Google Trends", r.tr.interes, r.tr.unaEscala ? "de 100, el máximo de todo el periodo" : "de 100, lo más alto del día", "", r.tr.unaEscala ? "" : "a las " + hora(r.tr.ts))
           : cuadro("Interés en Google Trends", "—", "sin dato ese día")) +
         cuadro("Titulares", num(r.titulares), r.titulares === 1 ? "titular publicado ese día" : "titulares publicados ese día") +
-        cuadro("Mediciones", num(r.med), r.med === 1 ? "medición guardada" : "mediciones guardadas", "", r.huecos ? r.huecos + " con algún hueco" : "sin huecos") +
         "</ul>";
     }
     $("resumen-dias").addEventListener("click", function (e) { var k = e.target.dataset.dia; if (k) { var dir = dias.indexOf(k) - dias.indexOf(elegido); elegido = k; pintar(); if (window.ANIM && dir) ANIM.resumen(caja, dir); } });
@@ -2601,7 +2602,7 @@
           var d = yt.regiones[r];
           var lis = d.gta.map(function (x) {
             var j = juego(x.titulo);
-            return '<li class="' + (j.indexOf("VI") === 0 ? "es-seis" : "") + '"><b>#' + cifra("cpv:" + r + x.id, x.puesto) + (j ? '<em class="cp-chip">' + j + "</em>" : "") + "</b><span>" + enlace(urlVideo(x.id), limpio(x.titulo)) + "<small>" + limpio(x.canal) + "</small></span></li>";
+            return '<li class="' + (j.indexOf("VI") === 0 ? "es-seis" : "") + '"><b><span class="cp-pos">#' + cifra("cpv:" + r + x.id, x.puesto) + "</span>" + (j ? '<em class="cp-chip">' + j + "</em>" : "") + "</b><span>" + enlace(urlVideo(x.id), limpio(x.titulo)) + "<small>" + limpio(x.canal) + "</small></span></li>";
           });
           var resto = lis.length - VISIBLES;
           return '<div><p class="cp-tit">' + (nombres[r] || r) + " <b>" + cifra("cpn:" + r, d.gta.length) + " de " + d.en_lista + "</b></p>" +

@@ -1,18 +1,18 @@
-# Graph Report - Documentación Gta 6  (2026-12-23)
+# Graph Report - Documentación Gta 6  (2026-12-24)
 
 ## Corpus Check
-- 92 files · ~442,332 words
+- 92 files · ~442,725 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 45 file(s) not represented in the graph (top: .jsonl 39, (none) 3, .bat 2)
 - WARNING: 45 of 142 files seen (32%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
 - 1599 nodes · 2809 edges · 115 communities (105 shown, 10 thin omitted)
-- Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 224 edges (avg confidence: 0.88)
+- Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 223 edges (avg confidence: 0.88)
 - Token cost: 1,262,837 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `2e386ca8`
+- Built from commit: `5133e937`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -146,16 +146,16 @@
 10. `hora()` - 17 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Partes (cada una termina usable y verificada, nunca a medias)` --references--> `pasa_filtro()`  [INFERRED]
-  PANEL_VIDEOS.md → recolector/generar_web.py
 - `Pendiente` --references--> `partes()`  [INFERRED]
   historial/ESTADO_2026-11-17.md → web/app.js
 - `Fase 1 — Recolector funcionando (lo más importante)` --references--> `compacto()`  [INFERRED]
   historial/PLAN_DE_TRABAJO_2026-11-13.md → web/app.js
-- `pasa_filtro()` --implements--> `Filtro automático de videos (filtro_videos.json)`  [INFERRED]
-  recolector/generar_web.py → PANEL_VIDEOS.md
-- `Dónde quedamos` --references--> `rebobinado()`  [INFERRED]
-  historial/ESTADO_2026-12-22.md → recolector/generar_web.py
+- `Partes (cada una termina usable y verificada, nunca a medias)` --references--> `pasa_filtro()`  [INFERRED]
+  PANEL_VIDEOS.md → recolector/generar_web.py
+- `Antes o justo después del lanzamiento` --references--> `gota()`  [INFERRED]
+  historial/PLAN_2026-11-17-2.md → web/app.js
+- `Antes o justo después del lanzamiento` --references--> `gota()`  [INFERRED]
+  historial/PLAN_2026-11-17.md → web/app.js
 
 ## Import Cycles
 - None detected.
@@ -600,7 +600,7 @@ Cohesion: 0.40
 Nodes (5): Después del lanzamiento, Fase 10 — Panel de control de videos, Fase 8 — Segundo lanzamiento: GTA 6 en PC (dormida), Ideas para después, sin fecha, Tareas que faltan
 
 ## Knowledge Gaps
-- **153 isolated node(s):** `Palm tree silhouette`, `Striped sunset sun (yellow-pink-magenta gradient)`, `Turquoise sea with wave bands`, `Kick en la portada y fotos de perfil de sus canales`, `9.13 Twitch y Kick cuentan todos los directos` (+148 more)
+- **153 isolated node(s):** `Idea futura: Gemini para sugerir marcas`, `Rescatar videos descartados`, `Las marcas también filtran Tendencias; los tráilers no`, `Palm tree silhouette`, `Striped sunset sun (yellow-pink-magenta gradient)` (+148 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 668 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **10 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -608,16 +608,16 @@ Nodes (5): Después del lanzamiento, Fase 10 — Panel de control de videos, Fas
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Plan del proyecto (PLAN.md)` connect `Plan vigente: análisis y espectadores` to `Trends extra y validación`, `Decisiones vigentes y despertador`, `Carga de la página`, `Estado actual y relevo`, `Trabajo en la nube`, `Fase 11 e Impeccable`, `Riesgos vigentes`, `Cápsula del tiempo`, `Plan archivado 2026-11-17, segunda copia (superado)`?**
-  _High betweenness centrality (0.107) - this node is a cross-community bridge._
-- **What connects `Palm tree silhouette`, `Striped sunset sun (yellow-pink-magenta gradient)`, `Turquoise sea with wave bands` to the rest of the system?**
+  _High betweenness centrality (0.140) - this node is a cross-community bridge._
+- **What connects `Idea futura: Gemini para sugerir marcas`, `Rescatar videos descartados`, `Las marcas también filtran Tendencias; los tráilers no` to the rest of the system?**
   _153 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Dibujo de la portada` be split into smaller, more focused modules?**
   _Cohesion score 0.06873706004140787 - nodes in this community are weakly interconnected._
 - **Why does `Diseño de la página` connect `Fuentes: YouTube` to `Récords y cifras en página`, `Plan 16 nov: medición`?**
-  _High betweenness centrality (0.104) - this node is a cross-community bridge._
+  _High betweenness centrality (0.082) - this node is a cross-community bridge._
 - **Should `Panel de videos y publicación` be split into smaller, more focused modules?**
   _Cohesion score 0.05070422535211268 - nodes in this community are weakly interconnected._
-- **Why does `limpio()` connect `Récords y cifras en página` to `Página: app.js principal`, `Dibujos y cuadros animados`, `Fuentes: YouTube`, `pintar`, `Nombres de días y Shorts`?**
-  _High betweenness centrality (0.078) - this node is a cross-community bridge._
+- **Why does `Carga de scripts (datos-ejemplo.js, datos.js, eventos.js, app.js y otros)` connect `Carga de la página` to `Página: app.js principal`, `Página: secciones e íconos`, `Filtro de videos del visitante`, `Animaciones`, `Cápsula del tiempo`?**
+  _High betweenness centrality (0.082) - this node is a cross-community bridge._
 - **Should `Trends extra y validación` be split into smaller, more focused modules?**
   _Cohesion score 0.11341463414634147 - nodes in this community are weakly interconnected._

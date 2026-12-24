@@ -1468,3 +1468,27 @@ body.rebobinando .menu { bottom: calc(var(--rb-alto, 160px) + 22px); }
   .rb-b { height: 32px; min-width: 32px; padding: 0 8px; }
   .rb-entrada .rb-abrir { width: 100%; }
 }
+
+/* ---------- Retoques de la crítica (11.2, punto 5; 2026-12-23) ---------- */
+/* Números que se partían en dos líneas: "#34" y "316,3 M". */
+.cp-pos, .rc-trailers b { white-space: nowrap; }
+/* Filas parejas: 10 récords en 5 + 5 y 7 tráilers en 4 + 3 (en el celular, el que sobra a lo ancho). */
+@media (min-width: 1000px) {
+  #records-vitrina .rc-vitrina, #records-vitrina.rc-vitrina { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .rc-trailers:has(li:nth-child(7):last-child) { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .rc-trailers:has(li:nth-child(7):last-child) li { grid-column: span 3; }
+  .rc-trailers:has(li:nth-child(7):last-child) li:nth-child(n + 5) { grid-column: span 4; }
+}
+@media (max-width: 640px) { .rc-trailers { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rc-trailers b { font-size: 21px; } .rc-trailers li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+.rd-med { margin: 4px 0 0; font-size: 14px; font-weight: 600; color: var(--tenue); }
+/* Cuenta: las cuatro cajas en una fila, también en el celular. */
+@media (max-width: 420px) { .cuenta { gap: 8px; } .cuenta .caja { flex: 1 1 0; min-width: 0; max-width: 78px; padding-inline: 4px; } }
+/* Tabla en el celular: el canal va debajo del número, no en una columna que quedaba cortada. */
+.canal-cel { display: none; }
+@media (max-width: 600px) {
+  #t-twitch thead th:nth-child(5), #t-twitch td:has(> .canal) { display: none; }
+  #t-twitch td[rowspan] { white-space: nowrap; }
+  #t-twitch .canal-cel { display: block; margin-top: 2px; font-size: 12px; color: var(--tenue); overflow-wrap: anywhere; }
+  #t-twitch .canal-cel span { white-space: nowrap; }
+  #t-twitch th, #t-twitch td { padding-inline: 5px; }
+}

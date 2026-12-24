@@ -23,7 +23,8 @@
   3. Capítulos para ordenar la página; ahí entra el análisis (4.3).
   4. **Hecho (23 dic):** contraste (opción A): letras y botones más oscuros con `--t1`, `--t2`, `--t3`,
      `--t-ok` y `--boton` en `web/estilos.css`; barras y dibujos siguen vivos. Falta la portada (va en 5).
-  5. Retoques: líneas partidas, rejillas cojas, muros de explicación, menú, móvil.
+  5. Retoques: **hechos (23 dic)** números partidos, filas parejas, tabla y contador en el móvil.
+     Faltan la portada, las explicaciones largas, el menú y los gráficos en el móvil.
 - **Informe completo** (18 hallazgos): `.impeccable/critique/`, solo en el PC (no va a git). No hay
   `PRODUCT.md` ni `DESIGN.md`; no crearlos sin que lo pida.
 - **Falta comprobar:** que el aviso al abrir salte solo en un chat nuevo (a mano funciona).
@@ -60,6 +61,7 @@
 
 ## Últimos cambios
 
+- 2026-12-23: siete retoques de maquetación (números partidos, filas parejas, tabla en el móvil).
 - 2026-12-23: letras y botones con contraste suficiente en los dos estilos.
 - 2026-12-23: Trends por día en una sola escala y página en modo "medición terminada".
 - 2026-12-22: grafo de Graphify releído entero con IA (forzado con permiso de Bruno). Queda a
