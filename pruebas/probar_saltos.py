@@ -45,7 +45,10 @@ def menu(pg, url, estilo):
         a = pg.evaluate(f"document.getElementById('{i}').getBoundingClientRect().top")
         pg.wait_for_timeout(1000)
         b = pg.evaluate(f"document.getElementById('{i}').getBoundingClientRect().top")
-        if not (-5 <= a <= 90) or abs(a - b) > 2:
+        # La última sección puede no llegar arriba si la página se acaba antes: vale si se ve entera.
+        final = pg.evaluate(f"""(() => {{ const r = document.getElementById('{i}').getBoundingClientRect(), d = document.documentElement;
+          return scrollY + innerHeight >= d.scrollHeight - 2 && r.top >= 0 && r.bottom <= innerHeight; }})()""")
+        if not (-5 <= a <= 90 or final) or abs(a - b) > 2:
             fallos.append(f"menú → #{i}: quedó a {a:.0f} px y luego a {b:.0f} px")
     return fallos
 

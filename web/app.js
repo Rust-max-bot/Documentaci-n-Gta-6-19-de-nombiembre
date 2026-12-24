@@ -247,6 +247,20 @@
      (lo medido hasta ese momento; ver "Rebobinar el lanzamiento", al final). "corte" es la hora
      del momento (null = hoy). Para sumar otra sección al rebobinado: que se dibuje con una vista
      y llamarla en pintarVista(). */
+  /* Trends por día en una sola escala (estimación; ver trends_encadenado en generar_web.py).
+     [día, máximo, promedio, horas con dato]. CERRADA: el recolector está apagado. */
+  var TDIAS = D.trends_dias || [], CERRADA = D.cerrada === true;
+  if (D.trends_pico) picoTrends = { ts: Date.parse(D.trends_pico), interes: 100 };
+  // Cuándo el máximo del día bajó a la mitad del más alto (null si no hay datos o no bajó).
+  var MITAD = (function () {
+    var p = null, i;
+    for (i = 0; i < TDIAS.length; i++) if (!p || TDIAS[i][1] > p[1]) p = TDIAS[i];
+    for (i = p ? TDIAS.indexOf(p) + 1 : 0; i < TDIAS.length; i++) if (TDIAS[i][1] <= p[1] / 2) {
+      var a = Date.parse(p[0] + "T15:00:00Z"), b = Date.parse(TDIAS[i][0] + "T15:00:00Z");
+      return { de: a, a: b, dias: Math.round((b - a) / 864e5) };
+    }
+    return null;
+  })();
   var HOY = { D: D, M: M, picoTwitch: picoTwitch, picoKick: picoKick, picoTrends: picoTrends, corte: null, fallos: {} };
   function urlKick(canal) { return /^[\w-]{1,40}$/.test(canal || "") ? "https://kick.com/" + canal : ""; }
   var SERVICIOS = [["rockstar", "Rockstar"], ["playstation", "PlayStation Network"], ["xbox", "Red de Xbox"]];
@@ -588,7 +602,8 @@
       ["Máximo en Twitch", pT ? pT.espectadores : null, pT ? "espectadores · " + dia(pT.ts) + " " + hora(pT.ts) : "sin datos todavía"],
       // Opción C de Bruno (2026-11-17): Kick en la franja y los huecos como una línea de "Mediciones guardadas".
       ["Máximo en Kick", pK ? pK.kickEsp : null, pK ? "espectadores · " + dia(pK.ts) + " " + hora(pK.ts) : "sin datos todavía"],
-      ["Máximo en Google Trends", pR ? pR.interes : null, pR ? "de 100 · " + dia(pR.ts) + " " + hora(pR.ts) : "sin datos todavía"],
+      MITAD ? ["Interés a la mitad en", MITAD.dias, "días en Google · del " + dia(MITAD.de) + " al " + dia(MITAD.a)]
+        : ["Máximo en Google Trends", pR ? pR.interes : null, pR ? "de 100 · " + dia(pR.ts) + " " + hora(pR.ts) : "sin datos todavía"],
       ["Mediciones guardadas", Mv.length, Mv.length ? "del " + dia(Mv[0].ts) + " al " + dia(Mv[Mv.length - 1].ts) + " · " + num(fallos) + " con huecos" : "sin datos todavía"]
     ];
     else {
@@ -812,11 +827,46 @@
      parte (la línea "crece" con el rebobinado), y con opciones.topeFijo el alto también. */
   function grafico(caja, campo, opciones) {
     var Mv = M, svgVivo = null, salirVivo = function () {}, previo = null, animo = 0;   // previo: las líneas que se ven (al rebobinar)
+    /* Una barra por día (Trends, opción C de Bruno, 2026-12-23): claro el máximo, fuerte el promedio. */
+    function barras(ancho, alto) {
+      var L = opciones.dias, mi = 40, md = 8, ma = 26, mb = 34, p = (ancho - mi - md) / L.length;
+      var Y = function (v) { return ma + (1 - v / 100) * (alto - ma - mb); }, X = function (i) { return mi + (i + .5) * p; };
+      var s = '<svg viewBox="0 0 ' + ancho + " " + alto + '" role="img" aria-label="' + opciones.nombre + '" style="--color:var(' + opciones.color + ')">';
+      [0, 25, 50, 75, 100].forEach(function (v) {
+        s += '<line class="guia" x1="' + mi + '" x2="' + (ancho - md) + '" y1="' + Y(v) + '" y2="' + Y(v) + '"/><g class="eje"><text x="' + (mi - 8) + '" y="' + (Y(v) + 4) + '" text-anchor="end">' + v + "</text></g>";
+      });
+      var salida = 0;
+      L.forEach(function (d, i) { if (d.salida) salida = i; });
+      var cada = p * 7 >= 52 ? 7 : 14;
+      L.forEach(function (d, i) {
+        [["tr-max", d.max], ["tr-prom", d.prom]].forEach(function (b) {
+          s += '<rect class="' + b[0] + '" x="' + (X(i) - p * .36).toFixed(1) + '" width="' + (p * .72).toFixed(1) + '" y="' + Y(b[1]).toFixed(1) + '" height="' + (Y(0) - Y(b[1])).toFixed(1) + '" rx="2"/>';
+        });
+        if (d.salida) s += '<text class="salida-texto" x="' + X(i) + '" y="' + (ma - 10) + '" text-anchor="middle">Lanzamiento</text>';
+        if ((i - salida) % cada === 0) s += '<g class="eje"><text x="' + X(i) + '" y="' + (alto - 12) + '" text-anchor="middle">' + dia(d.ts) + "</text></g>";
+      });
+      caja.innerHTML = s + '<line class="cursor" y1="' + ma + '" y2="' + (alto - mb) + '" visibility="hidden"/></svg>';
+      var svg = caja.firstChild, cursor = svg.querySelector(".cursor");
+      function mover(e) {
+        var r = svg.getBoundingClientRect(), i = Math.floor(((e.clientX - r.left) / r.width * ancho - mi) / p), d = L[Math.max(0, Math.min(L.length - 1, i))];
+        var x = X(L.indexOf(d));
+        cursor.setAttribute("x1", x); cursor.setAttribute("x2", x); cursor.setAttribute("visibility", "visible");
+        globo.hidden = false;
+        globo.innerHTML = "<small>" + dia(d.ts) + "</small>Máximo " + d.max + " de 100<br>Promedio " + d.prom;
+        globo.style.left = Math.max(8, Math.min(window.innerWidth - globo.offsetWidth - 8, e.clientX + 14)) + "px"; globo.style.top = (e.clientY - 54) + "px";
+      }
+      function salir() { globo.hidden = true; cursor.setAttribute("visibility", "hidden"); }
+      svg.addEventListener("pointermove", mover); svg.addEventListener("pointerdown", mover);
+      svg.addEventListener("pointerleave", function (e) { if (e.pointerType !== "touch") salir(); });
+      if (svgVivo && !globo.hidden && svgVivo.querySelector(".cursor[visibility=visible]")) globo.hidden = true;
+      svgVivo = svg; salirVivo = salir;
+    }
     function dibujar(anchoSabido, animar) {
       var puntos = opciones.serie || Mv.map(function (m) { return { ts: m.ts, v: m[campo] }; });   // serie propia (Trends, por hora)
       var extra = opciones.extra, puntos2 = extra ? Mv.map(function (m) { return { ts: m.ts, v: m[extra.campo] }; }) : null;
       var ancho = Math.max(300, anchoSabido || caja.clientWidth), alto = Math.round(Math.max(230, Math.min(380, ancho * 0.36)));
       var mi = 54, md = 14, ma = 26, mb = 34;
+      if (opciones.dias) { cancelAnimationFrame(animo); previo = null; barras(ancho, alto); return; }
       if (!puntos.length) { cancelAnimationFrame(animo); previo = null; caja.innerHTML = '<p class="nota">Todavía no hay datos.</p>'; svgVivo = null; return; }
       var t0 = opciones.rango ? opciones.rango[0] : puntos[0].ts, t1 = opciones.rango ? opciones.rango[1] : puntos[puntos.length - 1].ts;
       var tope = opciones.tope || opciones.topeFijo || 0, paso;
@@ -1017,6 +1067,11 @@
      Al rebobinar, las horas del tramo según la última medición buena de ese momento, con su escala
      (Trends cambia de escala en cada medición: la de hoy traería el futuro). */
   function opcionesTrends(V) {
+    // Hoy: una barra por día en una sola escala. Sin el 12 nov, que se midió solo unas horas.
+    var L = V.corte != null ? [] : TDIAS.filter(function (d) { return d[3] >= 20; });
+    if (L.length) return { color: "--a2", nombre: "Interés de búsqueda en Google por día. " + fraseTrends(), dias: L.map(function (d) {
+      return { ts: Date.parse(d[0] + "T15:00:00Z"), max: d[1], prom: d[2], salida: d[0] === "2026-11-19" };
+    }) };
     var desde = V.corte == null ? 0 : Math.floor(V.rango[0] / 3600000) * 3600000 - 3600000;   // la hora completa de la primera medición
     var serie = V.corte != null ? V.serieTrends : (V.D.trends_horas || []).map(function (h) { return { ts: Date.parse(h[0]), v: typeof h[1] === "number" ? h[1] : null }; })
       .filter(function (p) { return !isNaN(p.ts); });
@@ -1024,7 +1079,24 @@
     if (V.corte != null) { o.rango = [desde, V.rango[1]]; if (!serie.length) o.serie = [{ ts: desde, v: null }]; }
     return o;
   }
+  function fraseTrends() {
+    if (!MITAD) return "";
+    var dic = TDIAS.filter(function (d) { return d[0].slice(0, 7) === "2026-12"; });
+    var prom = dic.reduce(function (s, d) { return s + d[1]; }, 0) / (dic.length || 1);
+    return "El interés bajó a la mitad en " + MITAD.dias + " días." + (prom >= 28 && prom <= 38 ? " En diciembre rondó un tercio del máximo." : "");
+  }
+  // La frase, la nota y la leyenda de las barras; al rebobinar vuelve la nota de la línea por hora.
+  var notaTrends = document.querySelector("#seccion-trends .nota"), notaHoras = notaTrends.innerHTML;
+  function textosTrends(V) {
+    var barras = !!opcionesTrends(V).dias;
+    $("tr-titular").textContent = barras ? fraseTrends() : "";
+    $("tr-titular").hidden = !barras || !MITAD;
+    $("tr-leyenda").hidden = !barras;
+    if (barras) notaTrends.textContent = "100 = la hora con más búsquedas de todo el periodo. Es una estimación: Google da el dato por tramos y aquí se unieron en una sola escala.";
+    else notaTrends.innerHTML = notaHoras;
+  }
   var gTrends = grafico($("g-trends"), "interes", opcionesTrends(HOY));
+  textosTrends(HOY);
 
   /* ---------- Servidores ----------
      9.1 (Bruno, 2026-11-16): con un cuadro por medición la tira crecía sin fin (101 cuadros el
@@ -1056,7 +1128,7 @@
           (e == null ? "sin dato" : e === "ok" ? "funcionando" : "con problemas") + '"></i>');
       }
       return '<div class="tira' + (fina ? " fina" : "") + '">' + cuadros.join("") + "</div>" +
-        '<div class="tira-pie"><span>hace 24 h</span><span>ahora</span></div>';
+        '<div class="tira-pie"><span>' + (CERRADA ? "24 h antes" : "hace 24 h") + "</span><span>" + (CERRADA ? dia(fin) + ", " + hora(fin) : "ahora") + "</span></div>";
     }
     // Tira de arriba: un cuadro por día de Santiago, rojo si hubo algún problema ese día.
     function tiraDias(s) {
@@ -1073,7 +1145,7 @@
         return '<i class="' + c + '" style="--i:' + j + '" title="' + dia(d.ts) + " · " + t + '"></i>';
       });
       return '<div class="tira dias">' + cuadros.join("") + "</div>" +
-        '<div class="tira-pie"><span>' + dia(dias[0].ts) + "</span><span>" + (dias.length > 1 ? "hoy" : "") + "</span></div>";
+        '<div class="tira-pie"><span>' + dia(dias[0].ts) + "</span><span>" + (dias.length > 1 ? (CERRADA ? dia(fin) : "hoy") : "") + "</span></div>";
     }
 
     // "Ahora": la última medición, solo los servicios que tienen dato automático.
@@ -1081,13 +1153,13 @@
     var malos = conDato.filter(function (s) { return estado(n - 1, s[0]) !== "ok"; });
     function lista(xs) { var nombres = xs.map(function (s) { return s[1]; }); return nombres.length > 1 ? nombres.slice(0, -1).join(", ") + " y " + nombres[nombres.length - 1] : nombres[0]; }
     var ahoraTxt = !conDato.length ? "Sin datos en la última medición"
-      : malos.length ? lista(malos) + (malos.length === 1 ? " tiene" : " tienen") + " problemas"
-      : "Todo funciona";
+      : malos.length ? lista(malos) + (malos.length === 1 ? (CERRADA ? " tenía" : " tiene") : (CERRADA ? " tenían" : " tienen")) + " problemas"
+      : CERRADA ? "Todo funcionaba" : "Todo funciona";
     var ahoraSub = !conDato.length ? "" : malos.length
-      ? (conDato.length > malos.length ? lista(conDato.filter(function (s) { return malos.indexOf(s) < 0; })) + " funciona" + (conDato.length - malos.length > 1 ? "n" : "") + " · " : "")
-      : lista(conDato) + (conDato.length > 1 ? " funcionan" : " funciona") + " · ";
+      ? (conDato.length > malos.length ? lista(conDato.filter(function (s) { return malos.indexOf(s) < 0; })) + (CERRADA ? " funcionaba" : " funciona") + (conDato.length - malos.length > 1 ? "n" : "") + " · " : "")
+      : lista(conDato) + (CERRADA ? " funcionaba" : " funciona") + (conDato.length > 1 ? "n" : "") + " · ";
     var html = '<div class="ahora ' + (!conDato.length ? "" : malos.length ? "mal" : "ok") + '" role="status"><i aria-hidden="true"></i><div><b>' + ahoraTxt +
-      "</b><small>" + ahoraSub + "medición de las " + hora(fin) + (claveDia(fin) === claveDia(ahora()) ? "" : " del " + dia(fin)) + "</small></div></div>";
+      "</b><small>" + ahoraSub + (CERRADA ? "última medición, a las " : "medición de las ") + hora(fin) + (claveDia(fin) === claveDia(ahora()) ? "" : " del " + dia(fin)) + "</small></div></div>";
 
     /* Rockstar, revisado a mano (pedido de Bruno, 2026-11-17). Su página de estado no le responde
        al recolector: la revisa la skill "anotar-rockstar" en el Chrome de Bruno y la anota en
@@ -1120,7 +1192,7 @@
         cuerpo = etiqueta + '<div class="rev-linea">' + revisiones.map(function (r, j) {
           var x = Math.min(100, Math.max(0, (r.ts - t0) / largo * 100));
           return '<i class="' + (r.ok ? "ok" : "mal") + '" style="left:' + x.toFixed(2) + "%;--i:" + j + '" title="' + dia(r.ts) + " " + hora(r.ts) + " · " + estadoRev(r) + '"></i>';
-        }).join("") + '</div><div class="tira-pie"><span>' + dia(t0) + "</span><span>hoy</span></div>";
+        }).join("") + '</div><div class="tira-pie"><span>' + dia(t0) + "</span><span>" + (CERRADA ? dia(fin) : "hoy") + "</span></div>";
       }
       if (ult) cuerpo += '<p class="rev-ultima">Última revisión: ' + dia(ult.ts) + ", " + hora(ult.ts) + " · " + estadoRev(ult) + "</p>";
       var veredicto = !revisiones.length ? '<div class="veredicto">Sin revisiones<small>se anotan a mano</small></div>'
@@ -1725,7 +1797,7 @@
     var fotos = (D.album || []).map(function (f) { return { src: f.archivo, ts: deSantiago(f.hora), texto: f.texto || "" }; })
       .filter(function (f) { return /^album\/[^/]+$/.test(f.src) && !isNaN(f.ts); });
     if (!fotos.length) {
-      caja.innerHTML = '<p class="vacio">El álbum se llena el día del lanzamiento: aquí van las capturas y los memes de ese día, cada uno con su hora.</p>';
+      $("album").hidden = true;   // vacío no se muestra (Bruno, 2026-12-23); vuelve solo al subir la primera foto
       return;
     }
     caja.className = "album album-b";
@@ -1759,13 +1831,16 @@
         que: "En qué países se busca más GTA 6, qué más busca la gente y GTA 6 frente a los juegos más grandes y a GTA 5 desde 2013." },
       { titulo: "Rebobinar el lanzamiento", cuando: "Después del 19 de noviembre", listo: !!D.rebobinar, ir: "rebobinar",
         que: "Una barra para mover la página media hora por media hora y revivir el día del lanzamiento." },
-      { titulo: "Análisis del primer mes", cuando: "Cuando haya varias semanas de datos", listo: false,
+      { titulo: "Análisis del primer mes", cuando: "En preparación", listo: false,
         que: "Cuánto duró el interés y cómo cambió antes y después del lanzamiento." },
       { titulo: "GTA 6 en PC", cuando: "Sin fecha oficial", listo: false,
         que: "Un segundo lanzamiento: cuenta regresiva, jugadores en Steam y consolas frente a PC." }
     ];
     var estado = function (x) { return x.listo ? (x.ir ? '<a href="#' + x.ir + '">Ya está: ver</a>' : "Ya está") : limpio(x.cuando); };
-    caja.innerHTML = '<ol class="px-c"><li class="px-hito"><span class="px-punto"></span><b>19 nov · Lanzamiento en consolas</b><p>PlayStation 5 y Xbox Series.</p></li>' + P.map(function (x) {
+    // Solo lo que falta (Bruno, 2026-12-23): lo ya hecho está en su sección.
+    P = P.filter(function (x) { return !x.listo; });
+    if (!P.length) { $("proximamente").hidden = true; return; }
+    caja.innerHTML = '<ol class="px-c">' + P.map(function (x) {
       return '<li class="' + (x.listo ? "listo" : "") + '"><span class="px-punto"></span><small>' + estado(x) + "</small><b>" + limpio(x.titulo) + "</b><p>" + limpio(x.que) + "</p></li>";
     }).join("") + "</ol>";
   })();
@@ -1792,6 +1867,7 @@
     function pintar() {
       chip.innerHTML = hayNuevos
         ? '<button type="button" id="en-vivo-boton"><i aria-hidden="true"></i>Hay datos nuevos · tocar para actualizar</button>'
+        : CERRADA ? '<span class="cerrada"><i aria-hidden="true"></i>Medición terminada · del ' + dia(M[0].ts) + " al " + dia(fin) + " de 2026</span>"
         : '<span><i aria-hidden="true"></i>Última medición ' + hace() + " · " + hora(fin) + "</span>";
     }
     function recargar() {
@@ -2199,6 +2275,8 @@
           if (clave(ts) === k && (!r[tipo] || p.visitas > r[tipo].visitas)) r[tipo] = { visitas: p.visitas, ts: ts, titulo: v.titulo, url: urlVideo(v.id) };
         });
       });
+      // Trends en la escala de todo el periodo (sin hora: el máximo del día es una estimación).
+      TDIAS.forEach(function (d) { if (d[0] === k) r.tr = { interes: d[1], unaEscala: true }; });
       r.titulares = (D.noticias || []).filter(function (n) { var ts = Date.parse(n.t); return !isNaN(ts) && clave(ts) === k; }).length;
       return r;
     }
@@ -2213,7 +2291,7 @@
       }).join("");
       var r = resumen(elegido), ts = deSantiago(elegido + " 12:00");
       caja.innerHTML = '<h3 class="rd-titulo">' + fLargo.format(new Date(ts)) + "</h3>" +
-        (elegido === ultimoDia ? '<p class="rd-curso">Día en curso: se completa con cada medición.</p>' : "") +
+        (elegido === ultimoDia && !CERRADA ? '<p class="rd-curso">Día en curso: se completa con cada medición.</p>' : "") +
         '<ul class="rc-vitrina rd-cuadros">' +
         (r.tw ? cuadro("Máximo en Twitch", num(r.tw.espectadores), "espectadores a la vez",
           r.tw.canal ? "Más visto: " + enlace(urlCanal(r.tw.canal.login), limpio(r.tw.canal.nombre)) : "", "a las " + hora(r.tw.ts))
@@ -2224,7 +2302,7 @@
           : cuadro("Video más visto", "—", "sin dato ese día")) +
         (r.sh ? cuadro("Short más visto", compacto(r.sh.visitas), "visitas", enlace(r.sh.url, limpio(r.sh.titulo)), "medido a las " + hora(r.sh.ts))
           : cuadro("Short más visto", "—", "sin dato ese día")) +
-        (r.tr ? cuadro("Interés en Google Trends", r.tr.interes, "de 100, lo más alto del día", "", "a las " + hora(r.tr.ts))
+        (r.tr ? cuadro("Interés en Google Trends", r.tr.interes, r.tr.unaEscala ? "de 100, el máximo de todo el periodo" : "de 100, lo más alto del día", "", r.tr.unaEscala ? "" : "a las " + hora(r.tr.ts))
           : cuadro("Interés en Google Trends", "—", "sin dato ese día")) +
         cuadro("Titulares", num(r.titulares), r.titulares === 1 ? "titular publicado ese día" : "titulares publicados ese día") +
         cuadro("Mediciones", num(r.med), r.med === 1 ? "medición guardada" : "mediciones guardadas", "", r.huecos ? r.huecos + " con algún hueco" : "sin huecos") +
@@ -2291,7 +2369,7 @@
       ctx.font = "700 " + Math.round(40 * u) + "px " + fTxt; ctx.fillStyle = ochenta ? "#fff" : "#1b1440";
       var yTop = solY + 150 * u;
       ctx.fillText(fecha, W / 2, yTop);
-      if (k === ultimoDia) {
+      if (k === ultimoDia && !CERRADA) {
         ctx.font = "600 " + Math.round(24 * u) + "px " + fTxt; ctx.fillStyle = ochenta ? tenue : "#3d3566";
         var ult = M.length ? M[M.length - 1].ts : Date.now();
         ctx.fillText("Día en curso: datos hasta las " + hora(ult) + " (hora de Chile)", W / 2, yTop + 38 * u);
@@ -2301,7 +2379,7 @@
       // Tres columnas, como en la página: con 7 cuadros en dos columnas quedaban tan bajos que no
       // cabía el título del video. Con pocos cuadros (si se quitan en "Personalizar"), menos columnas.
       var cols = cuadros.length >= 5 ? 3 : cuadros.length >= 2 ? 2 : 1, filas = Math.max(1, Math.ceil(cuadros.length / cols));
-      var margen = 60 * u, gap = 22 * u, yIni = yTop + (k === ultimoDia ? 70 : 40) * u, yFin = H - 100 * u;
+      var margen = 60 * u, gap = 22 * u, yIni = yTop + (k === ultimoDia && !CERRADA ? 70 : 40) * u, yFin = H - 100 * u;
       var cw = (W - 2 * margen - gap * (cols - 1)) / cols, ch = Math.min(260 * u, (yFin - yIni - gap * (filas - 1)) / filas);
       // Tamaño del contenido según el alto del cuadro: con poco alto, todo un poco más chico.
       var e = Math.min(1.25, ch / (190 * u)) * u, conExtra = ch >= 175 * u;
@@ -2789,6 +2867,7 @@
       lineaDeTiempo(V);
       gTwitch.poner(opcionesTwitch(V), V.corte == null ? V.M : V.Mtramo);
       gTrends.poner(opcionesTrends(V), V.M);
+      textosTrends(V);
       tabla.poner(V);
       videosSec.poner(V);
       comparacionSec.poner(V);

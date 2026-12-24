@@ -22,7 +22,6 @@ Horas: t_utc es la hora de la medición en UTC; hora_santiago y dia_santiago, la
 (el lanzamiento fue a las 00:00 de Santiago y los días del análisis se cortan a esa hora).
 """
 import csv
-from collections import defaultdict
 import io
 import sys
 from datetime import datetime, timezone
@@ -30,7 +29,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import informe
-from generar_web import (DATOS, RAIZ, hora_de_medicion, horas_trends, kick_desde_ranking, leer_filtro,
+from generar_web import (DATOS, RAIZ, hora_de_medicion, horas_trends, kick_desde_ranking, leer_filtro, trends_encadenado,
                          leer_mediciones, pasa_filtro, videos_conocidos)
 
 SALIDA = RAIZ / "analisis" / "tabla_horas.csv"
@@ -91,49 +90,6 @@ def estados(medidas):
                 e[f] = "no tocaba"
         salida.append(e)
     return salida
-
-
-TRENDS_MINIMO_COMUN = 6   # horas en común que hacen falta para enlazar una medición con las anteriores
-
-
-def trends_encadenado(medidas):
-    """Google Trends en UNA sola escala (Bruno eligió encadenar, 2026-12-03). Cada medición viene
-    de 0 a 100, donde 100 es lo más alto de SU ventana (24 h hasta el 16 nov; 7 días después), así
-    que un 100 de hoy no es un 100 del lanzamiento. Las mediciones seguidas comparten casi todas sus
-    horas: con esas horas en común se calcula cuánto vale la escala de cada medición en la de las
-    anteriores (suma de las anteriores / suma de la nueva) y se pasa todo a la primera. Cada hora
-    queda con el promedio de todas las mediciones que la traen y, al final, la más alta = 100.
-    Es una ESTIMACIÓN. Comprobada el 3 dic contra la serie diaria de 3 meses de la 6.1 (una sola
-    consulta, una sola escala): del 10 al 20 nov difiere 0 a 2 puntos, salvo el 18 nov (71 contra
-    79). Después del 21 nov no hay con qué compararla.
-    Devuelve ({hora: interés 0-100}, mediciones que no se pudieron enlazar)."""
-    suma, n = defaultdict(float), defaultdict(int)
-    sueltas = 0
-    for m in medidas:
-        tr = m.get("trends")
-        if not isinstance(tr, dict) or "error" in tr:
-            continue
-        pts = {p["t"]: p["interes"] for p in tr.get("puntos", [])
-               if not p.get("parcial") and isinstance(p.get("interes"), int)}
-        if not pts:
-            continue
-        if n:
-            comun = [h for h in pts if n[h]]
-            antes, ahora = sum(suma[h] / n[h] for h in comun), sum(pts[h] for h in comun)
-            if len(comun) < TRENDS_MINIMO_COMUN or ahora == 0:
-                sueltas += 1
-                continue
-            factor = antes / ahora
-        else:
-            factor = 1.0
-        for h, v in pts.items():
-            suma[h] += v * factor
-            n[h] += 1
-    serie = {h: suma[h] / n[h] for h in suma if n[h]}
-    if not serie:
-        return {}, sueltas
-    alto = max(serie.values()) or 1
-    return {h: 100 * v / alto for h, v in serie.items()}, sueltas
 
 
 def visitas_de(m):

@@ -12,15 +12,14 @@
 
 ## Dónde quedamos
 
-*(2026-12-22. Proyecto en pausa. **Fase 11** de `PLAN.md`: 11.1 hecha; crítica de la 11.2 hecha,
-sin cambios en la página.)*
+*(2026-12-23. Proyecto en pausa. **Fase 11** de `PLAN.md`: 11.1 hecha; 11.2 en marcha.)*
 
-- **Siguiente paso:** Bruno elige qué arreglar de la crítica de la 11.2 (26/40). Lo que se vea va
-  con opciones y capturas.
-  1. **Trends engaña (P0):** la página marca 100 el 22 nov, 25 nov, 5 y 13 dic; la serie
-     `trends_encadenado` del análisis da 74, 50, 40 y 33 (días de Santiago). Opciones del 1 y
-     el 2 mostradas a Bruno el 23 dic; falta que elija.
-  2. Textos que suenan a "en vivo" con la recolección en pausa.
+- **Siguiente paso:** Bruno elige qué sigue de la crítica de la 11.2 (26/40): puntos 3, 4 o 5. Lo
+  que se vea va con opciones y capturas.
+  1. **Hecho (23 dic):** Trends en una sola escala, una barra por día (opción C). Al rebobinar sigue
+     la línea por hora con la escala de ese momento.
+  2. **Hecho (23 dic):** "Medición terminada" (opción A) y textos en pasado. Sale solo de `activo`
+     en `recolector/interruptor.json`: si se enciende, vuelven los de antes.
   3. Capítulos para ordenar la página; ahí entra el análisis (4.3).
   4. Contraste bajo en botones y textos (sobre todo en "Miami 2026").
   5. Retoques: líneas partidas, rejillas cojas, muros de explicación, menú, móvil.
@@ -60,6 +59,7 @@ sin cambios en la página.)*
 
 ## Últimos cambios
 
+- 2026-12-23: Trends por día en una sola escala y página en modo "medición terminada".
 - 2026-12-22: grafo de Graphify releído entero con IA (forzado con permiso de Bruno). Queda a
   medias el Excel convertido: otro `--update` con IA lo relee (unos 300.000 tokens).
 - 2026-12-22: skill `cerrar-chat` para pasar el trabajo a otro chat, aviso al abrir el chat y `AGENTS.md`.

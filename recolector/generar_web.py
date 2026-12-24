@@ -31,9 +31,10 @@ import json
 import os
 import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import marcas   # recolector/marcas.py: marcas de videos de Bruno (Fase 10)
 
@@ -41,9 +42,11 @@ RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "datos"
 SALIDA = RAIZ / "web" / "datos.js"
 DIAS = RAIZ / "web" / "dias"
+SANTIAGO = ZoneInfo("America/Santiago")
 VERSION = RAIZ / "web" / "version.json"
 EXTRA = RAIZ / "web" / "videos-extra.js"   # selector del visitante (10.4): se carga solo si hace falta
 ALBUM = RAIZ / "web" / "album"
+INTERRUPTOR = RAIZ / "recolector" / "interruptor.json"
 # Álbum de momentos (tarea 7.7): Bruno sube capturas a web/album/ con nombres como
 # "2026-11-19 02-10 Se caen los servidores.jpg" (hora de Santiago). El nombre es todo lo que
 # hace falta: la página toma de ahí la hora y el texto.
@@ -283,6 +286,68 @@ def horas_trends(medidas):
     return horas
 
 
+TRENDS_MINIMO_COMUN = 6   # horas en común que hacen falta para enlazar una medición con las anteriores
+
+
+def trends_encadenado(medidas):
+    """Google Trends en UNA sola escala (Bruno eligió encadenar, 2026-12-03). Cada medición viene
+    de 0 a 100, donde 100 es lo más alto de SU ventana (24 h hasta el 16 nov; 7 días después), así
+    que un 100 de hoy no es un 100 del lanzamiento. Las mediciones seguidas comparten casi todas sus
+    horas: con esas horas en común se calcula cuánto vale la escala de cada medición en la de las
+    anteriores (suma de las anteriores / suma de la nueva) y se pasa todo a la primera. Cada hora
+    queda con el promedio de todas las mediciones que la traen y, al final, la más alta = 100.
+    Es una ESTIMACIÓN. Comprobada el 3 dic contra la serie diaria de 3 meses de la 6.1 (una sola
+    consulta, una sola escala): del 10 al 20 nov difiere 0 a 2 puntos, salvo el 18 nov (71 contra
+    79). Después del 21 nov no hay con qué compararla.
+    Devuelve ({hora: interés 0-100}, mediciones que no se pudieron enlazar)."""
+    suma, n = defaultdict(float), defaultdict(int)
+    sueltas = 0
+    for m in medidas:
+        tr = m.get("trends")
+        if not isinstance(tr, dict) or "error" in tr:
+            continue
+        pts = {p["t"]: p["interes"] for p in tr.get("puntos", [])
+               if not p.get("parcial") and isinstance(p.get("interes"), int)}
+        if not pts:
+            continue
+        if n:
+            comun = [h for h in pts if n[h]]
+            antes, ahora = sum(suma[h] / n[h] for h in comun), sum(pts[h] for h in comun)
+            if len(comun) < TRENDS_MINIMO_COMUN or ahora == 0:
+                sueltas += 1
+                continue
+            factor = antes / ahora
+        else:
+            factor = 1.0
+        for h, v in pts.items():
+            suma[h] += v * factor
+            n[h] += 1
+    serie = {h: suma[h] / n[h] for h in suma if n[h]}
+    if not serie:
+        return {}, sueltas
+    alto = max(serie.values()) or 1
+    return {h: 100 * v / alto for h, v in serie.items()}, sueltas
+
+
+def trends_por_dia(cadena):
+    """Trends en una sola escala, por día de Santiago: [día, máximo, promedio, horas con dato]. Es lo
+    que muestra la página (opción C de Bruno, 2026-12-23): hora por hora con la escala de cada
+    medición, el 100 se repetía todas las semanas y parecía que el interés nunca bajó."""
+    dias = defaultdict(list)
+    for t, v in cadena.items():
+        d = datetime.strptime(t, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        dias[d.astimezone(SANTIAGO).strftime("%Y-%m-%d")].append(v)
+    return [[k, round(max(v)), round(sum(v) / len(v)), len(v)] for k, v in sorted(dias.items())]
+
+
+def medicion_cerrada():
+    """¿Está apagado el recolector? Entonces la página dice "Medición terminada" y no "en curso"."""
+    try:
+        return json.loads(INTERRUPTOR.read_text(encoding="utf-8")).get("activo") is False
+    except (OSError, ValueError):
+        return False
+
+
 def hora_de_medicion(t):
     """La última hora completa en el momento de una medición (la hora en curso viene a medias)."""
     d = datetime.strptime(t, "%Y-%m-%dT%H:%M:%SZ").replace(minute=0, second=0, tzinfo=timezone.utc)
@@ -456,6 +521,8 @@ def convertir(medidas, marcados=None, rescatados=None, extra=False):
     noticias.sort(key=lambda n: n["t"])
     trends_horas = (serie_trends(horas, hora_de_medicion(medidas[0]["t"]), hora_de_medicion(medidas[-1]["t"]))
                     if medidas else [])
+    cadena, _ = trends_encadenado(medidas)
+    pico = max(cadena, key=cadena.get) if cadena else None
     # Tarea 9.10: foto de perfil de cada canal de Kick (la más reciente). Un solo diccionario en vez de una
     # foto por medición: pesa poco y las mediciones del 16 nov, que no la guardaron, también la usan.
     fotos_kick = {}
@@ -463,7 +530,8 @@ def convertir(medidas, marcados=None, rescatados=None, extra=False):
         for c in (m.get("kick") or {}).get("canales") or []:
             if str(c.get("foto") or "").startswith("https://files.kick.com/"):
                 fotos_kick[c["canal"]] = c["foto"]
-    return {"mediciones": mediciones, "fotos_kick": fotos_kick, "trends_horas": trends_horas, "youtube": youtube, "youtube_es": youtube_es, "noticias": noticias,
+    return {"mediciones": mediciones, "fotos_kick": fotos_kick, "trends_horas": trends_horas,
+            "trends_dias": trends_por_dia({t: v for t, v in cadena.items() if t >= trends_horas[0][0]}) if trends_horas else [], "trends_pico": pico, "youtube": youtube, "youtube_es": youtube_es, "noticias": noticias,
             "records_youtube": records_youtube, **({"_extra": resultado_extra, "_filtro": filtro} if extra else {}),
             "comparacion": comparacion,
             "trailers": sorted(trailers.values(), key=lambda v: v.get("publicado") or "")}   # todos: la página los muestra por páginas (Bruno, 2026-11-13)
@@ -811,6 +879,9 @@ def comprobar(d, medidas):
         abortar("la serie por hora de Trends está desordenada o repetida")
     if any(v is not None and not (0 <= v <= 100) for _, v in th):
         abortar("la serie por hora de Trends tiene un interés fuera de 0-100")
+    td = d["trends_dias"]
+    if [x[0] for x in td] != sorted({x[0] for x in td}) or any(not (0 <= x[2] <= x[1] <= 100) for x in td):
+        abortar("la serie por día de Trends no cuadra")
     for tipo, h in d["records_youtube"].items():
         if any(a["visitas"] >= b["visitas"] or a["t"] > b["t"] for a, b in zip(h, h[1:])):
             abortar(f"el récord de {tipo} de YouTube no sube en orden de tiempo")
@@ -887,6 +958,7 @@ def main():
     d["album"] = leer_album()
     d["trends_extra"] = leer_trends_extra(carpeta)
     d["generado"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    d["cerrada"] = medicion_cerrada()
     d["eventos"] = []   # los eventos a mano están en web/eventos.js
     texto = ("/* DATOS REALES generados por recolector/generar_web.py a partir de datos/.\n"
              "   No editar a mano: se rehace entero cada vez. No se sube a git. */\n"

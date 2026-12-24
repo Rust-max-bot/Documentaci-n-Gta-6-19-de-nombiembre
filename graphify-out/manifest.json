@@ -18,10 +18,10 @@
     "semantic_hash": "0156520748f008936b33c1fb36860a8c"
   },
   "web/app.js": {
-    "mtime": 1797974416.0621865,
-    "seen": 1797988059.0361147,
-    "ast_hash": "4f49211db5ba2c33bd3c4619be3111fb",
-    "semantic_hash": "4f49211db5ba2c33bd3c4619be3111fb"
+    "mtime": 1798076291.2828195,
+    "seen": 1798076758.1961777,
+    "ast_hash": "b3a7466f7aa1343c200c4a7adb457325",
+    "semantic_hash": ""
   },
   "web/datos-ejemplo.js": {
     "mtime": 1794950978.116167,
@@ -48,10 +48,10 @@
     "semantic_hash": "bd75ef7f367d9497d114564a9ea4c2fa"
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1797987641.0017843,
-    "seen": 1797988059.036131,
-    "ast_hash": "916279a8471682bf418b511ca017a820",
-    "semantic_hash": "916279a8471682bf418b511ca017a820"
+    "mtime": 1798076752.7210033,
+    "seen": 1798076758.1962054,
+    "ast_hash": "848fb9c8bb01cb7b0feca907690a0b79",
+    "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
     "mtime": 1794502795.611712,
@@ -60,22 +60,22 @@
     "semantic_hash": "2a2c4cde2661dd996dd88b87727fea0d"
   },
   "PLAN.md": {
-    "mtime": 1797987641.0027819,
-    "seen": 1797988059.036135,
-    "ast_hash": "41c002be1ee65f542dabf657f13609dc",
-    "semantic_hash": "41c002be1ee65f542dabf657f13609dc"
+    "mtime": 1798076752.7224922,
+    "seen": 1798076758.1962118,
+    "ast_hash": "66c5b8d1bf539cea101fae8b43f0c237",
+    "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795195678.3441815,
-    "seen": 1797988059.0361362,
-    "ast_hash": "4d83b90ef05320634a99b477ebc23e27",
-    "semantic_hash": "4d83b90ef05320634a99b477ebc23e27"
+    "mtime": 1798076752.7224922,
+    "seen": 1798076758.1962135,
+    "ast_hash": "adc95ff799b9c139d67fd1f1887d292e",
+    "semantic_hash": ""
   },
   "web/index.html": {
-    "mtime": 1796312066.7432418,
-    "seen": 1797988059.0361629,
-    "ast_hash": "ae596385f2ab527f12a3c3ad49389c06",
-    "semantic_hash": "ae596385f2ab527f12a3c3ad49389c06"
+    "mtime": 1798075405.1553822,
+    "seen": 1798076758.1962526,
+    "ast_hash": "324373f2990d4aba4b43471ef239bfa4",
+    "semantic_hash": ""
   },
   ".github/workflows/probar-fuentes.yml": {
     "mtime": 1795010957.4596868,
@@ -138,10 +138,10 @@
     "semantic_hash": "3dcc3e9fa990fedd0499eaa18e5f92d7"
   },
   "recolector/generar_web.py": {
-    "mtime": 1797974416.0621865,
-    "seen": 1797988059.035972,
-    "ast_hash": "0bb27f5e2e8a47f80c8570007c0289dc",
-    "semantic_hash": "0bb27f5e2e8a47f80c8570007c0289dc"
+    "mtime": 1798076268.504034,
+    "seen": 1798076758.196146,
+    "ast_hash": "dd571a41be4b7ebab1e4f933c01476a5",
+    "semantic_hash": ""
   },
   "despertador/worker.js": {
     "mtime": 1794856242.9934082,
@@ -456,10 +456,10 @@
     "semantic_hash": "7910c0ea2cc4efa6b8a1f78e5059b18c"
   },
   "pruebas/probar_saltos.py": {
-    "mtime": 1795299981.6069467,
-    "seen": 1797988059.0359652,
-    "ast_hash": "b59ba204b37488c748539b8f495cc292",
-    "semantic_hash": "b59ba204b37488c748539b8f495cc292"
+    "mtime": 1798076291.284325,
+    "seen": 1798076758.1961203,
+    "ast_hash": "bc543db4400e56406ea19b9e9fea5d2b",
+    "semantic_hash": ""
   },
   "pruebas/probar_rebobinar.py": {
     "mtime": 1795364036.256052,
@@ -510,16 +510,16 @@
     "semantic_hash": "f4787f727f67aa15370db031d994d8bb"
   },
   "web/estilos.css": {
-    "mtime": 1795285498.362435,
-    "seen": 1797988059.036118,
-    "ast_hash": "94b0530f486304caa80a1b6a5b5b61bb",
-    "semantic_hash": "94b0530f486304caa80a1b6a5b5b61bb"
+    "mtime": 1798076268.5060408,
+    "seen": 1798076758.1961846,
+    "ast_hash": "25229f2d203113d91fc93c1dfe1c9d17",
+    "semantic_hash": ""
   },
   "recolector/analizar.py": {
-    "mtime": 1796315105.1942103,
-    "seen": 1797988059.0359676,
-    "ast_hash": "358d32b4aa68a9b907f185e300b7c8f6",
-    "semantic_hash": "358d32b4aa68a9b907f185e300b7c8f6"
+    "mtime": 1798075412.1345406,
+    "seen": 1798076758.1961265,
+    "ast_hash": "1797b139a72f2debad1494e965ba2110",
+    "semantic_hash": ""
   },
   "recolector/informe.py": {
     "mtime": 1797964211.9696078,
@@ -528,8 +528,8 @@
     "semantic_hash": "3cf96318d72076c227ba172ffd6a5f27"
   },
   "analisis/INFORME.md": {
-    "mtime": 1797964211.9686086,
-    "seen": 1797988059.036137,
+    "mtime": 1798075417.1700003,
+    "seen": 1798076758.1962152,
     "ast_hash": "31711e7ccb6ee62f5a9dcaaefdf733a1",
     "semantic_hash": "31711e7ccb6ee62f5a9dcaaefdf733a1"
   },

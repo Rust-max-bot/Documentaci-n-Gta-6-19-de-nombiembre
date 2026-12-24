@@ -50,7 +50,8 @@ la página están en hora de Santiago de Chile.
 - **Cuenta regresiva** hasta la medianoche del 19 nov en Nueva Zelanda, Chile o Miami (con
   botones para elegir). Al llegar la hora cero hay fuegos artificiales y reflectores; ya
   pasada, cuenta el tiempo desde que salió el juego.
-- **Fichas** con el máximo de espectadores en Twitch, el máximo en Google Trends y cuántas
+- **Fichas** con el máximo de espectadores en Twitch, en cuántos días bajó a la mitad
+  el interés en Google y cuántas
   mediciones hay guardadas.
 - **Logros y récords**: lo más alto que se ha medido (espectadores en Twitch y Kick,
   directos, videos, Shorts y titulares) y las visitas de los 7 tráilers oficiales de GTA VI.
@@ -58,7 +59,8 @@ la página están en hora de Santiago de Chile.
   cero de cada lugar, caídas de servidores) y eventos anotados a mano en `web/eventos.js`.
 - **Resumen del día**: una tarjeta por día con lo más importante, que se puede descargar como
   imagen cuadrada para compartir.
-- **Gráficos** de espectadores en Twitch y Kick y de interés en Google Trends. Tres rayas
+- **Gráficos** de espectadores en Twitch y Kick (por hora) y de interés en Google
+  (una barra por día, en una sola escala estimada). En el primero, tres rayas
   punteadas marcan la medianoche del 19 nov en Nueva Zelanda, Chile y Miami, porque el juego
   salió a esa hora en cada país.
 - **¿Se cayeron los servidores?**: estado de PlayStation Network y de la red de Xbox.

@@ -374,6 +374,11 @@ h2 { margin: 0 0 6px; font-family: var(--f-sub); font-weight: 700; font-size: cl
 .linea .vacio { display: block; color: var(--tenue); }
 
 /* Gráficos */
+.tr-titular { margin: 0 0 8px; font: 700 clamp(20px, 2.2vw, 27px)/1.25 var(--f-texto); text-wrap: balance; }
+.tr-max { fill: color-mix(in srgb, var(--a2) 38%, transparent); }
+.tr-prom { fill: var(--a2); }
+.c.tr-lm { background: color-mix(in srgb, var(--a2) 38%, transparent); }
+.c.tr-lp { background: var(--a2); }
 .grafico { position: relative; }
 .grafico svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }  /* deslizar de lado recorre el gráfico */
 .grafico .eje text { fill: var(--tenue); font: 600 12px var(--f-texto); font-variant-numeric: tabular-nums; }
@@ -887,6 +892,9 @@ td a:hover, td a:focus-visible { color: var(--a1); text-decoration-color: var(--
 @media (prefers-reduced-motion: reduce) { .aviso-lanz.entra, .aviso-lanz.flota.baja, .aviso-lanz-icono::after { animation: none !important; } }
 .en-vivo { margin: 0 0 12px; text-align: center; font-size: 13px; font-weight: 700; letter-spacing: .06em; }
 .en-vivo span, .en-vivo button { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: var(--panel); box-shadow: var(--sombra); color: var(--texto); font: inherit; letter-spacing: inherit; border: 0; }
+.en-vivo .cerrada { text-wrap: balance; }
+.en-vivo .cerrada i { background: var(--tenue); }
+.en-vivo .cerrada i::after { display: none; }
 .en-vivo button { cursor: pointer; outline: 2px solid var(--a1); }
 .en-vivo i { position: relative; width: 8px; height: 8px; border-radius: 50%; background: #2bd96b; }
 /* El latido es un anillo que crece y se desvanece (transform y opacity: solo lo mueve la tarjeta gráfica).
