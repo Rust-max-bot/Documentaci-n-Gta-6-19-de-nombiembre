@@ -37,10 +37,9 @@ marcha. Todo guardado y publicado; nada a medias.)*
   trae de vuelta el video marcado) y `probar_marcas.py` (2 fallas: "sin marcas, sale en…").
   `probar_pagina.py` falla solo por la miniatura del Short `TjY5HC52pBU` (404 en YouTube; se
   podría marcar en el panel de videos).
-- **Sin respuesta de Bruno:** añadir a `CLAUDE.md` «en Windows, correr Python con `-X utf8`» (sin
-  eso, con `-I` falla al imprimir flechas o emojis) y sacar del grafo el Excel convertido.
+- **Sin respuesta de Bruno:** sacar del grafo el Excel convertido.
 - **Visto:** en el PC está Graphify 0.9.132 (`CLAUDE.md` dice 0.9.111) y en Git Bash `python` abre
-  3.14 (dice 3.15). `CLAUDE.md` no se cambió.
+  3.14 (dice 3.15). Esas versiones no se cambiaron en `CLAUDE.md`.
 - `cerrar-chat` no se ha probado con otra IA.
 - **Recolección en pausa:** `activo: false` en `recolector/interruptor.json` y despertador de
   Cloudflare sin horarios. Cómo encenderlo: arriba de `despertador/LEEME.md`.

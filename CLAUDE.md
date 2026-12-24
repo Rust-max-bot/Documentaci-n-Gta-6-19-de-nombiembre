@@ -201,6 +201,8 @@ permiso para llenarlos: solo dice cuándo archivar.
   (`%USERPROFILE%\AppData\Local\Programs\Python\Python314\`), porque con 3.15 no se puede
   compilar: **no desinstalar Python 3.14.** Su carpeta `Scripts` está en el PATH del usuario,
   por eso `graphify` funciona por su nombre.
+- **En Windows, correr Python con `-X utf8`** (`python -X utf8 archivo.py`): sin eso puede fallar
+  al imprimir flechas o emojis (`UnicodeEncodeError`). Con `-I`, `PYTHONIOENCODING` no sirve.
 - **Graphify:** paquete `graphifyy` 0.9.111 de PyPI (repositorio oficial
   `Graphify-Labs/graphify`). En la nube, instalarlo si falta: `pip install graphifyy==0.9.111`.
 - **`gh`** (GitHub CLI) está en el PATH (`C:\Program Files\GitHub CLI\gh.exe`).
