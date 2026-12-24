@@ -18,7 +18,8 @@ sin cambios en la página.)*
 - **Siguiente paso:** Bruno elige qué arreglar de la crítica de la 11.2 (26/40). Lo que se vea va
   con opciones y capturas.
   1. **Trends engaña (P0):** la página marca 100 el 22 nov, 25 nov, 5 y 13 dic; la serie
-     `trends_encadenado` del análisis da 78, 55, 38 y 34.
+     `trends_encadenado` del análisis da 74, 50, 40 y 33 (días de Santiago). Opciones del 1 y
+     el 2 mostradas a Bruno el 23 dic; falta que elija.
   2. Textos que suenan a "en vivo" con la recolección en pausa.
   3. Capítulos para ordenar la página; ahí entra el análisis (4.3).
   4. Contraste bajo en botones y textos (sobre todo en "Miami 2026").
