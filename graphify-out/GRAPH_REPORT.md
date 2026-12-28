@@ -1,7 +1,7 @@
 # Graph Report - Documentación Gta 6  (2026-12-28)
 
 ## Corpus Check
-- 96 files · ~460,532 words
+- 96 files · ~460,653 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 45 file(s) not represented in the graph (top: .jsonl 39, (none) 3, .bat 2)
 - WARNING: 45 of 146 files seen (31%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
@@ -12,7 +12,7 @@
 - Token cost: 1,262,837 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `344198b1`
+- Built from commit: `9e710885`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -137,26 +137,26 @@
 ## God Nodes (most connected - your core abstractions)
 1. `web/index.html (página del recuerdo)` - 28 edges
 2. `Hoteles` - 26 edges
-3. `pintar()` - 25 edges
-4. `dia()` - 25 edges
+3. `dia()` - 25 edges
+4. `pintar()` - 25 edges
 5. `Decisiones vigentes` - 22 edges
 6. `pintarRecords()` - 21 edges
 7. `convertir()` - 20 edges
-8. `Dibujo` - 19 edges
-9. `abrir()` - 19 edges
-10. `limpio()` - 19 edges
+8. `limpio()` - 19 edges
+9. `Dibujo` - 19 edges
+10. `abrir()` - 19 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Fase 1 — Recolector funcionando (lo más importante)` --references--> `compacto()`  [INFERRED]
-  historial/PLAN_DE_TRABAJO_2026-11-13.md → web/app.js
 - `Pendiente` --references--> `partes()`  [INFERRED]
   historial/ESTADO_2026-11-17.md → web/app.js
+- `Fase 1 — Recolector funcionando (lo más importante)` --references--> `compacto()`  [INFERRED]
+  historial/PLAN_DE_TRABAJO_2026-11-13.md → web/app.js
 - `Partes (cada una termina usable y verificada, nunca a medias)` --references--> `pasa_filtro()`  [INFERRED]
   PANEL_VIDEOS.md → recolector/generar_web.py
-- `Dónde quedamos` --references--> `cifra()`  [INFERRED]
-  historial/ESTADO_2026-12-22.md → web/app.js
-- `Diseño de la página` --references--> `limpio()`  [INFERRED]
-  historial/PLAN_2026-11-16.md → web/app.js
+- `Antes o justo después del lanzamiento` --references--> `gota()`  [INFERRED]
+  historial/PLAN_2026-11-17-2.md → web/app.js
+- `Antes o justo después del lanzamiento` --references--> `gota()`  [INFERRED]
+  historial/PLAN_2026-11-17.md → web/app.js
 
 ## Import Cycles
 - None detected.
@@ -621,7 +621,7 @@ Nodes (5): Después del lanzamiento, Fase 10 — Panel de control de videos, Fas
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Plan del proyecto (PLAN.md)` connect `Plan vigente: análisis y espectadores` to `Informe y Excel (código)`, `Decisiones vigentes y despertador`, `Carga de la página`, `Trabajo en la nube`, `Animaciones`, `Fase 11 e Impeccable`, `Riesgos vigentes`, `Cápsula del tiempo`?**
-  _High betweenness centrality (0.103) - this node is a cross-community bridge._
+  _High betweenness centrality (0.114) - this node is a cross-community bridge._
 - **What connects `Idea futura: Gemini para sugerir marcas`, `Rescatar videos descartados`, `Las marcas también filtran Tendencias; los tráilers no` to the rest of the system?**
   _153 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Dibujo de la portada` be split into smaller, more focused modules?**
@@ -630,7 +630,7 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.087) - this node is a cross-community bridge._
 - **Should `Panel de videos y publicación` be split into smaller, more focused modules?**
   _Cohesion score 0.05070422535211268 - nodes in this community are weakly interconnected._
-- **Why does `Instrucciones para Claude (CLAUDE.md)` connect `Reglas para Claude y guardado` to `Plan vigente: análisis y espectadores`, `Para cualquier IA que trabaje en este proyecto`, `Prueba del rebobinado`, `Trabajo en la nube`, `Reglas de los datos`, `Fase 11 e Impeccable`, `Claves de Twitch y YouTube`, `Preparar la nube`, `Reglas de GitHub`, `Línea de estado git`?**
-  _High betweenness centrality (0.071) - this node is a cross-community bridge._
+- **Why does `limpio()` connect `Récords y cifras en página` to `Página: app.js principal`, `Dibujos y cuadros animados`, `Fuentes: Google Trends`, `pintar`, `poner`?**
+  _High betweenness centrality (0.073) - this node is a cross-community bridge._
 - **Should `Excel: hojas y datos` be split into smaller, more focused modules?**
   _Cohesion score 0.07003367003367003 - nodes in this community are weakly interconnected._

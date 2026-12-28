@@ -208,7 +208,14 @@
   function enlace(url, texto) {
     return /^https?:\/\//.test(url || "") ? '<a href="' + limpio(url) + '" target="_blank" rel="noopener noreferrer">' + texto + "</a>" : texto;
   }
-  function urlVideo(id) { return /^[\w-]{6,20}$/.test(id || "") ? "https://www.youtube.com/watch?v=" + id : ""; }
+  // Videos que ya no se pueden ver en YouTube (revisado el 2026-12-28, los 380 códigos de la página).
+  // Se quedan con sus cifras, que son parte del recuerdo, pero sin enlace ni miniatura (darían error).
+  var NO_DISPONIBLES = {
+    TjY5HC52pBU: 1,   // Short de Didi Peel: YouTube cerró la cuenta (lo avisó Bruno)
+    Cjc_JRuutaw: 1,   // borrado; solo sale en las tendencias al rebobinar
+    v5PtTX3KUEU: 1    // ahora es privado; solo sale al rebobinar
+  };
+  function urlVideo(id) { return /^[\w-]{6,20}$/.test(id || "") && !NO_DISPONIBLES[id] ? "https://www.youtube.com/watch?v=" + id : ""; }
   /* Foto de perfil del canal de Twitch (se guarda desde el 13 nov; las mediciones de antes no
      la tienen y muestran un círculo vacío para que los nombres queden alineados). */
   function foto(url) {
@@ -1302,7 +1309,7 @@
       return fs.map(function (f) {
         var url = urlVideo(f.v.id);
         // Solo miniaturas de YouTube; la imagen repite el enlace del título, así que no recibe foco.
-        var foto = /^https:\/\/i\.ytimg\.com\//.test(f.v.miniatura || "")
+        var foto = NO_DISPONIBLES[f.v.id] ? '<div class="foto foto-no"><span>Ya no está en YouTube</span></div>' : /^https:\/\/i\.ytimg\.com\//.test(f.v.miniatura || "")
           ? (url ? '<a class="foto" href="' + limpio(url) + '" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">' : '<div class="foto">') +
             '<img src="' + limpio(f.v.miniatura) + '" alt="" loading="lazy" width="320" height="180">' + (url ? "</a>" : "</div>")
           : "";

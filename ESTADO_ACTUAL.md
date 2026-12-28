@@ -33,8 +33,8 @@ medias.)*
   `PRODUCT.md` ni `DESIGN.md`; no crearlos sin que lo pida.
 - **Pruebas que ya fallaban antes de la 11.2, sin arreglar:** `probar_selector.py` ("Desde cero" no
   trae de vuelta el video marcado) y `probar_marcas.py` (2 fallas: "sin marcas, sale en…").
-  `probar_pagina.py` falla solo por la miniatura del Short `TjY5HC52pBU` (404 en YouTube; se
-  podría marcar en el panel de videos).
+- **Videos que ya no están en YouTube** (28 dic): lista `NO_DISPONIBLES` en `web/app.js`. Se quedan
+  con sus cifras, sin enlace ni miniatura. Si otra miniatura da 404, sumar su código ahí.
 - **Sin respuesta de Bruno:** sacar del grafo el Excel convertido.
 - **Visto:** en el PC está Graphify 0.9.132 (`CLAUDE.md` dice 0.9.111) y en Git Bash `python` abre
   3.14 (dice 3.15). Esas versiones no se cambiaron en `CLAUDE.md`.

@@ -18,9 +18,9 @@
     "semantic_hash": "0156520748f008936b33c1fb36860a8c"
   },
   "web/app.js": {
-    "mtime": 1798494303.8454883,
-    "seen": 1798494790.59525,
-    "ast_hash": "4c4c233ff6ede3f21fe40ebbfa897194",
+    "mtime": 1798500553.708968,
+    "seen": 1798500721.9524446,
+    "ast_hash": "9df3a981b76678dbef93d8d87097c8f1",
     "semantic_hash": ""
   },
   "web/datos-ejemplo.js": {
@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1798494778.338874,
-    "seen": 1798494790.5952716,
-    "ast_hash": "95d494cc846bc84082046f9baedf1fe7",
+    "mtime": 1798500719.3671155,
+    "seen": 1798500721.9524767,
+    "ast_hash": "53d52e1d066c2a233bce2064197d51cf",
     "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
@@ -510,9 +510,9 @@
     "semantic_hash": "f4787f727f67aa15370db031d994d8bb"
   },
   "web/estilos.css": {
-    "mtime": 1798495286.1425047,
-    "seen": 1798496035.7231903,
-    "ast_hash": "813e7d80f9fbf5584d8d2d03894d7ae2",
+    "mtime": 1798500553.7099683,
+    "seen": 1798500721.9524539,
+    "ast_hash": "1c825ae39d5100e9592adcd46f3e63a5",
     "semantic_hash": ""
   },
   "recolector/analizar.py": {
