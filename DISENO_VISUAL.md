@@ -142,6 +142,12 @@ luna. Los colores de cada franja son fijos: no cambian con Día / Atardecer / No
   confirmar con una fuente.
 - **Tamaño fijo:** los edificios no se estiran con la ventana; entran más o menos.
 
+### 4d. "Cómo se midió" (2026-12-28, opción A de Bruno)
+
+Cada explicación deja una frase o dos a la vista y el detalle plegado debajo, antes del gráfico
+(`<details class="medir">`). Está en Twitch y Kick, récords, servidores, Doomsday, "¿Qué tan grande
+es GTA 6?" y "GTA frente a lo más visto". En `web/app.js` lo arma `medir()`.
+
 ### Animaciones al cambiar de día y al abrir listas (2026-11-17, opciones A de Bruno)
 
 - **Cambiar de día** (Resumen del día y tabla de Twitch y Kick): el contenido entra deslizando desde el lado del día elegido, casi todo junto; las dos filas de una medición (Twitch y Kick) entran a la vez.

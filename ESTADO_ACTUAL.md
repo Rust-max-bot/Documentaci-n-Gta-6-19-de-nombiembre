@@ -23,9 +23,10 @@ medias.)*
 - **De la crítica (26/40), hecho el 23 dic:** 1 Trends (barras por día; al rebobinar sigue la línea
   por hora), 2 "Medición terminada" (sale de `activo` en `recolector/interruptor.json`), 4 contraste
   (`--t1`, `--t2`, `--t3`, `--t-ok` y `--boton` en `web/estilos.css`) y parte del 5.
+- **Explicaciones cortas, hecho el 28 dic:** una frase o dos a la vista y el resto en "Cómo se midió",
+  debajo de la frase (opción A de Bruno), en seis secciones.
 - **Falta del 5:**
   - portada: en 1986 el lema cae sobre el sol; en el móvil el título pesa poco;
-  - explicaciones largas: una frase y el resto plegado en "Cómo se midió";
   - menú: marcar la sección actual y enlace que se pueda compartir (ya está agrupado por capítulos);
   - gráfico de Twitch en el móvil, que sale aplastado;
   - GTA VI en Twitch sale con 45,1 mil (100 directos) y 68.101 (total) a la misma hora.

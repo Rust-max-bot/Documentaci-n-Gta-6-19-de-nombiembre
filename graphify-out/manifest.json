@@ -18,9 +18,9 @@
     "semantic_hash": "0156520748f008936b33c1fb36860a8c"
   },
   "web/app.js": {
-    "mtime": 1798500553.708968,
-    "seen": 1798500721.9524446,
-    "ast_hash": "9df3a981b76678dbef93d8d87097c8f1",
+    "mtime": 1798500954.4297528,
+    "seen": 1798501566.7848396,
+    "ast_hash": "18f77c04098bb9299a2b13e0f1c02683",
     "semantic_hash": ""
   },
   "web/datos-ejemplo.js": {
@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1798500719.3671155,
-    "seen": 1798500721.9524767,
-    "ast_hash": "53d52e1d066c2a233bce2064197d51cf",
+    "mtime": 1798501564.1462748,
+    "seen": 1798501566.7848604,
+    "ast_hash": "3f28ee49454e16ec24ca537c233e5df0",
     "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": "2a2c4cde2661dd996dd88b87727fea0d"
   },
   "PLAN.md": {
-    "mtime": 1798494778.3398695,
-    "seen": 1798494790.595277,
-    "ast_hash": "5847ab0ddedc6bb109ccce9173ae10c0",
+    "mtime": 1798501564.1475835,
+    "seen": 1798501566.7848651,
+    "ast_hash": "8f3436aca18b0d1c78adfaae805cc5b6",
     "semantic_hash": ""
   },
   "README.md": {
@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "web/index.html": {
-    "mtime": 1798494303.9400125,
-    "seen": 1798494790.5953178,
-    "ast_hash": "3a475b3c502a66f44fd99fc4d48047f8",
+    "mtime": 1798500954.4305503,
+    "seen": 1798501566.7848947,
+    "ast_hash": "f277b0823d36bb8684fb64cba31b2f49",
     "semantic_hash": ""
   },
   ".github/workflows/probar-fuentes.yml": {
@@ -276,9 +276,9 @@
     "semantic_hash": "fee8cc4af9f9be4c037bc82681302e32"
   },
   "DISENO_VISUAL.md": {
-    "mtime": 1798494778.335858,
-    "seen": 1798494790.5952704,
-    "ast_hash": "b253d457c84c7217bf2cfe1c745d29aa",
+    "mtime": 1798501564.1485887,
+    "seen": 1798501566.7848594,
+    "ast_hash": "8de5b89cd2f3c56b6a1dd9019f4c7902",
     "semantic_hash": ""
   },
   "historial/PLAN_2026-11-16.md": {
@@ -510,9 +510,9 @@
     "semantic_hash": "f4787f727f67aa15370db031d994d8bb"
   },
   "web/estilos.css": {
-    "mtime": 1798500553.7099683,
-    "seen": 1798500721.9524539,
-    "ast_hash": "1c825ae39d5100e9592adcd46f3e63a5",
+    "mtime": 1798500954.4305503,
+    "seen": 1798501566.784845,
+    "ast_hash": "69670792296f77ce352775c3f39374d4",
     "semantic_hash": ""
   },
   "recolector/analizar.py": {

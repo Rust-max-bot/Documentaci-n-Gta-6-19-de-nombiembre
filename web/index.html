@@ -205,16 +205,8 @@
 
   <section class="bloque observar" id="seccion-twitch">
     <h2><svg class="ico" aria-hidden="true"><use href="#i-envivo"/></svg>Espectadores en Twitch y Kick</h2>
-    <p class="nota">Personas viendo transmisiones del juego en cada medición. Kick se mide desde el 16 de noviembre.
-      Los directos de YouTube no se cuentan: YouTube no agrupa los directos por juego como Twitch y
-      Kick, así que habría que buscarlos por palabras, con resultados incompletos y mezclados con
-      otros temas. Para no ensuciar las cifras, quedan fuera.
-      Las rayas punteadas marcan la medianoche del 19 de noviembre en Nueva Zelanda, Chile y Miami:
-      el juego se abrió a esa hora en cada país.
-      Hasta el 3 de diciembre, el programa leía solo una parte de los directos de Twitch, así que
-      esas cifras son un mínimo: pueden quedar algo por debajo de las reales (un 6 % en una
-      comparación con twitch.tv). Desde el 3 de diciembre se cuentan todos. En Kick, cuando una
-      medición quedó corta, se muestra el conteo completo de esa misma hora.</p>
+    <p class="nota">Cuánta gente veía GTA 6 a la vez en Twitch y en Kick. Las rayas punteadas marcan la medianoche del lanzamiento en Nueva Zelanda, Chile y Miami.</p>
+    <details class="medir"><summary>Cómo se midió</summary><p>Hasta el 3 de diciembre, el programa leía solo una parte de los directos de Twitch, así que esas cifras son un mínimo: pueden quedar algo por debajo de las reales (un 6 % en una comparación con twitch.tv). Desde el 3 de diciembre se cuentan todos.</p><p>Kick se mide desde el 16 de noviembre. Cuando una medición quedó corta, se muestra el conteo completo de esa misma hora.</p><p>Los directos de YouTube no se cuentan: YouTube no los agrupa por juego como Twitch y Kick, y buscarlos por palabras da resultados incompletos y mezclados con otros temas.</p><p>El juego se abrió a medianoche en cada país: por eso hay tres rayas.</p></details>
     <div class="grafico" id="g-twitch"></div>
   </section>
 
@@ -270,7 +262,8 @@
   <!-- Logros y récords (tarea 6.2, opción A "vitrina" de Bruno) -->
   <section class="bloque observar" id="records">
     <h2>Logros y récords</h2>
-    <p class="nota">Lo más alto que se ha medido. Se actualiza solo con cada medición. "¡Nuevo récord!" marca los que se batieron en las últimas 6 horas. Los titulares cuentan lo que entrega Google Noticias en cada medición (hasta 100), así que en horas muy movidas pueden quedarse cortos.</p>
+    <p class="nota">Lo más alto que se ha medido.</p>
+    <details class="medir"><summary>Cómo se midió</summary><p>«¡Nuevo récord!» marca los que se batieron en las últimas 6 horas.</p><p>Los titulares cuentan lo que entrega Google Noticias en cada medición (hasta 100), así que en horas muy movidas pueden quedarse cortos.</p></details>
     <ul class="rc-vitrina" id="records-vitrina"></ul>
     <h3 class="sub">Tráilers oficiales de GTA VI</h3>
     <ul class="rc-trailers" id="records-trailers"></ul>
@@ -308,7 +301,8 @@
 
   <section class="bloque observar" id="seccion-servidores">
     <h2><svg class="ico" aria-hidden="true"><use href="#i-servidor"/></svg>¿Se cayeron los servidores?</h2>
-    <p class="nota">Según las páginas oficiales de estado. Arriba, un cuadro por día (rojo si hubo algún problema); abajo, cada medición de las últimas 24 horas medidas. Rockstar se revisa a mano: cada punto es una revisión.</p>
+    <p class="nota">Un cuadro por día: rojo si hubo algún problema.</p>
+    <details class="medir"><summary>Cómo se midió</summary><p>Los datos salen de las páginas oficiales de estado. Debajo de los días está cada medición de las últimas 24 horas medidas.</p><p>Rockstar se revisa a mano: cada punto es una revisión.</p></details>
     <div id="servidores"></div>
     <p class="leyenda"><i class="c ok"></i> Funcionando <i class="c mal"></i> Con problemas <i class="c nd"></i> Sin dato</p>
   </section>

@@ -215,6 +215,8 @@
     Cjc_JRuutaw: 1,   // borrado; solo sale en las tendencias al rebobinar
     v5PtTX3KUEU: 1    // ahora es privado; solo sale al rebobinar
   };
+  // Explicación plegada: a la vista queda una frase; el detalle, al tocar "Cómo se midió" (11.2).
+  function medir(html) { return '<details class="medir"><summary>Cómo se midió</summary><p>' + html + "</p></details>"; }
   function urlVideo(id) { return /^[\w-]{6,20}$/.test(id || "") && !NO_DISPONIBLES[id] ? "https://www.youtube.com/watch?v=" + id : ""; }
   /* Foto de perfil del canal de Twitch (se guarda desde el 13 nov; las mediciones de antes no
      la tienen y muestran un círculo vacío para que los nombres queden alineados). */
@@ -1602,9 +1604,10 @@
       '<div class="dd-barra g"><b>' + maxG + '</b><i style="height:' + maxG + '%"></i></div>' +
       '<div class="dd-barra d"><b>' + maxD + '</b><i style="height:' + Math.max(maxD, 1.5) + '%"></i></div></div>' +
       '<div class="dd-nom"><span>GTA 6</span><span>Doomsday</span></div></div><div class="dd-hist"></div></div>' +
-      '<p class="dd-nota">Google Trends, todo el mundo. 100 = el punto con más búsquedas de cada consulta; Trends no dice cuántas fueron, y los números de las dos partes no se comparan entre sí. ' +
+      '<p class="dd-nota">Google Trends, todo el mundo. 100 = el punto con más búsquedas.</p>' +
+      medir("Las barras y la línea son dos consultas distintas: sus números no se comparan entre sí. Trends no dice cuántas búsquedas fueron. " +
       "Consulta del " + fecha(Date.parse(X.t_mensual || X.t) / 1000) + (X.tarea === "6.1" ? "" : " (previa)") +
-      (Date.parse(X.t_mensual || X.t) < Date.UTC(2026, 11, 18) ? "; Doomsday se estrena el 18 dic." : "; Doomsday se estrenó el 18 dic.") + "</p>";
+      (Date.parse(X.t_mensual || X.t) < Date.UTC(2026, 11, 18) ? "; Doomsday se estrena el 18 dic." : "; Doomsday se estrenó el 18 dic."));
     var hist = caja.querySelector(".dd-hist"), ancho = 0;
     function dibujar() {
       var W = Math.round(Math.min(600, Math.max(320, hist.clientWidth || 600)));
@@ -1677,8 +1680,8 @@
     var buscadas = (X.mas_buscadas || []).map(function (x) { return "<span>" + limpio(x) + "</span>"; }).join("");
     var leyenda = function (nombres) { return '<p class="t61-leyenda">' + nombres.map(function (n) { return '<span><i style="background:' + color(n) + '"></i>' + limpio(n) + "</span>"; }).join("") + "</p>"; };
 
-    $("trends61-nota").textContent = "Google Trends, todo el mundo, consulta del " + dia(Date.parse(X.t)) + (X.t_mensual ? " (el mes a mes, del " + dia(Date.parse(X.t_mensual)) + ")" : "") + ". Dentro de cada gráfico, los juegos están en la misma escala " +
-      "(100 = el momento con más búsquedas de esa consulta), así que se pueden comparar entre sí; un gráfico con otro, no. Trends no dice cuántas búsquedas fueron.";
+    $("trends61-nota").textContent = "Búsquedas en Google en todo el mundo. En cada gráfico, 100 es el momento con más búsquedas.";
+    $("trends61-nota").insertAdjacentHTML("afterend", medir("Datos de Google Trends, consulta del " + dia(Date.parse(X.t)) + (X.t_mensual ? " (el mes a mes, del " + dia(Date.parse(X.t_mensual)) + ")" : "") + ". Dentro de un gráfico, los juegos están en la misma escala y se pueden comparar entre sí; un gráfico con otro, no. Trends no dice cuántas búsquedas fueron."));
     caja.innerHTML = '<div class="t61-cifras">' + cifras.map(function (c) { return '<div class="t61-cifra"><b>' + c[0] + "</b><span>" + c[1] + "</span></div>"; }).join("") + "</div>" +
       '<div class="t61-grid"><div><h3 class="sub">GTA 6 frente a otros juegos grandes · hora por hora</h3>' + leyenda(J) + '<div class="t61-g" data-g="semana"></div></div>' +
       '<div><h3 class="sub">Cuánto se buscó en toda la semana</h3>' + semana + '<p class="t61-pie">Todas las horas sumadas, comparadas con las de GTA 6.</p>' +
@@ -2595,7 +2598,8 @@
           return '<li class="' + (c.id === "32982" ? "gta cinco" : GTA[c.id] ? "gta" : "") + '"><span class="cp-nom">' + limpio(GTA[c.id] || c.nombre) + (c.puesto ? " <i>#" + cifra("cpp:" + c.id, c.puesto) + "</i>" : "") + "</span>" +
             '<span class="cp-b"><i style="width:' + Math.max(1, c.espectadores_top100 / tope * 100).toFixed(1) + '%"></i></span><span class="cp-num">' + cifra("cpt:" + c.id, c.espectadores_top100, compacto) + "</span></li>";
         }).join("") + "</ul>" +
-          '<p class="cp-nota">Twitch da el orden de las categorías, no el total de espectadores. Cada barra suma el público de las 100 transmisiones más vistas de esa categoría; por eso una barra puede ser más larga que la de un puesto anterior.</p>' +
+          '<p class="cp-nota">Cada barra suma las 100 transmisiones más vistas de esa categoría.</p>' +
+          medir("Twitch da el orden de las categorías, no el total de espectadores. Por eso una barra puede ser más larga que la de un puesto anterior.") +
           barrasKick() + "</div>";
       } else if (kk) out += '<div class="cp-col">' + barrasKick() + "</div>";
       // Kick, con el mismo estilo que Twitch: aquí cada barra es el público total de la categoría.

@@ -38,7 +38,7 @@ lo hecho** (los estilos nuevos se suman o se prueban aparte; no reemplazan sin q
       crítica de diseño (Impeccable) para tener una lista concreta; Bruno elige. Incluye la
       sección del análisis de la 4.3 (con opciones de diseño). *(22 dic: crítica hecha, lista en
       `ESTADO_ACTUAL.md`. 23 dic: hechos los puntos 1, 2, 4 y parte del 5. 28 dic: hecho el 3,
-      capítulos con franja de playa, opción B de Bruno.)*
+      capítulos con franja de playa, opción B de Bruno, y las explicaciones cortas del 5.)*
 - [ ] **11.3 Más color en "Miami 1986"**, con más variedad y sin perder la energía de neón.
       2 a 3 propuestas de paleta con capturas, revisando contraste (que se lea).
 - [ ] **11.4 Profundidad o modelos 3D** (idea, a investigar). Probar primero sin librerías (CSS,

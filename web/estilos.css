@@ -363,6 +363,17 @@ h2 { margin: 0 0 6px; font-family: var(--f-sub); font-weight: 700; font-size: cl
 :root[data-tema="actual"] h2 { font-weight: 400; color: #1b1440; }
 .nota { margin: 0 0 18px; color: var(--tenue); font-weight: 500; max-width: 70ch; }
 
+/* "Cómo se midió": el detalle de cada explicación, plegado (11.2) */
+.medir { margin: 0 0 18px; max-width: 70ch; font-size: 14px; color: var(--tenue); }
+.nota + .medir { margin-top: -10px; }
+.medir summary { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; cursor: pointer; font-weight: 700; color: var(--t2); list-style: none; }
+.medir summary::-webkit-details-marker { display: none; }
+.medir summary::before { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(-45deg); }
+.medir[open] summary::before { transform: rotate(45deg); }
+.medir summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+.medir p { margin: 4px 0 8px; font-weight: 500; line-height: 1.5; }
+@media (pointer: coarse) { .medir summary { min-height: 44px; } }
+
 /* Línea de tiempo */
 .linea { list-style: none; margin: 0; padding: 0 0 0 26px; position: relative; }
 .linea::before { content: ""; position: absolute; left: 6px; top: 6px; bottom: 6px; width: 3px; border-radius: 3px; background: linear-gradient(var(--a2), var(--a1), var(--a3)); }
