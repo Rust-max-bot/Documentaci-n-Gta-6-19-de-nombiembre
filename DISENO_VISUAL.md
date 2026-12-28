@@ -119,6 +119,29 @@ La luz viene de arriba a la derecha: cornisas, toldos y balcones echan sombra ha
 borde izquierdo de cada edificio va más oscuro y el derecho más claro. Las ventanas apagadas
 tienen un reflejo en la esquina; algunas encendidas tienen la cortina a medio bajar.
 
+### 4c. Franjas de los capítulos (2026-12-28, opción B de Bruno)
+
+Antes de cada capítulo hay una franja de playa de lado a lado: cielo, título, una frase y una fila
+de edificios. En 2026 el cielo va de la mañana a la noche; en 1986 el sol baja hasta que sale la
+luna. Los colores de cada franja son fijos: no cambian con Día / Atardecer / Noche.
+
+| Capítulo | Edificio propio (al centro) |
+| --- | --- |
+| El día | Torre con reloj a las 00:00, la hora cero. |
+| El mes | "30 DÍAS", con 30 ventanas que se van apagando (adorno, no un gráfico). A su lado, el **Atlantis**. |
+| Frente a otros | Dos torres unidas por un puente, con "VS". |
+| El archivo | Fachada de cajones, algunos abiertos con papeles. |
+| Rust | Motel de carretera con letrero alto y estrella. |
+
+- **1986:** los nueve hoteles de la portada y, al fondo, pocas torres bajas de la época.
+- **2026:** tres hoteles nuevos entre los viejos y seis edificios modernos detrás (cajas de vidrio
+  corridas, costillas curvas, terrazas con plantas, techo inclinado, jardín en altura y una torre
+  en obra con grúa).
+- **El Atlantis** es un edificio real de Miami (1982): hueco cuadrado, palmera y escalera de
+  caracol roja. El triángulo rojo del techo y el lugar de cada color son de memoria de Claude, sin
+  confirmar con una fuente.
+- **Tamaño fijo:** los edificios no se estiran con la ventana; entran más o menos.
+
 ### Animaciones al cambiar de día y al abrir listas (2026-11-17, opciones A de Bruno)
 
 - **Cambiar de día** (Resumen del día y tabla de Twitch y Kick): el contenido entra deslizando desde el lado del día elegido, casi todo junto; las dos filas de una medición (Twitch y Kick) entran a la vez.
@@ -235,6 +258,7 @@ Resorte con leve sobrepaso: `cubic-bezier(.22, 1.15, .36, 1)`.
 | Día, atardecer y noche | `web/estilos.css`, sección "Día, atardecer y noche (tarea 4.1)" |
 | Hora cero (fuegos, reflectores) | `web/estilos.css`, sección "Hora cero"; dibujo de los fuegos en `web/app.js` (`fuegos()`) |
 | Dibujos de palmeras, hoteles, torres, caseta y sombrilla (SVG) | `web/index.html`, al principio, entre `PORTADA:INICIO` y `PORTADA:FIN` (`palmera-a`, `-b`, `-c`, `edificios`, `torres80`, `torres26`, `caseta`, `sombrilla`). **No se editan a mano:** los escribe `python diseno/dibujar_portada.py`. |
+| Franjas de los capítulos | `web/estilos.css`, sección "Capítulos"; `web/capitulos.js` arma las filas. Los dibujos están en `web/hoteles.js`: **no se edita a mano**, lo escribe `python -X utf8 diseno/dibujar_capitulos.py`. |
 | Rejilla del suelo de 1986 | `web/app.js`, "Suelo de Miami 1986" |
 | Cambio de estilo (barrido, torres) | `web/app.js`, "Cambio de estilo" |
 | Microinteracciones (gota, flechas, sin saltos, menú) | `web/estilos.css`, al final; `web/app.js`, "Microinteracciones" |

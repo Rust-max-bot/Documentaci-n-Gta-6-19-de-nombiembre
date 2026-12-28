@@ -44,7 +44,9 @@ la página están en hora de Santiago de Chile.
 
 ## Qué tiene la página
 
-- **Menú de secciones**: un botón "☰ Secciones" abajo a la derecha para saltar a cualquier
+- **Cinco capítulos** (El día, El mes, Frente a otros, El archivo y Rust), cada uno con su franja
+  de playa y un edificio propio.
+- **Menú de secciones**, agrupado por capítulos: un botón "☰ Secciones" abajo a la derecha para saltar a cualquier
   parte. Arriba de las fichas dice cuándo fue la última medición, y si la página queda
   abierta se actualiza sola.
 - **Cuenta regresiva** hasta la medianoche del 19 nov en Nueva Zelanda, Chile o Miami (con

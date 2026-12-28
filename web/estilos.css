@@ -1492,3 +1492,76 @@ body.rebobinando .menu { bottom: calc(var(--rb-alto, 160px) + 22px); }
   #t-twitch .canal-cel span { white-space: nowrap; }
   #t-twitch th, #t-twitch td { padding-inline: 5px; }
 }
+
+/* ---------- Capítulos (tarea 11.2) ----------
+   Franja de playa de lado a lado antes de cada capítulo (opción B de Bruno, 2026-12-28). El cielo
+   de cada una es fijo, así que sus edificios también: no cambian con Día / Atardecer / Noche.
+   --e son los píxeles por unidad de dibujo: los edificios nunca se estiran con la ventana, solo
+   entran más o menos. --ancho lo mide capitulos.js (100vw incluiría la barra de desplazamiento). */
+.capitulo {
+  --e: 1; --arena: 40px; --ancho-c: var(--ancho, 100vw);
+  position: relative; overflow: hidden; width: var(--ancho-c); height: 450px;
+  margin: 72px 0 -46px calc(50% - var(--ancho-c) / 2);
+  background: var(--cielo); color: var(--tinta);
+  content-visibility: auto;   /* fuera de la pantalla no se dibuja; el alto es fijo, así que nada salta */
+}
+.capitulo::after { content: ""; position: absolute; inset: auto 0 0; height: var(--arena); background: var(--suelo); border-top: 2px solid var(--trim); }
+.capitulo + .bloque, .capitulo + [hidden] + .bloque { position: relative; z-index: 1; }   /* la primera tarjeta pisa la arena */
+.capitulo-texto { position: absolute; z-index: 1; left: max(16px, calc(var(--ancho-c) / 2 - 564px)); right: 16px; top: 44px; }
+:root .capitulo h2 { margin: 0; font-family: var(--f-titulo); font-weight: 400; font-size: clamp(46px, 8vw, 92px); line-height: 1.05; letter-spacing: normal; color: var(--tinta); text-shadow: none; }
+:root[data-tema="ochenta"] .capitulo h2 { letter-spacing: .02em; text-shadow: 0 0 18px rgba(13, 2, 33, .8); }
+.capitulo-texto p { margin: 10px 0 0; font-size: 20px; line-height: 1.35; text-wrap: balance; }
+.cap-astro { position: absolute; left: var(--x); top: var(--y); width: 150px; aspect-ratio: 1; border-radius: 50%; background: var(--sol); }
+:root[data-tema="ochenta"] .cap-astro {
+  --franjas: linear-gradient(#000 0 46%, transparent 46% 50%, #000 50% 60%, transparent 60% 66%, #000 66% 74%, transparent 74% 82%, #000 82%);
+  -webkit-mask-image: var(--franjas); mask-image: var(--franjas); }
+.cap-fila { position: absolute; left: 0; right: 0; bottom: var(--arena); display: flex; justify-content: center; align-items: flex-end; }
+.cap-lado { flex: 1 1 0; min-width: 0; display: flex; }
+.cap-lado.izq { justify-content: flex-end; }
+.cap-fila svg { flex: none; width: calc(var(--w) * var(--e) * 1px); height: calc(240px * var(--e)); overflow: visible; }
+.cap-fondo .cap-lado { gap: calc(34px * var(--e)); }
+.cap-fondo.solo80 .cap-lado { gap: calc(120px * var(--e)); }
+.cap-claro { flex: none; width: calc(150px * var(--e)); }   /* detrás del hotel del capítulo no hay torres */
+:root[data-tema="ochenta"] .solo26, :root[data-tema="actual"] .solo80 { display: none; }
+:root[data-tema="ochenta"] .capitulo {
+  --tinta: #fff; --suelo: #0d0221; --sol: linear-gradient(#ffe45c, #ffb02e 38%, #ff2e97 90%); --hs: rgba(0, 0, 0, .4); --hl: rgba(255, 46, 151, .16); --reflejo: rgba(34, 230, 255, .24); --poste: #0a0118; --farol: #ffd98a; --farol-halo: rgba(255, 46, 151, .32); --h1: #3a1170; --h2: #4a1a86; --h3: #31105f; --h4: #54209a; --h5: #421578; --trim: #ff2e97; --trim2: #22e6ff; --acento: #2a0c58; --vent: #0d0221; --luz: #ffd98a; --torre: #2a0d5c; --torre-sombra: #1d0745; --torre-linea: rgba(34, 230, 255, .22); --torre-blanco: rgba(255, 46, 151, .75); --torre-luz: rgba(255, 217, 138, .6); --torre-lejos: #4b1784; --grua: #7fe9ff; --aviso: #ff2e97; --torre-brillo: transparent; }
+:root[data-tema="ochenta"] .capitulo[data-cap="dia"] {
+  --cielo: linear-gradient(#2b0a5a, #8a1480 60%, #c9246f); --x: 62%; --y: 60px; }
+:root[data-tema="ochenta"] .capitulo[data-cap="mes"] {
+  --cielo: linear-gradient(#25095a, #6d1688 65%, #a81f86); --x: 68%; --y: 90px; }
+:root[data-tema="ochenta"] .capitulo[data-cap="otros"] {
+  --cielo: linear-gradient(#1c0a55, #4a1a92 70%, #7c1f92); --x: 80%; --y: 130px; }
+:root[data-tema="ochenta"] .capitulo[data-cap="archivo"] {
+  --cielo: linear-gradient(#120748, #2c1a80 75%, #4d2394); --x: 86%; --y: 190px; }
+:root[data-tema="ochenta"] .capitulo[data-cap="rust"] {
+  --cielo: linear-gradient(#0a0430, #14155c 80%); --x: 80%; --y: 40px; --sol: #d9f7ff; }
+:root[data-tema="actual"] .capitulo {
+  --tinta: #1b1440; --suelo: #f2d3a0; --sol: #fff3b0; --hs: rgba(70, 20, 90, .2); --hl: rgba(255, 240, 220, .34); --reflejo: rgba(255, 255, 255, .26); --poste: #3a2a6a; --farol: #fff1c4; --farol-halo: rgba(255, 220, 150, .22); --h1: #3ee0b0; --h2: #ff6fa3; --h3: #ffd23f; --h4: #33c7f0; --h5: #ff9a5a; --trim: #fff; --trim2: #fff; --acento: #ff2d75; --vent: #1d4f8a; --luz: #ffe9a8; --torre: #8cc4e0; --torre-sombra: #6fa8c9; --torre-linea: rgba(255, 255, 255, .35); --torre-blanco: rgba(255, 255, 255, .9); --torre-exo: #d3ebf5; --torre-brillo: rgba(255, 255, 255, .35); --torre-luz: rgba(255, 233, 168, .85); --torre-lejos: #b6dcee; --grua: #3f7194; --aviso: #e8344e; --verde1: #4fae78; --verde2: #2f8a5b; }
+:root[data-tema="actual"] .capitulo[data-cap="dia"] {
+  --torre: #c08fb8; --torre-sombra: #a476a6; --grua: #6a4580; --torre-exo: #e6cbe0; --cielo: linear-gradient(#ffc9a8, #ffe6c4 70%); --x: 58%; --y: 170px; --sol: #ff8f5a; }
+:root[data-tema="actual"] .capitulo[data-cap="mes"] {
+  --cielo: linear-gradient(#6fd0f5, #d6f3ff 70%); --x: 68%; --y: 90px; }
+:root[data-tema="actual"] .capitulo[data-cap="otros"] {
+  --cielo: linear-gradient(#8fd3e8, #ffe3a6 75%); --x: 78%; --y: 40px; }
+:root[data-tema="actual"] .capitulo[data-cap="archivo"] {
+  --torre: #c08fb8; --torre-sombra: #a476a6; --grua: #6a4580; --torre-exo: #e6cbe0; --cielo: linear-gradient(#ff9f8a, #ffd08a 75%); --x: 84%; --y: 130px; --sol: #ff4f6b; }
+:root[data-tema="actual"] .capitulo[data-cap="rust"] {
+  --cielo: linear-gradient(#1d1650, #7a3b8f 80%); --tinta: #fff; --suelo: #4a3a6b; --x: 80%; --y: 40px; --sol: #ffeec2; --h1: #0b8f74; --h2: #b8336a; --h3: #b8902a; --h4: #1f7fb8; --h5: #b8603a; --trim: #7ff6ff; --trim2: #ffd1ec; --acento: #c2185b; --vent: #1b1440; --luz: #ffe9b0; --poste: #120b33; --farol-halo: rgba(255, 214, 120, .38); --torre: #333a7c; --torre-sombra: #272c66; --torre-linea: rgba(255, 217, 138, .22); --torre-blanco: rgba(127, 246, 255, .6); --torre-exo: #6a86c9; --torre-luz: #ffd98a; --torre-brillo: rgba(127, 246, 255, .08); --grua: #ff8a8a; --verde1: #2f8a5b; --verde2: #1f6a45; }
+/* El Atlantis lleva su propio vidrio para no perderse entre los hoteles */
+:root[data-tema="ochenta"] .cap-atlantis { --torre: #3f2399; --torre-sombra: #1d0f52; --torre-lejos: #a3269b; --torre-luz: #ffd98a; }
+:root[data-tema="actual"] .cap-atlantis { --torre: #7db7ea; --torre-sombra: #2d6cb0; --torre-lejos: #dff5ff; --torre-luz: #ffe9a8; }
+@media (max-width: 640px) {
+  .capitulo { --e: .75; height: 410px; }
+  .capitulo-texto { top: 32px; }
+  .capitulo-texto p { font-size: 18px; }
+  :root .cap-astro { width: 84px; left: min(var(--x), calc(100% - 100px)); top: auto; bottom: var(--yb); }
+  .capitulo[data-cap="dia"] { --yb: 100px; } .capitulo[data-cap="mes"] { --yb: 145px; } .capitulo[data-cap="otros"] { --yb: 135px; }
+  .capitulo[data-cap="archivo"] { --yb: 95px; } .capitulo[data-cap="rust"] { --yb: 150px; }
+}
+@media (min-width: 641px) and (max-width: 1100px) { :root .cap-astro { width: 120px; left: min(var(--x), calc(100% - 136px)); top: auto; bottom: 180px; } }
+@media (min-width: 1000px) { .capitulo { height: 500px; } }
+@media (min-width: 1700px) { .capitulo { --e: 1.3; height: 540px; } }
+@media (min-width: 2500px) { .capitulo { --e: 1.7; height: 640px; } }
+/* Menú agrupado por capítulos */
+.menu-lista a.menu-cap { padding: 9px 12px 5px; color: var(--t1); }
+.menu-lista a.menu-sub { padding: 6px 12px 6px 24px; }

@@ -18,9 +18,9 @@
     "semantic_hash": "0156520748f008936b33c1fb36860a8c"
   },
   "web/app.js": {
-    "mtime": 1798081181.0779335,
-    "seen": 1798081579.6088715,
-    "ast_hash": "d3ab752af0e824e62540b26c65a14d74",
+    "mtime": 1798494303.8454883,
+    "seen": 1798494790.59525,
+    "ast_hash": "4c4c233ff6ede3f21fe40ebbfa897194",
     "semantic_hash": ""
   },
   "web/datos-ejemplo.js": {
@@ -42,15 +42,15 @@
     "semantic_hash": "9b31786b637be3c13978bec4c2330752"
   },
   "CLAUDE.md": {
-    "mtime": 1797987561.302446,
-    "seen": 1797988059.0361288,
-    "ast_hash": "bd75ef7f367d9497d114564a9ea4c2fa",
-    "semantic_hash": "bd75ef7f367d9497d114564a9ea4c2fa"
+    "mtime": 1798083166.962425,
+    "seen": 1798494790.5952694,
+    "ast_hash": "69d06592daf098c7aed0b3702ff182de",
+    "semantic_hash": ""
   },
   "ESTADO_ACTUAL.md": {
-    "mtime": 1798081180.9892666,
-    "seen": 1798081579.6089003,
-    "ast_hash": "314daf717368eda57df7a5ae16fe47a8",
+    "mtime": 1798494778.338874,
+    "seen": 1798494790.5952716,
+    "ast_hash": "95d494cc846bc84082046f9baedf1fe7",
     "semantic_hash": ""
   },
   "GUIA_CLAVES.md": {
@@ -60,21 +60,21 @@
     "semantic_hash": "2a2c4cde2661dd996dd88b87727fea0d"
   },
   "PLAN.md": {
-    "mtime": 1798079707.142118,
-    "seen": 1798081579.6089075,
-    "ast_hash": "72740e2be634de253e88cb7c3c52130e",
+    "mtime": 1798494778.3398695,
+    "seen": 1798494790.595277,
+    "ast_hash": "5847ab0ddedc6bb109ccce9173ae10c0",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798076752.7224922,
-    "seen": 1798076758.1962135,
-    "ast_hash": "adc95ff799b9c139d67fd1f1887d292e",
+    "mtime": 1798494778.3368638,
+    "seen": 1798494790.5952785,
+    "ast_hash": "ebdddc6bb019d79167bcda23cde59a0b",
     "semantic_hash": ""
   },
   "web/index.html": {
-    "mtime": 1798075405.1553822,
-    "seen": 1798076758.1962526,
-    "ast_hash": "324373f2990d4aba4b43471ef239bfa4",
+    "mtime": 1798494303.9400125,
+    "seen": 1798494790.5953178,
+    "ast_hash": "3a475b3c502a66f44fd99fc4d48047f8",
     "semantic_hash": ""
   },
   ".github/workflows/probar-fuentes.yml": {
@@ -192,10 +192,10 @@
     "semantic_hash": "7dd6fb88be8090ff2a052133d3c6ccd5"
   },
   "pruebas/LEEME.md": {
-    "mtime": 1795302699.0340047,
-    "seen": 1797988059.0361583,
-    "ast_hash": "4336348dbdfba87221ef5b516c27e380",
-    "semantic_hash": "4336348dbdfba87221ef5b516c27e380"
+    "mtime": 1798494778.3378649,
+    "seen": 1798494790.5953126,
+    "ast_hash": "cf7cd3a6726cafa2df31949d311ff21e",
+    "semantic_hash": ""
   },
   "pruebas/requisitos.txt": {
     "mtime": 1794589071.1827276,
@@ -276,10 +276,10 @@
     "semantic_hash": "fee8cc4af9f9be4c037bc82681302e32"
   },
   "DISENO_VISUAL.md": {
-    "mtime": 1794956326.5932777,
-    "seen": 1797988059.0361297,
-    "ast_hash": "97ebe41b7413b9d60927007724e7e825",
-    "semantic_hash": "97ebe41b7413b9d60927007724e7e825"
+    "mtime": 1798494778.335858,
+    "seen": 1798494790.5952704,
+    "ast_hash": "b253d457c84c7217bf2cfe1c745d29aa",
+    "semantic_hash": ""
   },
   "historial/PLAN_2026-11-16.md": {
     "mtime": 1794847253.4488833,
@@ -306,10 +306,10 @@
     "semantic_hash": "10f6be7e580e6a67a307531ca0877db9"
   },
   "diseno/dibujar_portada.py": {
-    "mtime": 1794953888.9296176,
-    "seen": 1797988059.0359466,
-    "ast_hash": "b1dd74e701d485d5081c4a6c4fa0ce63",
-    "semantic_hash": "b1dd74e701d485d5081c4a6c4fa0ce63"
+    "mtime": 1798494303.833226,
+    "seen": 1798494790.5952013,
+    "ast_hash": "575d8fd991a4681438d0f204b02c6224",
+    "semantic_hash": ""
   },
   ".impeccable/config.json": {
     "mtime": 1794951074.3597136,
@@ -498,10 +498,10 @@
     "semantic_hash": "e2a8c5add2f370ec71fdd9c1e223a87c"
   },
   ".claude/rules/pagina.md": {
-    "mtime": 1795554979.5128155,
-    "seen": 1797988059.0361264,
-    "ast_hash": "dd2bddea9715f83c86d0b45f3f81b713",
-    "semantic_hash": "dd2bddea9715f83c86d0b45f3f81b713"
+    "mtime": 1798493566.4142563,
+    "seen": 1798494790.5952668,
+    "ast_hash": "910250d20e1d10ab1e4b4484db82bd4a",
+    "semantic_hash": ""
   },
   "panel/panel.css": {
     "mtime": 1795039528.789593,
@@ -510,9 +510,9 @@
     "semantic_hash": "f4787f727f67aa15370db031d994d8bb"
   },
   "web/estilos.css": {
-    "mtime": 1798081181.0807161,
-    "seen": 1798081579.6088781,
-    "ast_hash": "892bcb6ae1e348209f582beaa29c59f8",
+    "mtime": 1798495286.1425047,
+    "seen": 1798496035.7231903,
+    "ast_hash": "813e7d80f9fbf5584d8d2d03894d7ae2",
     "semantic_hash": ""
   },
   "recolector/analizar.py": {
@@ -580,5 +580,29 @@
     "seen": 1797988059.0361278,
     "ast_hash": "11d85a2bade20359210c45ac3f3c8b8f",
     "semantic_hash": "11d85a2bade20359210c45ac3f3c8b8f"
+  },
+  "diseno/dibujar_capitulos.py": {
+    "mtime": 1798494303.8342278,
+    "seen": 1798494790.5951993,
+    "ast_hash": "85ad5b44cfc762cf5407671be2a86f52",
+    "semantic_hash": ""
+  },
+  "pruebas/probar_capitulos.py": {
+    "mtime": 1798495286.1425047,
+    "seen": 1798496035.7231314,
+    "ast_hash": "2c990065f1c7e25ea96258d4593da4cb",
+    "semantic_hash": ""
+  },
+  "web/capitulos.js": {
+    "mtime": 1798495286.1415024,
+    "seen": 1798496035.7231848,
+    "ast_hash": "8e367baab14a82fa8e25d36205fb5589",
+    "semantic_hash": ""
+  },
+  "web/hoteles.js": {
+    "mtime": 1798494304.0592697,
+    "seen": 1798494790.5952587,
+    "ast_hash": "0cf9f84004c5861c547f138bba7b3744",
+    "semantic_hash": ""
   }
 }

@@ -255,9 +255,49 @@ CAPAS_HOTEL = [
 ]
 
 
+# Torre central o mástil de cada hotel (x0, x1, y0, y1): cornisas y remates se cortan ahí. Antes la
+# cruzaban por encima (líneas superpuestas que vio Bruno, 2026-12-28).
+TORRES_HOTEL = {"brisa": (70, 90, 98, 208), "marea": (456, 472, 53, 207), "arcos": (538, 545, 104, 190),
+                "ojos": (715, 733, 80, 207), "mar": (951, 958, 62, 202), "zigzag": (1106, 1128, 98, 207)}
+# Paredes (x0, x1) de los hoteles con cornisas voladas: la sombra no asoma fuera de ellas.
+PAREDES_HOTEL = {"brisa": (20, 140), "sol": (250, 400), "ojos": (668, 780), "mar": (944, 1040)}
+
+
+class DibujoHotel(Dibujo):
+    """Dibujo que corta las líneas horizontales en las torres y las sombras en las paredes."""
+
+    def __init__(self, capas, torres=(), paredes=()):
+        super().__init__(capas)
+        self.torres, self.paredes = list(torres), list(paredes)
+
+    def partes(self, capa, x, y, w):
+        if capa in ("trim", "trim2", "sombra"):
+            for a, b, y0, y1 in self.torres:
+                if x < a - .6 and x + w > b + .6 and y0 <= y <= y1:
+                    return [(x, a - x), (b, x + w - b)]
+        return [(x, w)]
+
+    def r(self, capa, x, y, w, h):
+        if capa == "sombra":
+            for a, b in self.paredes:
+                if a <= x + w / 2 <= b:
+                    x, w = max(x, a), min(x + w, b) - max(x, a)
+        for xx, ww in self.partes(capa, x, y, w):
+            super().r(capa, xx, y, ww, h)
+
+    def rr(self, capa, x, y, w, h, r):
+        for xx, ww in self.partes(capa, x, y, w):
+            super().rr(capa, xx, y, ww, h, r)
+
+    def c(self, capa, cx, cy, r):
+        # Gira igual que los rectángulos: si no, donde se juntan en un mismo path queda un agujero.
+        self.p(capa, f"M{n(cx - r)} {n(cy)}a{n(r)} {n(r)} 0 1 1 {n(2 * r)} 0a{n(r)} {n(r)} 0 1 1 {n(-2 * r)} 0z")
+
+
 class Hoteles:
-    def __init__(self):
-        self.D = Dibujo(CAPAS_HOTEL)
+    def __init__(self, torres=None, paredes=None):
+        self.D = DibujoHotel(CAPAS_HOTEL, TORRES_HOTEL.values() if torres is None else torres,
+                             PAREDES_HOTEL.values() if paredes is None else paredes)
 
     def ventana(self, rnd, x, y, w, h, prob=.32, alfeizar=True):
         D = self.D
@@ -412,7 +452,6 @@ class Hoteles:
         self.puerta(187, 220, 16, 18)
         self.marquesina(180, 213, 30)
         # letrero de bandera, saliendo de la fachada
-        D.l("trazo", 156, 124, 160, 124); D.l("trazo", 156, 176, 160, 176)
         D.rr("letrero", 144.5, 113, 13.5, 72, 2.2)
         D.p("letrero", "M144.5 116a6.75 6.75 0 0 1 13.5 0z")
         D.rr("borde_letrero", 146, 116, 10.5, 66, 1.4)
@@ -631,7 +670,7 @@ class Hoteles:
         D.r("trim2", 953.3, 67, 2.4, 130)
         self.aguja(954.5, 50, 62, 1.8)
         D.r("acento", 946, 220, 92, 18)
-        self.toldo(960, 213, 72)
+        self.toldo(960, 213, 72, h=4.6)     # corto: no pisa el dintel de la puerta
         self.vidriera(rnd, 962, 226, 26, 11)
         self.vidriera(rnd, 1008, 226, 26, 11)
         self.puerta(991, 223, 14, 15)

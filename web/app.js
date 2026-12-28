@@ -1908,12 +1908,17 @@
   /* ---------- Menú de secciones (opción B de Bruno, 2026-11-14: botón flotante) ---------- */
   (function () {
     var caja = $("menu"); if (!caja) return;
-    var S = [["records", "Récords"], ["seccion-linea", "Línea de tiempo"], ["resumen", "Resumen"], ["seccion-twitch", "Twitch y Kick"],
-      ["seccion-trends", "Trends"], ["trends61", "¿Qué tan grande?"], ["seccion-servidores", "Servidores"], ["seccion-videos", "Videos"], ["comparacion", "Comparación"], ["doomsday", "Doomsday"], ["lanzamientos", "Otros lanzamientos"],
-      ["seccion-noticias", "Titulares"], ["album", "Álbum"], ["capsula", "Cápsula"], ["proximamente", "Próximamente"]].filter(function (x) { return $(x[0]) && !$(x[0]).hidden; });   // sin las que quedaron ocultas (sin datos)
+    // Agrupado por capítulos, en el orden de la página (11.2). Sin las secciones ocultas (sin datos).
+    var CAPS = [
+      ["cap-dia", "El día", [["seccion-linea", "Línea de tiempo"], ["resumen", "Resumen"]]],
+      ["cap-mes", "El mes", [["seccion-twitch", "Twitch y Kick"], ["seccion-trends", "Trends"]]],
+      ["cap-otros", "Frente a otros", [["comparacion", "Comparación"], ["trends61", "¿Qué tan grande?"], ["doomsday", "Doomsday"], ["lanzamientos", "Otros lanzamientos"]]],
+      ["cap-archivo", "El archivo", [["records", "Récords"], ["seccion-videos", "Videos"], ["seccion-noticias", "Titulares"], ["seccion-servidores", "Servidores"]]],
+      ["cap-rust", "Rust", [["capsula", "Cápsula"], ["album", "Álbum"], ["proximamente", "Próximamente"]]]];
+    function enlace(x, clase) { return $(x[0]) && !$(x[0]).hidden ? '<a class="' + clase + '" href="#' + x[0] + '" data-ir="' + x[0] + '">' + x[1] + "</a>" : ""; }
     caja.innerHTML = '<button type="button" class="menu-boton" aria-expanded="false" aria-controls="menu-lista"><span aria-hidden="true">☰</span> Secciones</button>' +
       '<div class="menu-lista" id="menu-lista" hidden>' +
-      S.map(function (x) { return '<a href="#' + x[0] + '" data-ir="' + x[0] + '">' + x[1] + "</a>"; }).join("") +
+      CAPS.map(function (c) { return enlace(c, "menu-cap") + c[2].map(function (x) { return enlace(x, "menu-sub"); }).join(""); }).join("") +
       '<a href="#" data-ir="arriba">↑ Volver arriba</a></div>';
     var boton = caja.querySelector(".menu-boton"), lista = caja.querySelector(".menu-lista");
     /* Microinteracciones (2026-11-15): la misma caja del botón crece hasta ser el menú. Se le

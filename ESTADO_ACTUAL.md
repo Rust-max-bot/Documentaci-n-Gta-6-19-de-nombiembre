@@ -12,23 +12,21 @@
 
 ## Dónde quedamos
 
-*(2026-12-24, al cerrar el chat. Proyecto en pausa. **Fase 11** de `PLAN.md`: 11.1 hecha; 11.2 en
-marcha. Todo guardado y publicado; nada a medias.)*
+*(2026-12-28. **Fase 11** de `PLAN.md`: 11.1 hecha; 11.2 en marcha. Capítulos publicados; nada a
+medias.)*
 
-- **Siguiente paso:** preparar la propuesta de **capítulos** (punto 3 de la crítica) **sin tocar la
-  página**: el orden de las secciones y 2 o 3 diseños de separador, con capturas a 1280 y 384 px en
-  los dos estilos, y que Bruno elija. Se le ofreció al cerrar y no llegó a contestar.
-  - Orden propuesto: **El día** (rebobinar, línea de tiempo, resumen), **El mes** (el análisis 4.3
-    abre aquí; Twitch/Kick, Trends), **Frente a otros** (comparación, ¿qué tan grande?, Doomsday,
-    lanzamientos), **El archivo** (récords, videos, titulares, tabla, servidores) y **Rust**
-    (cápsula, álbum, próximamente).
+- **Siguiente paso:** el resto del punto 5 de la crítica (lista de abajo). Antes de tocar algo que
+  cambie cómo se ve la página, opciones con capturas para Bruno.
+- **Capítulos (punto 3), hecho el 28 dic:** El día, El mes, Frente a otros, El archivo y Rust, con
+  franja de playa, un edificio propio en cada uno, el Atlantis en "El mes" y ciudad moderna solo en
+  2026. Detalle en `DISENO_VISUAL.md` 4c. El análisis (4.3) abrirá "El mes" cuando exista.
 - **De la crítica (26/40), hecho el 23 dic:** 1 Trends (barras por día; al rebobinar sigue la línea
   por hora), 2 "Medición terminada" (sale de `activo` en `recolector/interruptor.json`), 4 contraste
   (`--t1`, `--t2`, `--t3`, `--t-ok` y `--boton` en `web/estilos.css`) y parte del 5.
-- **Falta del 5 (después de los capítulos):**
+- **Falta del 5:**
   - portada: en 1986 el lema cae sobre el sol; en el móvil el título pesa poco;
   - explicaciones largas: una frase y el resto plegado en "Cómo se midió";
-  - menú: agrupar por capítulos, marcar la sección actual, enlace que se pueda compartir;
+  - menú: marcar la sección actual y enlace que se pueda compartir (ya está agrupado por capítulos);
   - gráfico de Twitch en el móvil, que sale aplastado;
   - GTA VI en Twitch sale con 45,1 mil (100 directos) y 68.101 (total) a la misma hora.
 - **Informe completo** (18 hallazgos): `.impeccable/critique/`, solo en el PC (no va a git). No hay
@@ -71,6 +69,7 @@ marcha. Todo guardado y publicado; nada a medias.)*
 
 ## Últimos cambios
 
+- 2026-12-28: capítulos con franja de playa, menú agrupado y hoteles de la portada sin líneas cruzadas.
 - 2026-12-23: siete retoques de maquetación (números partidos, filas parejas, tabla en el móvil).
 - 2026-12-23: letras y botones con contraste suficiente en los dos estilos.
 - 2026-12-23: Trends por día en una sola escala y página en modo "medición terminada".
